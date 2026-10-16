@@ -1,0 +1,22 @@
+# build trees and caches
+JoJoPS1/build*/
+JoJoPS1/toolchain/
+JoJoPS1/saves/
+__pycache__/
+*.pyc
+.DS_Store
+# the disc image: everyone supplies their own
+disc/*.cue
+disc/*.bin
+disc/*.img
+# analysis byproducts (IDA databases, run output, coverage profiles)
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.profraw
+*.profdata
+*.jrs
+*.log

@@ -25,6 +25,7 @@ cp "$SRC/repo/gitignore" "$DST/.gitignore"; cp "$SRC/repo/gitattributes" "$DST/.
 # top-level docs (phase reports, designs, hand-off)
 for f in "$SRC"/*.md; do case "$(basename "$f")" in README.md|INSTALL.md|NOTICE.md) ;; *) cp "$f" "$DST/" ;; esac; done
 cp "$SRC/export_repo.sh" "$DST/"
+cp "$SRC/export_game_repo.sh" "$DST/"; rsync -a "$SRC/repo_game/" "$DST/repo_game/"; rsync -a "$SRC/repo/" "$DST/repo/"
 
 cp_tree "$SRC/game" "$DST/"
 cp_tree "$SRC/hybrid" "$DST/"
