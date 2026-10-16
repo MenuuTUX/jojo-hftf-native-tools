@@ -1,6 +1,8 @@
-# JoJo's Bizarre Adventure: Heritage for the Future, native port
+# JoJo HFTF native port, development workspace
 
-A native macOS port of the PlayStation version of *JoJo's Bizarre Adventure* (Capcom, 1999, US release SLUS-01060). The game runs as a static recompilation on [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp). Function by function, the recompiled MIPS is being replaced with C that a per-call harness has checked against the original.
+This is the workspace behind [jojo-hftf-native](https://github.com/MenuuTUX/jojo-hftf-native), the game repository. It holds the tools that produce and check the native code: the decompiler scripts and Hex-Rays dumps, the C generator (`hex2c`), the capture, replay and banking harness, route generators, the research tools, and the phase reports. The code those tools generate is also here, in the layout the tools expect. To build and play the game, use the game repository.
+
+The port is a native macOS build of the PlayStation version of *JoJo's Bizarre Adventure* (Capcom, 1999, US release SLUS-01060). It runs as a static recompilation on [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp), and the recompiled MIPS is being replaced function by function with C that a per-call harness has checked against the original.
 
 Built with LLM agents (Claude Code and Codex), directed and reviewed by a human.
 

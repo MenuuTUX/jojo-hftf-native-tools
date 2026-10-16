@@ -123,3 +123,16 @@ The route generator `tools-phase2/select_route.py` uses extracted adjacency and 
 - Live coverage.
 - End to end.
 - Routes for the boss-only characters, the random-only stages and OPTION.
+
+### Reach: bosses, random stages, OPTION, route install (2026-10-16)
+
+- **Port 1 from a file.** `hybrid/jojo_pad.c` now plays `JOJO_ROUTE_P1` from a file at boot, the same way as `JOJO_ROUTE_P2`. The TCP route install raced the running game on long routes: the game was past frame 2650 before the first step went in. `w3_route.py` now writes `OUT_p1.txt` and a one-step stub `OUT.json`.
+- **Ports.** `w3_wave.py --port-base`. Two drivers on the same port range made a game whose debug port bind failed answer to the other driver's tools. Captures are written by their own game, so the recorded states stayed real, but some runs were cut short.
+- **CPU-vs-CPU through 0x800CDF4D does not work in VS.** That byte drives the CPU in Story mode only: a VS route reached 16 PL02 functions against 97 with random input. That wave was dropped.
+- **Encounter-only characters.** `JOJO_RAM_SET` (byte, frame window) plus `w3_route.py --force-p1/--force-p2` write the final match ID.
+  - Slot B works for all four: PL09X, PL0CX, PL0DX and PL15X load and fight (`runs/phase3-w3/routes/boss_03_*`).
+  - Slot A does not: the byte holds and PL09 loads at 0x800DF000, then about 450 frames after the confirm a fill overwrites the module (runs `phase3-slotA-001..007`). In the original game these characters are always the CPU opponent, so slot A is treated as unreached, an exception with that reason.
+- **Random-only stages** 18, 38, 39, 40 and 41: VS routes that select the random cell and force the stage byte 0x8006D2D1 after the confirm. All five reach a fight on their stage (screenshots in `runs/phase3-w3/routes_extra/`).
+- **OPTION.** The route reaches OPTION MODE and GAME OPTION (`routes_extra/optroute*`). The residency check at 0x800A1800 failed, so the coverage data will show which module runs there. DISPLAY ADJUST and KEY CONFIG were not reached.
+- **Coverage wave.** `w3_wave.py --cov` runs capture and replay on `build-cov` with `--coverage`, then `w3_live.py` plays the route live with every banked group on. `coverage.py` keys W3 functions as `SEG:ADDR`. The plan is 80 routes, 24 states per function.
+- **Published.** The private repo `MenuuTUX/jojo-hftf-native` holds the export made by `export_repo.sh`; the repo-only files live in `repo/`.

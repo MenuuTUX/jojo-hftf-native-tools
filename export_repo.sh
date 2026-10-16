@@ -9,7 +9,7 @@
 # Excluded: the disc image, IDA databases, build trees, run directories (captures, logs, state logs), backups (*.pre_*), caches.
 set -e
 SRC=${0:A:h}
-DST=${1:-$HOME/Developer/jojo-hftf-native}
+DST=${1:-$HOME/Developer/jojo-hftf-native-tools}
 mkdir -p "$DST"
 find "$DST" -mindepth 1 -maxdepth 1 ! -name .git ! -name .gitmodules ! -name JoJoPS1 -exec rm -rf {} +
 [ -d "$DST/JoJoPS1" ] && find "$DST/JoJoPS1" -mindepth 1 -maxdepth 1 ! -name psxrecomp -exec rm -rf {} +
