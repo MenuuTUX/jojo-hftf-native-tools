@@ -1,0 +1,1 @@
+{"800E02CC": {"seg": "TR_SEL", "name": "man_TR_SEL_800E02CC", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "Generated C passes a2 = 0 and a3 = 0 to jal 800258f0 where the MIPS passes a2 = 1 (addiu at 800e0300) and a3 as received; the RAM mismatch at 0x800656F8 (ref=0x50 nat=0x01) was not traced to a single store."}}

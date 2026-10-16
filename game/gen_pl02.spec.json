@@ -1,0 +1,2403 @@
+[
+ {
+  "addr": "800DF228",
+  "name": "fn_PL02_800DF228",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF320",
+  "name": "fn_PL02_800DF320",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 116,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800BB30C",
+   "800E17C0"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF3E0",
+  "name": "fn_PL02_800DF3E0",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 332,
+  "calls": [
+   "80024104",
+   "800268BC",
+   "800BB2A4",
+   "800BB30C",
+   "800E17C0",
+   "800E1CF0"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF748",
+  "name": "fn_PL02_800DF748",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 148,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800BB30C",
+   "800BB600"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF7DC",
+  "name": "fn_PL02_800DF7DC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 96,
+  "calls": [
+   "800268BC",
+   "800BB7BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF83C",
+  "name": "fn_PL02_800DF83C",
+  "nargs": 0,
+  "outs": "0",
+  "size": 8,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "void"
+ },
+ {
+  "addr": "800DF844",
+  "name": "fn_PL02_800DF844",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 40,
+  "calls": [
+   "800BB600"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF86C",
+  "name": "fn_PL02_800DF86C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF8A8",
+  "name": "fn_PL02_800DF8A8",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 140,
+  "calls": [
+   "800B46A4",
+   "800DFB54",
+   "800DFF68"
+  ],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF934",
+  "name": "fn_PL02_800DF934",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 208,
+  "calls": [
+   "80026A04",
+   "800AF7EC",
+   "800B0D04",
+   "800B0D1C",
+   "800B1094",
+   "800B10C0",
+   "800DF320"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFA04",
+  "name": "fn_PL02_800DFA04",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 120,
+  "calls": [
+   "80026A04",
+   "800AF7EC",
+   "800B42D0"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFA7C",
+  "name": "fn_PL02_800DFA7C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 216,
+  "calls": [
+   "80026A04",
+   "800AF7EC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFB54",
+  "name": "fn_PL02_800DFB54",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 200,
+  "calls": [
+   "80026A04",
+   "800AF7EC",
+   "800B0D04",
+   "800B0D1C",
+   "800B12C0",
+   "800B12D4",
+   "800DF52C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFC1C",
+  "name": "fn_PL02_800DFC1C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 328,
+  "calls": [
+   "80024104",
+   "80025548",
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800B2738",
+   "800B2744",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFD64",
+  "name": "fn_PL02_800DFD64",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 148,
+  "calls": [
+   "80026A04",
+   "800AF7EC",
+   "800BB648"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFDF8",
+  "name": "fn_PL02_800DFDF8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 64,
+  "calls": [
+   "80026A04",
+   "800BB708"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFE38",
+  "name": "fn_PL02_800DFE38",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 92,
+  "calls": [
+   "80026A04",
+   "800B2738",
+   "800B2744",
+   "800BB708"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFE94",
+  "name": "fn_PL02_800DFE94",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 212,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800BB708"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DFF68",
+  "name": "fn_PL02_800DFF68",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 144,
+  "calls": [
+   "80025548",
+   "80026A04",
+   "800AF7EC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0000",
+  "name": "fn_PL02_800E0000",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 156,
+  "calls": [
+   "800E009C",
+   "800E00E8",
+   "800E0138",
+   "800E0184",
+   "800E01D4",
+   "800E0238",
+   "800E0284",
+   "800E02D0"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E009C",
+  "name": "fn_PL02_800E009C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 76,
+  "calls": [
+   "800B9BEC",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E00E8",
+  "name": "fn_PL02_800E00E8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 80,
+  "calls": [
+   "800BA158",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0138",
+  "name": "fn_PL02_800E0138",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 76,
+  "calls": [
+   "800B9BEC",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0184",
+  "name": "fn_PL02_800E0184",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 80,
+  "calls": [
+   "800BA158",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E01D4",
+  "name": "fn_PL02_800E01D4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "800B9BEC",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0238",
+  "name": "fn_PL02_800E0238",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 76,
+  "calls": [
+   "800B9BEC",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0284",
+  "name": "fn_PL02_800E0284",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 76,
+  "calls": [
+   "800B9E98",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E02D0",
+  "name": "fn_PL02_800E02D0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 76,
+  "calls": [
+   "800B9BEC",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E031C",
+  "name": "fn_PL02_800E031C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 88,
+  "calls": [
+   "800B9BEC",
+   "800BBA88",
+   "800BBAE0",
+   "800E0374"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0374",
+  "name": "fn_PL02_800E0374",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 720,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0644",
+  "name": "fn_PL02_800E0644",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E07F8",
+  "name": "fn_PL02_800E07F8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 312,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800B2738",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0930",
+  "name": "fn_PL02_800E0930",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 296,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800B2738",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0A58",
+  "name": "fn_PL02_800E0A58",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 604,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0CB4",
+  "name": "fn_PL02_800E0CB4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 292,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800BB708"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0DD8",
+  "name": "fn_PL02_800E0DD8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 160,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800B2738",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E0E78",
+  "name": "fn_PL02_800E0E78",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 1272,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800B0160",
+   "800B01D8",
+   "800B09DC",
+   "800B0C58",
+   "800B1094",
+   "800B10C0",
+   "800B46A4",
+   "800BB648",
+   "800BB708"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1370",
+  "name": "fn_PL02_800E1370",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 320,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800AF7EC",
+   "800B2738",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E14B0",
+  "name": "fn_PL02_800E14B0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 252,
+  "calls": [
+   "80024104",
+   "80025BF8",
+   "800268BC",
+   "80026A04",
+   "800AF7EC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E15AC",
+  "name": "fn_PL02_800E15AC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 340,
+  "calls": [
+   "80024104",
+   "800268BC",
+   "80026A04",
+   "800B28AC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1700",
+  "name": "fn_PL02_800E1700",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 192,
+  "calls": [
+   "80024104",
+   "80025548",
+   "800268BC",
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E17C0",
+  "name": "fn_PL02_800E17C0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 80,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1810",
+  "name": "fn_PL02_800E1810",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 32,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1830",
+  "name": "fn_PL02_800E1830",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 64,
+  "calls": [
+   "80026A04",
+   "800AF7EC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1870",
+  "name": "fn_PL02_800E1870",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 68,
+  "calls": [
+   "80026A04",
+   "800B2738",
+   "800B2744",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E18B4",
+  "name": "fn_PL02_800E18B4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 424,
+  "calls": [
+   "80026A04",
+   "800B09DC",
+   "800B0ABC",
+   "800B0BF4",
+   "800B1094",
+   "800B10C0",
+   "800B1698",
+   "800B1E38",
+   "800B2738",
+   "800B2744",
+   "800B3348",
+   "800B428C",
+   "800B4660",
+   "800C0AF4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1A5C",
+  "name": "fn_PL02_800E1A5C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 64,
+  "calls": [
+   "800E1A9C",
+   "800E1B98"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1A9C",
+  "name": "fn_PL02_800E1A9C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 64,
+  "calls": [
+   "800E1ADC",
+   "800E1B38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1ADC",
+  "name": "fn_PL02_800E1ADC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 92,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1B38",
+  "name": "fn_PL02_800E1B38",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 96,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1B98",
+  "name": "fn_PL02_800E1B98",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 64,
+  "calls": [
+   "800E1BD8",
+   "800E1C28"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1C28",
+  "name": "fn_PL02_800E1C28",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 116,
+  "calls": [
+   "80026A04",
+   "800AF7EC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1CF0",
+  "name": "fn_PL02_800E1CF0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 72,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1E64",
+  "name": "fn_PL02_800E1E64",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 84,
+  "calls": [
+   "800BB30C"
+  ],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1EF4",
+  "name": "fn_PL02_800E1EF4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 72,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1F74",
+  "name": "fn_PL02_800E1F74",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 72,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1FBC",
+  "name": "fn_PL02_800E1FBC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E1FF4",
+  "name": "fn_PL02_800E1FF4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2070",
+  "name": "fn_PL02_800E2070",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 84,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2104",
+  "name": "fn_PL02_800E2104",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 84,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2158",
+  "name": "fn_PL02_800E2158",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2190",
+  "name": "fn_PL02_800E2190",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E21C8",
+  "name": "fn_PL02_800E21C8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2238",
+  "name": "fn_PL02_800E2238",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 84,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E228C",
+  "name": "fn_PL02_800E228C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E22C8",
+  "name": "fn_PL02_800E22C8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2398",
+  "name": "fn_PL02_800E2398",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 248,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800BB30C",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2490",
+  "name": "fn_PL02_800E2490",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 164,
+  "calls": [
+   "800268BC",
+   "800BB2A4",
+   "800BB30C",
+   "800BB600"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2534",
+  "name": "fn_PL02_800E2534",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2570",
+  "name": "fn_PL02_800E2570",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 120,
+  "calls": [
+   "80026A04",
+   "800E5F5C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E25E8",
+  "name": "fn_PL02_800E25E8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 288,
+  "calls": [
+   "80026A04",
+   "800BB2A4",
+   "800BB648",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2708",
+  "name": "fn_PL02_800E2708",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 76,
+  "calls": [
+   "800B46A4"
+  ],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2754",
+  "name": "fn_PL02_800E2754",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 64,
+  "calls": [
+   "80026A04",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2794",
+  "name": "fn_PL02_800E2794",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "80026A04",
+   "800BB2A4",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E27F8",
+  "name": "fn_PL02_800E27F8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "80026A04",
+   "800BB2A4",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E285C",
+  "name": "fn_PL02_800E285C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "80026A04",
+   "800BB2A4",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E28C0",
+  "name": "fn_PL02_800E28C0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "80026A04",
+   "800BB2A4",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2924",
+  "name": "fn_PL02_800E2924",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 620,
+  "calls": [
+   "80025548",
+   "80026A04",
+   "800B2738",
+   "800B428C",
+   "800BB2A4",
+   "800C33D4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2B90",
+  "name": "fn_PL02_800E2B90",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 144,
+  "calls": [
+   "800E2C7C",
+   "800E2CE0",
+   "800E2D50",
+   "800E2DB0",
+   "800E2E18",
+   "800E2E74",
+   "800E2ED8"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2C20",
+  "name": "fn_PL02_800E2C20",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 92,
+  "calls": [
+   "800B9BEC",
+   "800BBA88",
+   "800BBAE0",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2C7C",
+  "name": "fn_PL02_800E2C7C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "800B9BEC",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2CE0",
+  "name": "fn_PL02_800E2CE0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 112,
+  "calls": [
+   "800B9BEC",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2D50",
+  "name": "fn_PL02_800E2D50",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 96,
+  "calls": [
+   "800BA158",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2DB0",
+  "name": "fn_PL02_800E2DB0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 104,
+  "calls": [
+   "800BA158",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2E18",
+  "name": "fn_PL02_800E2E18",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 92,
+  "calls": [
+   "800B9BEC",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2E74",
+  "name": "fn_PL02_800E2E74",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "800B9BEC",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2EE0",
+  "name": "fn_PL02_800E2EE0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 108,
+  "calls": [
+   "800B9BEC",
+   "800E2F4C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E2F4C",
+  "name": "fn_PL02_800E2F4C",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 436,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E3178",
+  "name": "fn_PL02_800E3178",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 400,
+  "calls": [
+   "80024104",
+   "80025548",
+   "800268BC",
+   "80026A04",
+   "800E5EEC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E3308",
+  "name": "fn_PL02_800E3308",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 488,
+  "calls": [
+   "80024104",
+   "800268BC",
+   "80026A04",
+   "80029714",
+   "800BB530",
+   "800BC074",
+   "800E5EEC",
+   "800E5F94"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E34F0",
+  "name": "fn_PL02_800E34F0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 328,
+  "calls": [
+   "80024104",
+   "80025548",
+   "800268BC",
+   "80026A04",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E3638",
+  "name": "fn_PL02_800E3638",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 328,
+  "calls": [
+   "80025548",
+   "800268BC",
+   "80026A04",
+   "800B42D0",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E3780",
+  "name": "fn_PL02_800E3780",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 344,
+  "calls": [
+   "80024104",
+   "80025548",
+   "800268BC",
+   "80026A04",
+   "80029714",
+   "800BB2A4",
+   "800BB530",
+   "800BC074",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E452C",
+  "name": "fn_PL02_800E452C",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 1260,
+  "calls": [
+   "80024104",
+   "800268BC",
+   "80026A04",
+   "800B42D0",
+   "800B42F4",
+   "800BB2A4",
+   "800BB30C",
+   "800E5F5C",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "uint32_t"
+ },
+ {
+  "addr": "800E4BD0",
+  "name": "fn_PL02_800E4BD0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 204,
+  "calls": [
+   "80024104",
+   "800268BC",
+   "80026A04",
+   "800BB2A4",
+   "800E5EEC",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E5DE4",
+  "name": "fn_PL02_800E5DE4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 264,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800B28AC",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E5EEC",
+  "name": "fn_PL02_800E5EEC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 112,
+  "calls": [
+   "800E5F5C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E5F5C",
+  "name": "fn_PL02_800E5F5C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E5F94",
+  "name": "fn_PL02_800E5F94",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 84,
+  "calls": [
+   "80025548"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6104",
+  "name": "fn_PL02_800E6104",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 100,
+  "calls": [
+   "80025548"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6168",
+  "name": "fn_PL02_800E6168",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 112,
+  "calls": [
+   "80026A04",
+   "800B46A4",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E61D8",
+  "name": "fn_PL02_800E61D8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 528,
+  "calls": [
+   "80026A04",
+   "800B4AD0",
+   "800C9680",
+   "800E5F5C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E63E8",
+  "name": "fn_PL02_800E63E8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 164,
+  "calls": [
+   "80026A04",
+   "800B2738",
+   "800B428C",
+   "800C2DB4",
+   "800C2DE0",
+   "800C33D4",
+   "800C36F4",
+   "800C428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E648C",
+  "name": "fn_PL02_800E648C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 64,
+  "calls": [
+   "800E64CC",
+   "800E66A4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E64CC",
+  "name": "fn_PL02_800E64CC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 236,
+  "calls": [
+   "80025BF8",
+   "800E65B8",
+   "800E6628"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6628",
+  "name": "fn_PL02_800E6628",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 124,
+  "calls": [
+   "80026A04",
+   "800B428C",
+   "800BB2A4",
+   "800E5FE8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E66A4",
+  "name": "fn_PL02_800E66A4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 96,
+  "calls": [
+   "800E6704",
+   "800E6748",
+   "800E67A8"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6704",
+  "name": "fn_PL02_800E6704",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 68,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6748",
+  "name": "fn_PL02_800E6748",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 96,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800B42F4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E67A8",
+  "name": "fn_PL02_800E67A8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [
+   "80026A04",
+   "800C1F38"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E67E4",
+  "name": "fn_PL02_800E67E4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6820",
+  "name": "fn_PL02_800E6820",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 436,
+  "calls": [
+   "800258F0"
+  ],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E69D4",
+  "name": "fn_PL02_800E69D4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 136,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6A5C",
+  "name": "fn_PL02_800E6A5C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 132,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6AE0",
+  "name": "fn_PL02_800E6AE0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 424,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6C88",
+  "name": "fn_PL02_800E6C88",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 104,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6CF0",
+  "name": "fn_PL02_800E6CF0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 52,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6D24",
+  "name": "fn_PL02_800E6D24",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 96,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6D84",
+  "name": "fn_PL02_800E6D84",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 464,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6F54",
+  "name": "fn_PL02_800E6F54",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 48,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E6F84",
+  "name": "fn_PL02_800E6F84",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 152,
+  "calls": [
+   "800268BC",
+   "8002B450"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E701C",
+  "name": "fn_PL02_800E701C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 132,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E70A0",
+  "name": "fn_PL02_800E70A0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 352,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7200",
+  "name": "fn_PL02_800E7200",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 284,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7418",
+  "name": "fn_PL02_800E7418",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 452,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E75DC",
+  "name": "fn_PL02_800E75DC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 348,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E78FC",
+  "name": "fn_PL02_800E78FC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 116,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7970",
+  "name": "fn_PL02_800E7970",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 144,
+  "calls": [
+   "800268BC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7A00",
+  "name": "fn_PL02_800E7A00",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7A44",
+  "name": "fn_PL02_800E7A44",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 268,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7B58",
+  "name": "fn_PL02_800E7B58",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 156,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7BFC",
+  "name": "fn_PL02_800E7BFC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 108,
+  "calls": [
+   "80026A04",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7C68",
+  "name": "fn_PL02_800E7C68",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 248,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7D60",
+  "name": "fn_PL02_800E7D60",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 144,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7DF8",
+  "name": "fn_PL02_800E7DF8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 84,
+  "calls": [
+   "80026A04",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7E54",
+  "name": "fn_PL02_800E7E54",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 124,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7ED0",
+  "name": "fn_PL02_800E7ED0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 264,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E7FE0",
+  "name": "fn_PL02_800E7FE0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 168,
+  "calls": [
+   "80026A04",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8090",
+  "name": "fn_PL02_800E8090",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 144,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8120",
+  "name": "fn_PL02_800E8120",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 388,
+  "calls": [
+   "80026A04",
+   "80026AFC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E82A4",
+  "name": "fn_PL02_800E82A4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 240,
+  "calls": [
+   "800268BC",
+   "80026A04",
+   "800B428C"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8558",
+  "name": "fn_PL02_800E8558",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 112,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E85C8",
+  "name": "fn_PL02_800E85C8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 164,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E866C",
+  "name": "fn_PL02_800E866C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 48,
+  "calls": [
+   "80025724",
+   "80025A50"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E869C",
+  "name": "fn_PL02_800E869C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E86D8",
+  "name": "fn_PL02_800E86D8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 216,
+  "calls": [
+   "800258F0",
+   "800BC2FC"
+  ],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E87B0",
+  "name": "fn_PL02_800E87B0",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 264,
+  "calls": [
+   "800258F0",
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E88B8",
+  "name": "fn_PL02_800E88B8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 240,
+  "calls": [
+   "80024104",
+   "800258F0",
+   "800268BC",
+   "8002B450",
+   "800BB2A4",
+   "800C7374"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E89A8",
+  "name": "fn_PL02_800E89A8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 340,
+  "calls": [
+   "800258F0",
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8AFC",
+  "name": "fn_PL02_800E8AFC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 268,
+  "calls": [
+   "800258F0",
+   "800268BC",
+   "800BB2A4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8C08",
+  "name": "fn_PL02_800E8C08",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8C44",
+  "name": "fn_PL02_800E8C44",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 416,
+  "calls": [
+   "80025A50",
+   "80026A04",
+   "800E9250",
+   "800E92EC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8DE4",
+  "name": "fn_PL02_800E8DE4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 376,
+  "calls": [
+   "80025548",
+   "80025A50",
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E8F5C",
+  "name": "fn_PL02_800E8F5C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 452,
+  "calls": [
+   "80024104",
+   "80025548",
+   "80025A50",
+   "80026A04",
+   "8002B450",
+   "800B42F4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E9120",
+  "name": "fn_PL02_800E9120",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 236,
+  "calls": [
+   "80025A50",
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E920C",
+  "name": "fn_PL02_800E920C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 20,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E9220",
+  "name": "fn_PL02_800E9220",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 48,
+  "calls": [
+   "80025724",
+   "80025A50"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E92EC",
+  "name": "fn_PL02_800E92EC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 72,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E9334",
+  "name": "fn_PL02_800E9334",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E9504",
+  "name": "fn_PL02_800E9504",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 1264,
+  "calls": [
+   "80024104",
+   "80025A50",
+   "800268BC",
+   "80026A04",
+   "800B428C",
+   "800B42F4",
+   "800E9AAC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E99F4",
+  "name": "fn_PL02_800E99F4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "80026A04"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E9A2C",
+  "name": "fn_PL02_800E9A2C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "80025724",
+   "80025A50"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800E9AAC",
+  "name": "fn_PL02_800E9AAC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 116,
+  "calls": [
+   "80025548"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800DF52C",
+  "name": "man_PL02_800DF52C",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 312,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "manual": 1
+ },
+ {
+  "addr": "800E0680",
+  "name": "man_PL02_800E0680",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 376,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "manual": 1
+ }
+]

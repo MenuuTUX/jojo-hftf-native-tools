@@ -1,0 +1,1 @@
+{"800176E8": {"seg": "TEXT", "name": "man_800176E8", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 (struct S) and passes it to 80049EDC; returns 80049EDC's $v0 when it is not 1, else the last 800495E0 $v0 of the final polling loop"}}

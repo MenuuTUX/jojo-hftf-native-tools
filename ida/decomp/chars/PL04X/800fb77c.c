@@ -1,0 +1,15 @@
+// sub_800FB77C
+int __fastcall sub_800FB77C(int a1)
+{
+  int v1; // $s0
+
+  v1 = *(_DWORD *)(a1 + 368);
+  if ( *(char *)(a1 + 77) != -1 )
+    return sub_80026A04(a1);
+  *(_WORD *)(v1 + 106) = *(_WORD *)(a1 + 106);
+  *(_WORD *)(v1 + 110) = *(_WORD *)(a1 + 110);
+  sub_800FA614(a1);
+  sub_800268BC(v1, (int)off_80100108);
+  return sub_800AF7EC(v1);
+}
+

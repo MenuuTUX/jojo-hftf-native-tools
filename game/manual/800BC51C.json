@@ -1,0 +1,1 @@
+{"800BC51C": {"seg": "AC_MAIN", "name": "man_800BC51C", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "calls 800BC608 with a1 = 0x10000000 (lui in the delay slot); clamps the halfwords at V+0x2C/0x2E/0x30 (V = word at a0+0x130); sets byte V+0x36 to 1; returns 1"}}

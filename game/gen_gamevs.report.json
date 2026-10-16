@@ -1,0 +1,12 @@
+{
+ "ok": [
+  "800A1880",
+  "800A18BC",
+  "800A19F8",
+  "800A1A18"
+ ],
+ "failed": {
+  "800A1800": "parser: :42:17: before: sub_800A1800",
+  "800A1964": "jpt_ name used as data (IDA names it after the switch, not its address)"
+ }
+}

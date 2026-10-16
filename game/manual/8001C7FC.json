@@ -1,0 +1,1 @@
+{"8001C7FC": {"seg": "TEXT", "name": "man_8001C7FC", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 (index) and $a1 (selector); returns the $v0 of its last 8001EDDC or 800E0B84 call; $a1 passed on to 8003F940 and 80023A1C"}}

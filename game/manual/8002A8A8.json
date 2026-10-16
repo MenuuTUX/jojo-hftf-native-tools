@@ -1,0 +1,1 @@
+{"8002A8A8": {"seg": "TEXT", "name": "man_8002A8A8", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "$v0 at jr ra: 0x80060000 on reset path, old counter+1 in mode 2 (translator returned new+1), else 3 or byte55^1 in mode 3"}}

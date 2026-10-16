@@ -1,0 +1,1 @@
+{"800FDC30": {"seg": "PL02X", "name": "man_800FDC30", "nargs": 1, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "reads $v0 at entry (bne v0,zero at 800FDC48) and returns it unchanged when nonzero; reached through the stub 800FDC28; reads the table at 0x800F4904"}}

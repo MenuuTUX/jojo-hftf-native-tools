@@ -1,0 +1,34 @@
+--- a/runtime/src/gpu.c
++++ b/runtime/src/gpu.c
+@@ -5679,6 +5679,14 @@
+ }
+ 
+ /* Execute textured rectangle (GP0 0x64-0x67) */
++/* JoJo debug hook (see gp0_exec_textured_rect): true only for the frame named by JOJO_DBG_RECT_FRAME. */
++extern uint64_t s_frame_count;
++static int dbg_rect_frame_wanted(void) {
++    static int init, want = -1;
++    if (!init) { const char *e = getenv("JOJO_DBG_RECT_FRAME"); want = e ? atoi(e) : -1; init = 1; }
++    return want >= 0 && (int64_t)s_frame_count == (int64_t)want;
++}
++
+ static void gp0_exec_textured_rect(void) {
+     uint32_t color24 = gp0_cmd_buf[0] & 0xFFFFFFu;
+     int semi_trans = (gp0_cmd_buf[0] >> 25) & 1;
+@@ -5763,6 +5771,13 @@
+         gr_draw_textured_rect_scaled(x0, y0, dw, ws_h, u0, v0, u0 + w, v0 + h,
+                                      clut_x, clut_y, current_texpage());
+-    else
+-        gr_draw_textured_rect(x0, y0, w, h, u0, v0, clut_x, clut_y, current_texpage());
++    else {
++        /* JoJo debug hook (hybrid/psxrecomp_patches/gpu_debug_hooks.patch): env JOJO_DBG_RECT_FRAME=<frame> prints the
++         * arguments of every textured rect of that frame to stderr. Default off. */
++        if (dbg_rect_frame_wanted())
++            fprintf(stderr, "DBG_RECT frame=%llu x=%d y=%d w=%d h=%d u=%d v=%d clut=%u,%u tpage=0x%04x raw=%d word2=0x%08x\n",
++                    (unsigned long long)s_frame_count, x0, y0, w, h, u0, v0, (unsigned)clut_x, (unsigned)clut_y,
++                    (unsigned)current_texpage(), raw_texture, (unsigned)gp0_cmd_buf[2]);
++        gr_draw_textured_rect(x0, y0, w, h, u0, v0, clut_x, clut_y, current_texpage());
++    }
+     ws_repeat_textured_rect_reveal(x0, y0, w, h, u0, v0, clut_x, clut_y);
+ }
+ 

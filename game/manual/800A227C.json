@@ -1,0 +1,1 @@
+{"800A227C": {"seg": "GAMESS", "name": "man_800A227C", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "dispatches on P[6] (P = *0x800A34E4); calls 800A23B4 (queue, direct) and 80025D40; the v1==2 path falls through into 800A2364, inlined here since it shares this frame"}}

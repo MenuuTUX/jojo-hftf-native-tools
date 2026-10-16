@@ -1,0 +1,15 @@
+# Guest cycles per call for the hand-written native groups anim, sched, hit (not in replay): mean reference cycles minus guest
+# cycles the native body still spends in guest callees, per-call harness on the boot route, run phase2-331 (2026-10-14).
+80026804	179	0
+800268BC	143	0
+80026A04	74	0
+80026BA0	525	0
+80026DB8	44	0
+80026DDC	99	0
+80026EC0	68	0
+80026FB8	92	0
+800270C8	169	0
+80029300	347	0
+800AA8E8	245	0
+800AAA9C	86	0
+800ABB0C	35	0

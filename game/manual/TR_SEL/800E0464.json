@@ -1,0 +1,1 @@
+{"800E0464": {"seg": "TR_SEL", "name": "man_TR_SEL_800E0464", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "Generated C calls 800258F0 with a1 = the a2 parameter and a2 = a3 = 0, where the MIPS sets a1 = 1 and passes a2/a3 as received; P+0x6A is stored from a table at 0x800E1FCC indexed by byte P+4; replay mismatch RAM 0x800659ED ref=0x01 nat=0x00."}}

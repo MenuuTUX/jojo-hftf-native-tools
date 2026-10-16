@@ -1,0 +1,1 @@
+Blocked: the retry loop at 80018B74 (back-branch at 80018C0C) calls 80041F10 again from the second pass on, with $a1 left by 80041FC0's tail jal into 80042030 (which uses $a1 as a loop index); 80041F10 reads $a1 (passed to SpuFree on one path), and m->call4 returns only $v0, so that leftover cannot be carried.

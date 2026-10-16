@@ -1,0 +1,1 @@
+{"800FED04": {"seg": "PL02X", "name": "man_800FED04", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "v0 is written (lui at 800FED10) before any read; reads only a0; the function calls 800FF2AC, which is not in the manual queue, through call4"}}

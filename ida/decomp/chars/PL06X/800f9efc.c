@@ -1,0 +1,20 @@
+// sub_800F9EFC
+int __fastcall sub_800F9EFC(int a1)
+{
+  int v2; // $s1
+  int result; // $v0
+
+  v2 = *(_DWORD *)(a1 + 368);
+  sub_80026A04(a1);
+  result = -1;
+  if ( *(char *)(a1 + 77) == -1 )
+  {
+    *(_BYTE *)(a1 + 354) = 0;
+    *(_BYTE *)(a1 + 507) = 0;
+    *(_BYTE *)(a1 + 517) = 0;
+    *(_BYTE *)(v2 + 507) = 0;
+    *(_BYTE *)(v2 + 517) = 0;
+  }
+  return result;
+}
+

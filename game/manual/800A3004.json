@@ -1,0 +1,1 @@
+{"800A3004": {"seg": "GAMESS", "name": "man_800A3004", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "builds a 6-byte record in its own 0x20 frame (sp+0x10..0x17) and passes &record and 0x800A1818 to 800121F0 (man file, called directly with a0, a1); returns that call's $v0; the frame is reproduced with sp_get/sp_set"}}

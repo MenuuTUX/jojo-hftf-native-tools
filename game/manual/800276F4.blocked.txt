@@ -1,0 +1,1 @@
+Local stack buffer (sp+0x10, four halfwords) is passed as the rectangle argument to jal 80027414 and as the argument of jal 8002764C, which the manual interface cannot express.

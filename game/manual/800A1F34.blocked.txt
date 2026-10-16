@@ -1,0 +1,1 @@
+Reads $v1 before writing it (lbu from 4($v1) at 800a1f40 and 800a1f58, both paths); the interface has no parameter for $v1 (only $a0..$a3 and in_v0 for $v0).

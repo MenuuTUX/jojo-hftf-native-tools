@@ -1,0 +1,1 @@
+800A53D8 reads s0, s1, s2 and s5 at entry without setting them (no a-register inputs), exits by branching to 800A57C8 and by falling through into 800A549C with those registers live, and the interface has no way to pass s-registers or to express those exits.

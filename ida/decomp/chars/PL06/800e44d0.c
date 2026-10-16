@@ -1,0 +1,18 @@
+// sub_800E44D0
+int __fastcall sub_800E44D0(int a1)
+{
+  int result; // $v0
+  int v3; // $v0
+
+  sub_80026A04(a1);
+  result = -1;
+  if ( *(char *)(a1 + 77) == -1 )
+  {
+    v3 = *(unsigned __int8 *)(a1 + 8);
+    *(_WORD *)(a1 + 12) = 120;
+    result = v3 + 1;
+    *(_BYTE *)(a1 + 8) = result;
+  }
+  return result;
+}
+

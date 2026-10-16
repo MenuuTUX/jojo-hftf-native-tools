@@ -1,0 +1,1 @@
+{"800E4758": {"seg": "PL00", "name": "man_800E4758", "nargs": 1, "ret": "void", "v0in": 0, "status": "written", "why": "reads $a0 only; switch via jump table 0x800DF124 (read from ram_fight1.bin); case 1 second 80025548 call passes $a1 = 0 though the callee may change $a1 (not modelled)"}}

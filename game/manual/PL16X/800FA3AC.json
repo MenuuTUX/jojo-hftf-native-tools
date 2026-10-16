@@ -1,0 +1,11 @@
+{
+ "800FA3AC": {
+  "seg": "PL16X",
+  "name": "man_PL16X_800FA3AC",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Same instructions as 800E4BAC (PL16); table at 0x800F48F4 (lui 800f; addiu 18676), targets 0x800FA3DC/0x800FA424/0x800FA47C. Each body divides the words at P+0x70 and P+0x74 by 5 with the signed magic multiply and adds 1, 3 or 4 times the quotient; $v0 at jr ra is the quotient of P+0x74 times 1, 3 or 4 (0 out of range). Replay mismatch was 4 bytes of RAM at 0x800DAA60 (ref 0x34, native 0x66); the generated-C fault was not isolated."
+ }
+}

@@ -1,0 +1,1 @@
+{"80010754": {"seg": "TEXT", "name": "man_80010754", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "base = RD32(0x110); loops 3 times over 0x801FC400 (stride 128) and 0x801FEC00 (stride 2048), advancing base by 192 each pass and storing 0x40000404 at base+0x94; returns 0 (final slti)"}}

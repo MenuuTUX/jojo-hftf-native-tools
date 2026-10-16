@@ -1,0 +1,1 @@
+{"800BC698": {"seg": "AC_MAIN", "name": "man_800BC698", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 (struct, slot index at +0x136) and $a1 (passed on to 800BC20C as $a0 and $a1); returns 1, 0, or the word at the slot OR 0x99999900 as the disassembly does"}}

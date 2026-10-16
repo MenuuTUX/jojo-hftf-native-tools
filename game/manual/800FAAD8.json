@@ -1,0 +1,1 @@
+{"800FAAD8": {"seg": "PL02X", "name": "man_800FAAD8", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state machine on byte a0+7 with init block; case 1 returns a countdown or RD8(a0+7)+1; case 2 and 3 return callee $v0 or literals"}}

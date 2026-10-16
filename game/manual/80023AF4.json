@@ -1,0 +1,1 @@
+{"80023AF4": {"seg": "TEXT", "name": "man_80023AF4", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "frame 0x38 via sp_get/sp_set; 5th argument read from the caller's stack (sp+0x48 in this frame); outgoing sp+0x10 (signed a3) and sp+0x14 (5th arg) for man_80023C48; $v0 at jr ra is 0x80089FFF for $a0==128, else 0"}}

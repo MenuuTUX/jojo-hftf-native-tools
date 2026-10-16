@@ -1,0 +1,37 @@
+--- a/runtime/src/main.cpp
++++ b/runtime/src/main.cpp
+@@ -8311,6 +8311,15 @@
+ 
+ /* JoJo Phase 1 hook: called after the host pad state of this vblank has been written to the SIO model. Weak: a no-op without the hybrid glue. */
+ extern "C" __attribute__((weak)) void jojo_pad_frame(void) {}
++static CPUState *s_jojo_active_cpu = nullptr;
++/* CD callbacks are delivered after the guest quantum has returned, with the
++ * active CPUState available. The HLE build supplies the strong implementation;
++ * reference builds keep this no-op. */
++extern "C" __attribute__((weak)) void jojo_cd_frame_tick(CPUState *cpu, uint64_t frame)
++{
++    (void)cpu;
++    (void)frame;
++}
+ 
+ static NetplayVblankEpilogue sdl_vblank_present_body(void) {
+     NetplayVblankEpilogue ep{};
+@@ -8347,6 +8356,10 @@
+     int override = -1;
+     int override_p2 = -1;
+ #endif
++    /* The current guest quantum has completed, so native CD events may call
++     * back into guest loader code without interrupting a CPS execution slice. */
++    if (s_jojo_active_cpu)
++        jojo_cd_frame_tick(s_jojo_active_cpu, s_frame_count);
+ 
+     psx_local_mouse_begin(sdl_window, local_mouse_live(override));
+     {
+@@ -19654,6 +19667,7 @@
+     /* Initialize CPU state. */
+     CPUState cpu;
+     std::memset(&cpu, 0, sizeof(cpu));
++    s_jojo_active_cpu = &cpu;
+     /* R3000A load-delay interlock init (Beetle: BACKED_LDWhich=0x20 = no pending
+      * load; ReadFudge=0 so the first load gets no fudge). Rest is correctly 0. */
+     cpu.ld_which_t = 0x20;

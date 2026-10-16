@@ -1,0 +1,1 @@
+{"80019588": {"seg": "TEXT", "name": "man_80019588", "nargs": 3, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "uploads ten sprite-sheet pieces via LoadImage/80027414 from globals 0x800797B0 (RECT), 0x80079618, 0x800796A0; no stack buffers; a2 is passed on unchanged to the first LoadImage, a1 is unused; returns the last 80027414 $v0"}}

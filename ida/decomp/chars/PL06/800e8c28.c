@@ -1,0 +1,11 @@
+// sub_800E8C28
+int __fastcall sub_800E8C28(int a1)
+{
+  int v2; // $v0
+  int v3; // $v0
+
+  v2 = sub_800E8B64(a1, *(_DWORD *)(a1 + 368), 2);
+  v3 = sub_800E8B64(v2, a1, 1);
+  return sub_800E8B64(v3, a1, 0);
+}
+

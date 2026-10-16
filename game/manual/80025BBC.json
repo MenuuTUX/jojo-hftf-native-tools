@@ -1,0 +1,1 @@
+{"80025BBC": {"seg": "TEXT", "name": "man_80025BBC", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "compares signed halves at 0x8006D48C and 0x8006D48A; equal returns 0; else increments the half at 0x8006D48C and returns 0x80073CC4 + 16 * index"}}

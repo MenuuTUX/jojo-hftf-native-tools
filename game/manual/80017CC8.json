@@ -1,0 +1,1 @@
+{"80017CC8": {"seg": "TEXT", "name": "man_80017CC8", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "if a0&0xFF == 5 sets flag 0x80079231, else copies 8 bytes from a1 to 0x80079228 and sets flag 0x8007923A; returns 1 on both paths (the original also leaves 0x80080000 in $v1, not representable in this interface)"}}

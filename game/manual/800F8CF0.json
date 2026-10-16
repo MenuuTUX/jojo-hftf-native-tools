@@ -1,0 +1,1 @@
+{"800F8CF0": {"seg": "PL02X", "name": "man_800F8CF0", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "a0 is the actor pointer; first-entry path (byte +7 == 0) tail-calls 800268BC; otherwise state machine on byte +7 with calls 80026A04, 80025548 and 800C1F38; returns $v0 as the disasm leaves it"}}

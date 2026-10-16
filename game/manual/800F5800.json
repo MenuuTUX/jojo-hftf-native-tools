@@ -1,0 +1,1 @@
+{"800F5800": {"seg": "PL02X", "name": "man_800F5800", "nargs": 1, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "reads $v0 at entry (flag: nonzero skips the 800F5AD0 test); chain of calls on a0, returns the $v0 of the call that stops it"}}

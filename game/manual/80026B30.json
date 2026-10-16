@@ -1,0 +1,1 @@
+{"80026B30": {"seg": "TEXT", "name": "man_80026B30", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "indexes three tables by byte at a0+0xB1; stores words to a0+0xA0/0xA4 and bytes to a0+0xB2/0xB3; returns the second table byte left in v0"}}

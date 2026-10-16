@@ -1,0 +1,1 @@
+{"8002917C": {"seg": "TEXT", "name": "man_8002917C", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "clears byte 0x8008EBC1, edits the struct at the pointer stored in 0x8005AA48 (bytes +8, +0, +1, +2, +3), then returns v0 of 800173E4(byte 0x8006CE58)"}}

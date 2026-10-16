@@ -1,0 +1,47 @@
+{
+ "800F591C": {
+  "name": "man_PL0BX_800F591C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL0BX",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C read 0x80100C94 for the byte-0 call argument; the lui v0,0x8010 / lw a1,-0x1a40(v0) pair reads 0x800FE5C0 (RD32 of that address is 0x80100C94: dereferenced again). The generated C also passed 0 for $a1..$a3 on the 80026A04 and 800AF7EC calls where the MIPS passes the caller's values on."
+ },
+ "800F59A0": {
+  "name": "man_PL0BX_800F59A0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL0BX",
+  "status": "written",
+  "v0in": 0,
+  "why": "Same lui/lw pair as 800F591C (0x800FE5C0; the generated C read 0x80100C94, the loaded word dereferenced again). The generated C passed 0 for $a1..$a3 on every call. The final call 800BB7BC takes $a1 as the last value set (GUESS, callee clobbers not modelled)."
+ },
+ "800F6938": {
+  "name": "man_PL0BX_800F6938",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL0BX",
+  "status": "written",
+  "v0in": 0,
+  "why": "Same lui/lw pair as 800F591C (0x800FE5C0; the generated C read 0x80100C94, the loaded word dereferenced again). The generated C passed 0 for $a1..$a3 on every call. The final call 800BB7BC takes $a1 as the last value set (GUESS, callee clobbers not modelled)."
+ },
+ "800F69C4": {
+  "name": "man_PL0BX_800F69C4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL0BX",
+  "status": "written",
+  "v0in": 0,
+  "why": "Same lui/lw pair as 800F591C (0x800FE5C0; the generated C read 0x80100C94, the loaded word dereferenced again). The generated C passed 0 for $a1..$a3 on the 80026A04, 800B46A4 and 800AF7EC calls. Returns 8 or -1 on the early exits as the MIPS does."
+ },
+ "800F6F48": {
+  "name": "man_PL0BX_800F6F48",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "PL0BX",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hex-Rays wrote the 16-way jr table (lw v0,0(v1) from 0x800F4800 + 4*(a1-3), where the index is the signed byte a1-3) as a switch on the byte with a default of 0x800F0000 (the lui half of 0x800F4800 without the addiu); the native run returned that value. The table targets are 800F6FF4, 800F6FFC, 800F7018, 800F7038 and 800F7078; 800F7078 returns the table value in $v0 as the MIPS does."
+ }
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "name": "boss_09_B_00_0A",
+  "mode": "vs",
+  "p1": "00",
+  "p2": "0A",
+  "stage": 0,
+  "seed": 700,
+  "end": 22000,
+  "force_p2": "09"
+ },
+ {
+  "name": "boss_09_A_03_0F",
+  "mode": "vs",
+  "p1": "03",
+  "p2": "0F",
+  "stage": 5,
+  "seed": 701,
+  "end": 22000,
+  "force_p1": "09"
+ },
+ {
+  "name": "boss_0C_B_05_11",
+  "mode": "vs",
+  "p1": "05",
+  "p2": "11",
+  "stage": 12,
+  "seed": 702,
+  "end": 22000,
+  "force_p2": "0C"
+ },
+ {
+  "name": "boss_0C_A_08_14",
+  "mode": "vs",
+  "p1": "08",
+  "p2": "14",
+  "stage": 24,
+  "seed": 703,
+  "end": 22000,
+  "force_p1": "0C"
+ },
+ {
+  "name": "boss_0D_B_0B_17",
+  "mode": "vs",
+  "p1": "0B",
+  "p2": "17",
+  "stage": 28,
+  "seed": 704,
+  "end": 22000,
+  "force_p2": "0D"
+ },
+ {
+  "name": "boss_0D_A_10_00",
+  "mode": "vs",
+  "p1": "10",
+  "p2": "00",
+  "stage": 34,
+  "seed": 705,
+  "end": 22000,
+  "force_p1": "0D"
+ },
+ {
+  "name": "boss_15_B_12_02",
+  "mode": "vs",
+  "p1": "12",
+  "p2": "02",
+  "stage": 36,
+  "seed": 706,
+  "end": 22000,
+  "force_p2": "15"
+ },
+ {
+  "name": "boss_15_A_16_05",
+  "mode": "vs",
+  "p1": "16",
+  "p2": "05",
+  "stage": 3,
+  "seed": 707,
+  "end": 22000,
+  "force_p1": "15"
+ }
+]

@@ -1,0 +1,4 @@
+800AD604 soft-float helpers 8003D1D0/8003D3C0: Hex-Rays result is not faithful (v0 and caller-frame RAM differ, live and replay)
+800AD994 soft-float helpers 8003D1D0/8003D3C0: native v0 0x3F800000 vs reference 0x00010000 (replay phase2-133)
+800ADA94 soft-float helpers 8003D1D0/8003D3C0: caller-frame RAM differs (replay phase2-133)
+800BC51C one RAM byte at 0x800A60B3 differs (replay phase2-133); not yet diagnosed

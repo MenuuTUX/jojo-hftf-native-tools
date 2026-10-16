@@ -1,0 +1,29 @@
+{
+ "800F652C": {
+  "name": "man_PL17X_800F652C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL17X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS with the same branch and delay-slot order. The replay mismatch was 1 byte of RAM at 0x800D4908 (ref 0x68, native 0x00); the generated-C fault was not isolated. $a1 and $a3 are passed on unchanged to 800af7ec/80026a04 on some paths, $a2 is set to 1 at entry (nargs 4). $s1 is the caller's value on the path to 65cc. $v0 at jr ra is the callee's $v0 from the final jal 80026a04, or 0 through 66fc."
+ },
+ "800FAE7C": {
+  "name": "man_PL17X_800FAE7C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL17X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Covers the whole routine 800FAE7C..800FAF44: the 44-byte part falls through into 800FAEA8 (160 bytes, split by IDA), whose code is included inline with $v0 and $v1 as the first part leaves them. The generated C called 800FAEA8 through call4, dropping $v0 (lbu of 0xb) and $v1 (the struct pointer). Replay mismatch was 10 bytes of RAM (first at 0x800D490F, ref 0x00, native 0x7C). $a1 is set before the jal 800268bc (a1 = word at 0x800FD12C); $a2, $a3 pass through; $v0 at jr ra is the callee's."
+ },
+ "800FB5E8": {
+  "name": "man_PL17X_800FB5E8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL17X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS. Same instructions as 800E6860 (PL10) with 0x1AA/0x1A9 as the stored $v0 values (checked by diffing the disassemblies). Replay mismatch was ref v0 0x1AA, native 0x1A9; the generated-C fault was not isolated. $a1, $a2 are set before the one jal 80025548 and $a3 is passed on unchanged (nargs 4)."
+ }
+}

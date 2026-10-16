@@ -1,0 +1,1 @@
+{"800252C0": {"seg": "TEXT", "name": "man_800252C0", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "initialises 32 table entries at 0x80065EE8 and the 0x8010D800 buffers; returns v0 = 0x80070000 left by lui at 800252E4"}}

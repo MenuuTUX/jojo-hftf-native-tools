@@ -1,0 +1,1 @@
+{"800A1F1C": {"seg": "GAMESS", "name": "man_800A1F1C", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "falls through into sub_800A1F34, which reads $v0 and $v1 at entry; its body (no calls) is inlined with $v1 = RD32(0x800A34E8) and $a1 = 0x80060000 set by the stub"}}

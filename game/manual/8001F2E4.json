@@ -1,0 +1,1 @@
+{"8001F2E4": {"seg": "TEXT", "name": "man_8001F2E4", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "parked", "why": "parked 2026-10-14 (cost refit test uses the generated version); atomicity test: callees through guest calls so interrupts can land mid-loop"}}

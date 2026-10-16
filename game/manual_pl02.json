@@ -1,0 +1,20 @@
+{
+ "800DF52C": {
+  "name": "man_PL02_800DF52C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL02",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C dereferenced each loaded word again: it read RD32 of 0x800EB0C8, 0x800EB280 and 0x800EB230 (the loaded values) where the MIPS loads the words at 0x800EA5D8, 0x800EA5E8 and 0x800EA5E4 and passes them on. It also passed 0 for $a2 and $a3. Two paths: the main path and the 800268BC early return."
+ },
+ "800E0680": {
+  "name": "man_PL02_800E0680",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL02",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C dereferenced the first loaded word again (RD32(0x800EACEC) where the MIPS loads 0x800EACEC from 0x800EA5A4 and passes it). The second call word 0x800EAD12 was already right. Branch structure follows the MIPS delay slots; $a1 passes through until the first 800268BC load (GUESS after that)."
+ }
+}

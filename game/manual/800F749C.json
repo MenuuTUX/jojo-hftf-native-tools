@@ -1,0 +1,1 @@
+{"800F749C": {"seg": "PL02X", "name": "man_800F749C", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "copies 28 words from 0x800FF544 to *(a0+0x12C); then sets bytes at +0xB0, +0xB8, +0xB1, +0xBA and halfword +0x84; returns the byte at +0x136"}}

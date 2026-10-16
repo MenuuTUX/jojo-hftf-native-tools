@@ -1,0 +1,1 @@
+Calls 8002074C, which reads t0 before writing it (80020764: andi v0,t0,1, the flag byte carried over from the previous call and from the caller); m->call4 can neither pass in nor return t0, so the state cannot be carried.

@@ -1,0 +1,1 @@
+{"800294C4": {"seg": "TEXT", "name": "man_800294C4", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "$a0..$a3 are passed on unchanged to 8002816C (nargs 4); v0 is written before any read; returns the $v0 left at jr ra on each path"}}

@@ -1,0 +1,11 @@
+{
+ "800FC060": {
+  "seg": "PL10X",
+  "name": "man_PL10X_800FC060",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Same instructions as 800E6860 (PL10), checked by diffing the disassembly of PL10X.BIN at 0x800F4800 against PL10.BIN at 0x800DF000: only branch and j targets differ. $v0 at jr ra is 0x2004 when the byte at source+0xF8 equals $a0 & 0xff, else 0x2003; the gen C returned 0x2003 where the reference returns 0x2004."
+ }
+}

@@ -1,0 +1,1 @@
+{"800C5004": {"seg": "AC_MAIN", "name": "man_800C5004", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state byte at +7 selects the branch; state 0 calls man_800B4FCC with $v0 = 16; state 1 returns (halfword at +0xC minus 1) shifted left 16 or calls 800B4AD0"}}

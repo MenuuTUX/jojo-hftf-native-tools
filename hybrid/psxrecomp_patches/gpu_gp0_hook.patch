@@ -1,0 +1,27 @@
+--- a/runtime/src/gpu.c
++++ b/runtime/src/gpu.c
+@@ -7558,9 +7558,16 @@
+  * rasterization / batching / VRAM transfer work on the emu thread — as its
+  * own phase so it is separable from the guest code that issued the write.
+  * Covers both the MMIO store chokepoint and DMA channel-2 feeds. */
++/* JoJo Phase 1 hooks (hybrid/psxrecomp_patches/gpu_gp0_hook.patch): every GP0 and GP1 word, from MMIO stores and from DMA feeds,
++ * passes through here. Weak: a no-op without the hybrid glue. The store PC is g_debug_last_store_pc, the caller's $ra is
++ * debug_guest_ra(). */
++extern __attribute__((weak)) void jojo_gp0_word(uint32_t val);
++extern __attribute__((weak)) void jojo_gp1_word(uint32_t val);
++
+ void gpu_write_gp0(uint32_t val) {
+     extern int g_exec_phase;
+     int prev_phase = g_exec_phase;
++    if (jojo_gp0_word) jojo_gp0_word(val);
+     g_exec_phase = 4;
+     gpu_write_gp0_body(val);
+     g_exec_phase = prev_phase;
+@@ -7709,6 +7716,7 @@
+ 
+ void gpu_write_gp1(uint32_t val) {
+     uint32_t cmd = (val >> 24) & 0x3F;
++    if (jojo_gp1_word) jojo_gp1_word(val);
+ 
+     switch (cmd) {
+         case 0x00: gp1_reset(); break;

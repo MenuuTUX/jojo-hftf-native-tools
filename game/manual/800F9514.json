@@ -1,0 +1,1 @@
+{"800F9514": {"seg": "PL02X", "name": "man_800F9514", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state machine on byte a0+7; returns the $v0 of the last call or the literal the MIPS leaves in $v0 (0x50000, 0x4000, -16384, 35, -1)"}}

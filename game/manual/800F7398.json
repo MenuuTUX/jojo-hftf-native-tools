@@ -1,0 +1,1 @@
+{"800F7398": {"seg": "PL02X", "name": "man_800F7398", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "branches on byte a0+8: calls 800F7428 (direct) or 800F73D8 (guest call), returns its $v0"}}

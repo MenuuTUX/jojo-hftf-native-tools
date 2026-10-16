@@ -1,0 +1,1 @@
+{"80023C48": {"seg": "TEXT", "name": "man_80023C48", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "voice command dispatcher: 0x50-byte frame, 5th and 6th args on the stack (sp+0x60, sp+0x64), 4 outgoing stack words for 8003FA90, recursive call to itself via man_80023C48; $v0 at jr ra per case (0 on 12..15, 0x8002409C via the jump table for 1..7 and 10)"}}

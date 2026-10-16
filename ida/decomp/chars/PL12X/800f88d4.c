@@ -1,0 +1,24 @@
+// sub_800F88D4
+int __fastcall sub_800F88D4(int a1)
+{
+  bool v2; // dc
+  int result; // $v0
+  int v4; // $v1
+
+  v2 = sub_800B9E98(a1, (__int16 *)dword_80100194, (_WORD *)(a1 + 730)) == 0;
+  result = 0;
+  if ( !v2 )
+  {
+    result = 0;
+    if ( (((int)*(unsigned __int8 *)(a1 + 401) >> *(_BYTE *)(a1 + 520)) & 1) == 0 )
+    {
+      v4 = *(unsigned __int8 *)(a1 + 514);
+      *(_BYTE *)(a1 + 518) = 4;
+      if ( v4 == 0 )
+        sub_800F8B1C(a1, 4);
+      return 1;
+    }
+  }
+  return result;
+}
+

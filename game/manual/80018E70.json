@@ -1,0 +1,1 @@
+{"80018E70": {"seg": "TEXT", "name": "man_80018E70", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "calls DsIntToPos(s0+8 with [s0+12]) once, then loops 80049824(byte [s0+42], s0+8, 6, 8001824C, -1) until nonzero; sets byte [s0+40]=4 and increments byte [s0+68], returning it"}}

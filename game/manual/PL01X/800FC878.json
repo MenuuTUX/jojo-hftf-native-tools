@@ -1,0 +1,11 @@
+{
+ "800FC878": {
+  "seg": "PL01X",
+  "name": "man_PL01X_800FC878",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Generated C passed literal 0 for $a2/$a3 at the 800bb2a4, 800258f0, 800268bc and 80024104 calls, and it dropped the callee leftovers that the MIPS hands to the next jal (800258f0 into 800268bc at 800fca6c, 800268bc into 80024104 and 80026a04). The 80026a04 call also took the wrong registers. The rewrite follows the MIPS blocks and passes the entry or leftover registers as each jal sees them (read with m->exit_reg right after the call); delay-slot writes run on both paths."
+ }
+}

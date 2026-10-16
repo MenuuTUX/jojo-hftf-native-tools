@@ -1,0 +1,1 @@
+Path 8002aa4c (byte [a0+4] not 0 or 1, 8008EBD0 != 0, [a0+2] == 0) jumps to 8002ab58 with s3/s4/s5 unset; caller's s3 is read at 8002ab60, s4 at 8002acb8, s5 at 8002adfc.

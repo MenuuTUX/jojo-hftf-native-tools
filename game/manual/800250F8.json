@@ -1,0 +1,1 @@
+{"800250F8": {"seg": "TEXT", "name": "man_800250F8", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "table clear; base is the address 0x8006CE30 (a0==3) or 0x80078244 (else), not the word at it (translator dereferenced it); returns 127 (last v0 written before jr ra)"}}

@@ -1,0 +1,1 @@
+{"8001D194": {"seg": "TEXT", "name": "man_8001D194", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "0x30-byte frame, two RECTs at sp+0x10 ({0,480,384,8} with 0x8010A000, {0,488,384,18} with 0x8010D800) passed to LoadImage (80036348) and 80027414; sets 0x800797B8, global bytes and words in 0x80089F50..0x80089FBC; returns 44"}}

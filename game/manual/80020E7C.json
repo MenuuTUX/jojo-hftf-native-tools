@@ -1,0 +1,1 @@
+{"80020E7C": {"seg": "TEXT", "name": "man_80020E7C", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "scans 12-byte entries at *0x80089F48 (count 0x80081BC8); clears and returns the first occupied entry with byte+2 == 0, else clears and returns the occupied entry with the lowest nonzero byte+2; matches MIPS 0x80020E7C..0x80020F1C"}}

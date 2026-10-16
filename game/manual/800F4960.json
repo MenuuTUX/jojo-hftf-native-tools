@@ -1,0 +1,1 @@
+{"800F4960": {"seg": "PL02X", "name": "man_800F4960", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "$a0 = struct A; copies 29 words from 0x800FF364 to A+0x12C; fills the struct at A+0x130; returns 0x800FF33C (in $v0 at jr ra); $a1..$a3 are written before any read or not used"}}

@@ -1,0 +1,1 @@
+{"800193A8": {"seg": "TEXT", "name": "man_800193A8", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "works on global block 0x80079208 only; $a0, $a1, $a2 written before read (dummies, nargs 4 keeps a3 as parameter 4); $a3 never written, passed on to 800424E0, 80042670 and 80018EE8; always returns 1 (v0 = 1 on every exit)"}}

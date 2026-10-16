@@ -1,0 +1,74 @@
+{
+ "800DF32C": {
+  "name": "man_TR_SEL_800DF32C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C passes 0,0,0,0 to 800df624, 800dfad4, 800df6a8 and 800e0054 and 7,0,0,0 to 80029300, and passes v5 as a1 to 8001f0a8; the MIPS passes the table record, S=0x80066C48, a2, a3, and the registers each callee left (read via exit_reg), with the record chosen by bit 0 of S+0x22 and sp+0x10 saved."
+ },
+ "800DF3FC": {
+  "name": "man_TR_SEL_800DF3FC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Same call structure as 800DF32C with the record selection inverted (bit 0 of S+0x22 set selects 0x800E2A78); the generated C passes zeros where the MIPS passes the record pointer, S, a2, a3 and the registers each callee left (read via exit_reg), so the calls differ from the MIPS."
+ },
+ "800DFA7C": {
+  "name": "man_TR_SEL_800DFA7C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C is a constant return of 0 (gen_tr_sel.c fn_TR_SEL_800DFA7C); the MIPS reads signed bytes +5 and +0x25 of 0x800E2A58 and returns 1 when either is 11, 14 or 17; replay mismatch v0 ref=1 nat=0."
+ },
+ "800DFFE8": {
+  "name": "man_TR_SEL_800DFFE8",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C stores 0 then 1 and returns 1 unconditionally (gen_tr_sel.c fn_TR_SEL_800DFFE8); the MIPS tests halfword P+0x10 bits 0x8000, 0x2000, 0x1000 and 0x4000 to choose the stored byte and the 1/2 return; replay mismatch v0 ref=2 nat=1."
+ },
+ "800E0208": {
+  "name": "man_TR_SEL_800E0208",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C never calls 800258F0 and returns constants 104 or 12 (gen_tr_sel.c fn_TR_SEL_800E0208_body); the MIPS sets the fields, then jal 800258f0 with a0 = P, a1 = 1, a2/a3 as received, and returns its $v0; replay mismatch v0 ref=0x80065DEC nat=0x68."
+ },
+ "800E02CC": {
+  "name": "man_TR_SEL_800E02CC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C passes a2 = 0 and a3 = 0 to jal 800258f0 where the MIPS passes a2 = 1 (addiu at 800e0300) and a3 as received; the RAM mismatch at 0x800656F8 (ref=0x50 nat=0x01) was not traced to a single store."
+ },
+ "800E0464": {
+  "name": "man_TR_SEL_800E0464",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C calls 800258F0 with a1 = the a2 parameter and a2 = a3 = 0, where the MIPS sets a1 = 1 and passes a2/a3 as received; P+0x6A is stored from a table at 0x800E1FCC indexed by byte P+4; replay mismatch RAM 0x800659ED ref=0x01 nat=0x00."
+ },
+ "800E0638": {
+  "name": "man_TR_SEL_800E0638",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TR_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C differs from the MIPS in the return value and the table tails (replay mismatch v0 ref=0xB2 nat=0x10A8, RAM 0x80065752); the MIPS returns the untruncated 32-bit lhu+0x68 (table 0x800E1FF4) or lhu+0x28 (table 0x800E2064); the exact generated fault was not traced."
+ }
+}

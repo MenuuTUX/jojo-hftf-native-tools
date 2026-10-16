@@ -1,0 +1,17 @@
+--- a/runtime/src/main.cpp
++++ b/runtime/src/main.cpp
+@@ -8318,2 +8318,9 @@
+ }
++/* Same point, for the memory card adapter (hybrid/jojo_saves.c). */
++extern "C" __attribute__((weak)) void jojo_saves_frame_tick(CPUState *cpu, uint64_t frame)
++{
++    (void)cpu;
++    (void)frame;
++}
+@@ -8366,3 +8373,5 @@
+-    if (s_jojo_active_cpu)
+-        jojo_cd_frame_tick(s_jojo_active_cpu, s_frame_count);
++    if (s_jojo_active_cpu) {
++        jojo_cd_frame_tick(s_jojo_active_cpu, s_frame_count);
++        jojo_saves_frame_tick(s_jojo_active_cpu, s_frame_count);
++    }

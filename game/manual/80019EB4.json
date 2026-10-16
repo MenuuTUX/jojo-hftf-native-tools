@@ -1,0 +1,1 @@
+{"80019EB4": {"seg": "TEXT", "name": "man_80019EB4", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "no argument registers read (all set before use); globals only; returns the $v0 of 80027414"}}

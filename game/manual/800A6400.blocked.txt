@@ -1,0 +1,1 @@
+Blocked: not code. Zero padding, then a table of pointer words (0x800B94C8 onward from 800A6414); the disasm and IDA pseudocode are decode artefacts.

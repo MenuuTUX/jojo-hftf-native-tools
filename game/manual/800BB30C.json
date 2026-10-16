@@ -1,0 +1,1 @@
+{"800BB30C":{"seg":"AC_MAIN","name":"man_800BB30C","nargs":4,"ret":"uint32_t","v0in":0,"status":"written","why":"800BB34C loads a signed byte at 80066CC4, not its address; sets a2 to actor and passes a3 unchanged to 800BB490; preserves the 24-byte guest call frame"}}

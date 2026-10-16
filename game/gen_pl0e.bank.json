@@ -1,0 +1,572 @@
+{
+ "800DF944": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800DF980": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800DFB5C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800DFCF4": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800DFD30": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800DFDBC": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 10,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800DFE8C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 11,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800DFEE0": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 5,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0040": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0198": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 5,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E03F8": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E04AC": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E054C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0598": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E05E4": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E06D8": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E07F8": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E08C8": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0928": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0998": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0B04": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0B40": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 5,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E0D7C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 6,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E12E4": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 11,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E1904": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 4,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E1D24": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 6,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E25A8": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E29A8": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E2A68": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 10,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E2B1C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E3004": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 10,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E3058": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E3E78": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 3,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E445C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 5,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E44F0": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E452C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 9,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4634": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E46C0": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 3,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E48AC": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E49E4": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4A64": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 4,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4AB0": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 3,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4C4C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4C88": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 5,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4D5C": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 4,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4EE0": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 11,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4F18": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E4FB4": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 6,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E50C8": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 5,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E5254": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 12,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E5284": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 10,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E52C0": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 6,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E59F4": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 10,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E5BE0": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 5,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E6454": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 8,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E6468": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 7,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ },
+ "800E6498": {
+  "group": "pl0e",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 4,
+  "replay_runs": [
+   "phase2-1543"
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"800A6064": {"seg": "AC_MAIN", "name": "man_800A6064", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "tail-wraps 80025280 (jal, then return); $v0 passed through; the 64-bit $v1 of the callee is not returned by this interface"}}

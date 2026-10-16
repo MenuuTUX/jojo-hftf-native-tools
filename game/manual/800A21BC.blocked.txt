@@ -1,0 +1,1 @@
+800A21BC is a loop body entered from code outside the listing (branch target 800A21B4, not known to disasm.py): it reads s0..s5 and v0 set by that predecessor code, its epilogue restores s-registers from the predecessor's frame, and its exit branches back to 800A21B4; the interface has no way to pass s-registers or to make that branch.

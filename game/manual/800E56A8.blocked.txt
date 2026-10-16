@@ -1,0 +1,1 @@
+Mid-function entry with no prologue: reads $s0, $s1, $s3 and $v0 before writing them, and its epilogue restores ra and s0..s3 from the caller's stack frame (lw ra,0x20(sp) then jr ra); the interface cannot pass saved registers in.

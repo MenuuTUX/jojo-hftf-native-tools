@@ -1,0 +1,1 @@
+{"80024F20": {"seg": "TEXT", "name": "man_80024F20", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "zeroes 0xF3C bytes at 0x800782B8; calls man_80024FD0(0), (1), (2), man_800250F8(0), then returns man_80025194(0). a1..a3 are passed on unchanged to the first jal (80024FD0 ignores them, nargs 1), so nargs is 4 by the rule; nothing reads them"}}

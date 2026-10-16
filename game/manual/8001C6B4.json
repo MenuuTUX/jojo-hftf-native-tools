@@ -1,0 +1,1 @@
+{"8001C6B4": {"seg": "TEXT", "name": "man_8001C6B4", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "calls 8001ED60(0x207,0,0,0), writes a 4-short rect at 0x800797B0, calls 80036348 (LoadImage) and returns the v0 of 80027414(2, rect, 0x80115800)"}}

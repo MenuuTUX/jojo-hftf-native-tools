@@ -1,0 +1,1 @@
+800A50A4 is a fragment of a larger routine: it reads a0, v0 and s0, s1, s2, s4, s5 at entry without setting them, exits by branching to 800A518C and 800A57C8 and by falling through into 800A517C, and the interface has no way to pass s-registers or express those exits.

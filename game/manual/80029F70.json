@@ -1,0 +1,1 @@
+{"80029F70": {"seg": "TEXT", "name": "man_80029F70", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "signed compares in the 8002A6F4/7B8/830 helpers (translator used unsigned); tail stores now write 0x80066DE4/DE8 (translator stored through RD8 of those addresses); returns 0x80066D70 or 8002A8A8's v0"}}

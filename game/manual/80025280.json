@@ -1,0 +1,1 @@
+{"80025280": {"seg": "TEXT", "name": "man_80025280", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "zeroes two adjacent 152-byte ranges at 0x80066CD8 and 0x80066D70, sets byte 0x80066D72 = 1; returns $v0 = 1 (the original also leaves $v1 = 0x80060000, not representable)"}}

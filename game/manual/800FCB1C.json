@@ -1,0 +1,1 @@
+{"800FCB1C": {"seg": "PL02X", "name": "man_800FCB1C", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "fills a motion record from tables at 0x800FFA14/0x800FFA1C, then tail-calls 800268BC with off_8010239C; returns its $v0"}}

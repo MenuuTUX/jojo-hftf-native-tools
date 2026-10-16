@@ -1,0 +1,1 @@
+{"80028E08": {"seg": "TEXT", "name": "man_80028E08", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "menu box builder; $a0 = option index (low byte); $a1..$a3 pass through unchanged to 80028D9C; local records at sp+0x10..0x17 passed to man_800121F0 (frame 0x30 via sp_get/sp_set); ret is the $v0 of man_800121F0 or the table count or 2"}}

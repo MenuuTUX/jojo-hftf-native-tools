@@ -1,0 +1,29 @@
+{
+ "800E30CC": {
+  "name": "man_PL19_800E30CC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL19",
+  "status": "written",
+  "v0in": 0,
+  "why": "generated C passed uninitialized v5 and literal 0 for the callee arguments and returned the wrong paths; the MIPS passes $a0 = P (and $a1..$a3 unchanged) to 800E3BCC, reads P+0x80 and 0x1FA/0x4E/0x4D bytes, and returns $v0 = 3, 1, a0+1, 129, or the callee result (800BB784, 80026AFC) per the delay-slot paths"
+ },
+ "800E3380": {
+  "name": "man_PL19_800E3380",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL19",
+  "status": "written",
+  "v0in": 0,
+  "why": "generated C passed uninitialized v5 and literal 0 for the callee arguments; the MIPS calls 800E3BCC with $a0 = P and $a1..$a3 unchanged, then 800BB784, and on the a0 not 0/1 path calls 80026A04 without the $4E == 129 test that 800E30CC has; returns $v0 = 3, 1, a0+1, 129-free paths, or the callee result"
+ },
+ "800E3A90": {
+  "name": "man_PL19_800E3A90",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL19",
+  "status": "written",
+  "v0in": 0,
+  "why": "generated C passed uninitialized v5 and literal 0 for the callee arguments; the MIPS never calls 800BB784 in this function (0x6A/0x6E copy then branch on P+6), so $a1 stays the entry value at the 80026AFC and 80026A04 calls; returns $v0 = 3, 1, a0+1, or the 80026AFC result"
+ }
+}

@@ -1,0 +1,1 @@
+{"80012538": {"seg": "TEXT", "name": "man_80012538", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "$a0 (struct) and $a1 (string) read; $a2/$a3 written before read. Early return 25 when the slot index is 25. Calls 8001277C (not in the queue) with a0, a1, 3, s0 when the type byte is neither 0 nor 10."}}

@@ -1,0 +1,11 @@
+{
+ "800E90FC": {
+  "name": "man_PL05_800E90FC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL05",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS as goto blocks. The table at 0x800DF204 (15 words, index = lbu 0x1fa(s0) - 1) is dispatched on the word value; the table-to-epilogue paths return the table word in $v0 (0x800E97C4). Delay slots of the bne at 9138 and 95b4 run on both paths; $a1..$a3 are passed to 80025bf8/80025548 and reloaded with gpr_get after each call. The generated switch's case labels agree with the table indices, so the cause of the generated v0 0x800E0000 mismatch was not isolated."
+ }
+}

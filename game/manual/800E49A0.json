@@ -1,0 +1,1 @@
+{"800E49A0": {"seg": "PL00", "name": "man_800E49A0", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state machine on the byte at a0+7 (jump table at 800DF13C, cases 0..5, default returns 0x800E0000); a2 and a3 pass through to callees, a1 is loaded from a0+0x17C at entry"}}

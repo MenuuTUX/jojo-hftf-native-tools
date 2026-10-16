@@ -1,0 +1,5 @@
+{
+ "800ABB0C": {"name": "hit_can_be_hit", "nargs": 2},
+ "800AAA9C": {"name": "hit_box_overlap", "nargs": 4},
+ "800AA8E8": {"name": "hit_test", "nargs": 3}
+}

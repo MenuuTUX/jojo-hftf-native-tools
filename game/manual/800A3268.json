@@ -1,0 +1,1 @@
+{"800A3268": {"seg": "GAMESS", "name": "man_800A3268", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state step on struct a0 keyed by byte p[6]; the signed byte 0x800A36E8 < 0 path tail-calls 800A3378 with a1..a3 passed on unchanged (nargs 4); returns 1/0/3 or the callee's $v0 as the original does"}}

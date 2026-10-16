@@ -1,0 +1,1 @@
+{"800179A8": {"seg": "TEXT", "name": "man_800179A8", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "disc-seek step on the object at a0: 0x80049EDC gate, DsIntToPos via 0x8004CB80, GsGetWorkBase wait, 0x800495E0 command waits; returns the last $v0; a1..a3 of the plain calls not modelled"}}

@@ -1,0 +1,2047 @@
+{
+ "800100C8": {
+  "name": "man_800100C8",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "main frame loop; no-return function the parser rejects"
+ },
+ "80010354": {
+  "name": "man_80010354",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reset sequence; $a0..$a3 are unwritten before the first call (8003C4A0) so they pass on; every later call passes 0; returns the $v0 of 8003C530"
+ },
+ "800103D0": {
+  "name": "man_800103D0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0..$a3 (saved at entry); returns 0x80060000; 8003A3E0 gets $a1 = ($a3/2)<<16 from leaf 8003A3C0; $a2/$a3 after 800362B0 and after 80010628 are not modelled (passed as 0 / tracked)"
+ },
+ "80010754": {
+  "name": "man_80010754",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "base = RD32(0x110); loops 3 times over 0x801FC400 (stride 128) and 0x801FEC00 (stride 2048), advancing base by 192 each pass and storing 0x40000404 at base+0x94; returns 0 (final slti)"
+ },
+ "800107A0": {
+  "name": "man_800107A0",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "thread dispatcher; Hex-Rays types it __int64"
+ },
+ "800108B8": {
+  "name": "man_800108B8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "thread slot setup: EnterCriticalSection, B0 0x0E (OpenTh) with a1 and the slot words, store result at slot+4, ExitCriticalSection; returns the OpenTh result because syscall 2 keeps $v0 (the old C returned Exit's v0, which the adapter sets to IEc)"
+ },
+ "80010914": {
+  "name": "man_80010914",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "stores a0 at record+2 and state 1 at record+0 (current record from 0x80066294), then ChangeTh(0xFF000000); returns ChangeTh v0"
+ },
+ "80010948": {
+  "dispatch_only": 1,
+  "name": "man_80010948",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "state 0 at record+0; EnterCriticalSection(a0 unchanged); CloseTh(RD32(record+4)) and ExitCriticalSection(same); ChangeTh(0xFF000000); returns ChangeTh v0; terminal thread transfer uses the CPU continuation wrapper, never a direct C call"
+ },
+ "80010998": {
+  "name": "man_80010998",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "slot = 0x801FC400 + (a0<<7); if halfword at slot is 0 return 0; else set it to 0, EnterCriticalSection(a0<<7), CloseTh(RD32(slot+4)), ExitCriticalSection(same); returns CloseTh's $v0 because syscall 2 leaves it unchanged. No ChangeTh"
+ },
+ "800109F0": {
+  "dispatch_only": 1,
+  "name": "man_800109F0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "state 3 at record+0 and a0 at record+0xC; EnterCriticalSection(a0 unchanged); CloseTh(RD32(record+4)) and ExitCriticalSection(same); ChangeTh(0xFF000000); returns ChangeTh v0; terminal thread transfer uses the CPU continuation wrapper, never a direct C call"
+ },
+ "80010A90": {
+  "name": "man_80010A90",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "boot thread; no-return loop the parser rejects"
+ },
+ "80010DD4": {
+  "name": "man_80010DD4",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "scales colour bytes into the struct at 0x80066E10, LoadImage loop over 0x80073CC4 list, then calls 0x8002738C and returns 0x8001121C's value; a1..a3 of the two last calls not modelled"
+ },
+ "80010F60": {
+  "name": "man_80010F60",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "clears 0x80055E84, bzeros 0x80073CD8 (32) and two 34-byte pads at 0x8006CE68/0x8006CE90, then PadInitDirect and PadStartCom; returns PadStartCom's v0 (tail value, callers unknown)"
+ },
+ "80010FD8": {
+  "name": "man_80010FD8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "two calls to 80011020 with (0, 0x8006CE68, 0x8006CEB8) and (16, 0x8006CE90, 0x8006CEC8); $a3 is passed on unchanged to both (nargs 4); returns the second call's $v0"
+ },
+ "80011334": {
+  "name": "man_80011334",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = index byte, a1 = flag byte; a2/a3 are never written and are passed unchanged to the callees (800109F0 and 8001E29C/8001E2C4), so they are params; returns the $v0 of 800109F0, or a1 & 0xFF for an index outside 0..3 (the andi in the delay slot of the bne at 800113B8)"
+ },
+ "800113F0": {
+  "name": "man_800113F0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "clears the object at a0 and the global tables, then calls 800399F0 on a0 and a0+12; a1..a3 pass through unchanged to the first call (800116F8)"
+ },
+ "80012048": {
+  "name": "man_80012048",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "text-box helper: a0 = record pointer, a1 = text pointer; returns byte_8006D22C+1 (or 50 if already 50); calls 8001277C (no manual file) with a2=0, a3=0x8006D1F0 on the rec[6] != 0 path"
+ },
+ "800121F0": {
+  "name": "man_800121F0",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "text-box helper, twin of 80012048: a0 = record pointer, a1 = text pointer; returns byte_8006D22D+1 (or 30 if already 30); calls 8001277C (no manual file) with a2=1, a3=0x8006D1F0 on the rec[6] != 0 path"
+ },
+ "80012538": {
+  "name": "man_80012538",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0 (struct) and $a1 (string) read; $a2/$a3 written before read. Early return 25 when the slot index is 25. Calls 8001277C (not in the queue) with a0, a1, 3, s0 when the type byte is neither 0 nor 10."
+ },
+ "8001277C": {
+  "name": "man_8001277C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "hex-digit formatter into byte_80073D00 plus table copy for modes 0, 1, 3; reads a0..a3 before writing them; no calls; v0 at jr ra is 0, 2*counter (396 or 222) on the counter stop, or 3 for other modes"
+ },
+ "8001569C": {
+  "name": "man_8001569C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "clears the 0x80077E98 block with single-byte stores (sb) and two words at +0x08 and +0x0C; returns 0x80077E98; +0x1C and +0x1E are not written"
+ },
+ "8001729C": {
+  "name": "man_8001729C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (case) and $a1 (16-bit arg); $a3 passes unchanged to 80017448 so nargs 4; switch via jump table 0x800541A4 read at run time; case 3 returns the table word (v0 left by lw); default returns 0 (sltiu result, not the pseudocode's constant); break 7/6 after div not modelled, zero divisor gives 0"
+ },
+ "800176E8": {
+  "name": "man_800176E8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (struct S) and passes it to 80049EDC; returns 80049EDC's $v0 when it is not 1, else the last 800495E0 $v0 of the final polling loop"
+ },
+ "800179A8": {
+  "name": "man_800179A8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "disc-seek step on the object at a0: 0x80049EDC gate, DsIntToPos via 0x8004CB80, GsGetWorkBase wait, 0x800495E0 command waits; returns the last $v0; a1..a3 of the plain calls not modelled"
+ },
+ "80017C14": {
+  "name": "man_80017C14",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 masked to a byte and compared with 5 (return 5 with no store); else copies 8 bytes from a1 to 0x80079228, calls 8004CC84(0x8007922D, a1), stores its v0 to 0x8007921C and returns it"
+ },
+ "80017C74": {
+  "name": "man_80017C74",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "table entry at 0x8005631C + 12*(int16)a1 stores its word+4 at a0+0x18 and word+0 at a0+0x0C; tail-calls 8004CB80 with a2 = a0 (original) and returns its $v0"
+ },
+ "80017CC8": {
+  "name": "man_80017CC8",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "if a0&0xFF == 5 sets flag 0x80079231, else copies 8 bytes from a1 to 0x80079228 and sets flag 0x8007923A; returns 1 on both paths (the original also leaves 0x80080000 in $v1, not representable in this interface)"
+ },
+ "80018E70": {
+  "name": "man_80018E70",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "calls DsIntToPos(s0+8 with [s0+12]) once, then loops 80049824(byte [s0+42], s0+8, 6, 8001824C, -1) until nonzero; sets byte [s0+40]=4 and increments byte [s0+68], returning it"
+ },
+ "80018FEC": {
+  "name": "man_80018FEC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "loop over the 8 table entries at 0x80079208 (stride 56): LoadImage with a local RECT at sp+0x10 (frame 0x30), then count and rect updates; $a2/$a3 pass unchanged to LoadImage; every exit leaves $v0 = 0 (blez exit with B33 == 0, or the inner loop ending with slt false); the counter-exhausted path always loops back since $s4 < $s3 there"
+ },
+ "800193A8": {
+  "name": "man_800193A8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "works on global block 0x80079208 only; $a0, $a1, $a2 written before read (dummies, nargs 4 keeps a3 as parameter 4); $a3 never written, passed on to 800424E0, 80042670 and 80018EE8; always returns 1 (v0 = 1 on every exit)"
+ },
+ "80019588": {
+  "name": "man_80019588",
+  "nargs": 3,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "uploads ten sprite-sheet pieces via LoadImage/80027414 from globals 0x800797B0 (RECT), 0x80079618, 0x800796A0; no stack buffers; a2 is passed on unchanged to the first LoadImage, a1 is unused; returns the last 80027414 $v0"
+ },
+ "80019CB0": {
+  "name": "man_80019CB0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 is the byte index into the halfword table 0x80059EC0; a1..a3 are zeroed before any use, so they are not params; returns 0x80089F50 (in $v0 at jr ra); 80036348 and 80027414 are called by address (their pseudocode names LoadImage/sub_80027414 are not verified)"
+ },
+ "80019D68": {
+  "name": "man_80019D68",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "no argument registers read (all set before use); globals only; returns the $v0 of 80027414"
+ },
+ "80019E0C": {
+  "name": "man_80019E0C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "no argument registers read (all set before use); globals only; returns the $v0 of 80027414"
+ },
+ "80019EB4": {
+  "name": "man_80019EB4",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "no argument registers read (all set before use); globals only; returns the $v0 of 80027414"
+ },
+ "8001A418": {
+  "name": "man_8001A418",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "selects a palette half-word from byte_8006D2D1 / byte_80066C6C, calls 8001ED60, LoadImage (80036348) and 80027414, sets three globals, returns 0x80090000"
+ },
+ "8001A6F4": {
+  "name": "man_8001A6F4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads a0 only (halfword table index at 0x80059EFC), 0x20-byte frame with RECT {0,480,384,8} at sp+0x10 passed to LoadImage (80036348) and 80027414; returns the $v0 of 80027414"
+ },
+ "8001C6B4": {
+  "name": "man_8001C6B4",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "calls 8001ED60(0x207,0,0,0), writes a 4-short rect at 0x800797B0, calls 80036348 (LoadImage) and returns the v0 of 80027414(2, rect, 0x80115800)"
+ },
+ "8001C7FC": {
+  "name": "man_8001C7FC",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (index) and $a1 (selector); returns the $v0 of its last 8001EDDC or 800E0B84 call; $a1 passed on to 8003F940 and 80023A1C"
+ },
+ "8001D194": {
+  "name": "man_8001D194",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "0x30-byte frame, two RECTs at sp+0x10 ({0,480,384,8} with 0x8010A000, {0,488,384,18} with 0x8010D800) passed to LoadImage (80036348) and 80027414; sets 0x800797B8, global bytes and words in 0x80089F50..0x80089FBC; returns 44"
+ },
+ "8001DDB8": {
+  "name": "man_8001DDB8",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "0x50-byte frame; SPRT p at sp+0x18 passed to GPU callees (sp_get/sp_set); v%82 by mult 0x63E7063F; calls man_800103D0 and man_80025E24 directly; returns 0 in $v0 (sltiu s5,2 at 8001DF64)"
+ },
+ "8001DFDC": {
+  "name": "man_8001DFDC",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "0x58-byte frame; SPRT p at sp+0x18 passed to GPU callees (sp_get/sp_set); reads a0 (table index, low byte) and a1 (second table index, low byte, pre-loop only); calls man_800103D0 and man_80025E24 directly; returns 0 in $v0 (sltiu s5,2 at 8001E264)"
+ },
+ "8001E29C": {
+  "name": "man_8001E29C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = constant 0x800DF000 from lui/ori; a1 = 765; $a2 and $a3 pass on unchanged; returns $v0 of 8001D984"
+ },
+ "8001E2C4": {
+  "name": "man_8001E2C4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = constant 0x800DF000 from lui/ori; a1 = 823; $a2 and $a3 pass on unchanged; returns $v0 of 8001D984"
+ },
+ "8001E458": {
+  "name": "man_8001E458",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = constant 0x800DF000 from lui/ori; a1 = 820; $a2 and $a3 pass on unchanged; returns $v0 of 8001D984"
+ },
+ "8001E480": {
+  "name": "man_8001E480",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = constant 0x800DF000 from lui/ori; a1 = 819; $a2 and $a3 pass on unchanged; returns $v0 of 8001D984"
+ },
+ "8001E4A8": {
+  "name": "man_8001E4A8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = constant 0x800DF000 from lui/ori; a1 = 764; $a2 and $a3 pass on unchanged; returns $v0 of 8001D984"
+ },
+ "8001E4F4": {
+  "name": "man_8001E4F4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = constant 0x800DF000 from lui/ori; a1 = 759; $a2 and $a3 pass on unchanged; returns $v0 of 8001D984"
+ },
+ "8001E51C": {
+  "name": "man_8001E51C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = constant 0x800DF000 from lui/ori; a1 = 1046; $a2 and $a3 pass on unchanged; returns $v0 of 8001D984"
+ },
+ "8001E544": {
+  "name": "man_8001E544",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = 0x800DF000 (lui 0x800D + ori 0xF000), a1 = 1059; $a2/$a3 never written, pass on unchanged to 8001D984 (nargs 4); returns the $v0 of 8001D984"
+ },
+ "8001E56C": {
+  "name": "man_8001E56C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = 0x800DF000 (lui 0x800D + ori 0xF000), a1 = 1057; $a2/$a3 never written, pass on unchanged to 8001D984 (nargs 4); returns the $v0 of 8001D984"
+ },
+ "8001E634": {
+  "name": "man_8001E634",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "first call 8001D984(0x800DF000 = lui 0x800D + ori 0xF000, 760); loop 80018034(0x800E2000 = lui 0x800E + ori 0x2000, lh table 0x8005A194[2*(a0&0xFF)]) with 80010914 wait; $a2/$a3 pass on unchanged (nargs 4); returns the final byte 0x80079250 (0)"
+ },
+ "8001E6DC": {
+  "name": "man_8001E6DC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "first call 8001D984(0x800F4800 = lui 0x800F + ori 0x4800, 755); loop 80018034(0x800FA800 = lui 0x800F + ori 0xA800, lh table 0x8005A1C8[2*(a0&0xFF)]) with 80010914 wait; $a2/$a3 pass on unchanged (nargs 4); returns the final byte 0x80079250 (0)"
+ },
+ "8001E784": {
+  "name": "man_8001E784",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = 0x800DF000 (lui 0x800D + ori 0xF000), a1 = 762; $a2/$a3 never written, pass on unchanged to 8001D984 (nargs 4); returns the $v0 of 8001D984"
+ },
+ "8001E7AC": {
+  "name": "man_8001E7AC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = 0x800DF000 (lui 0x800D + ori 0xF000), a1 = 754; $a2/$a3 never written, pass on unchanged to 8001D984 (nargs 4); returns the $v0 of 8001D984"
+ },
+ "8001EC44": {
+  "name": "man_8001EC44",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "byte at a0+0x136 picks base 0x800DF000 (lui 0x800D + ori 0xF000, table 0x8005A298) or 0x800F4800 (lui 0x800F + ori 0x4800, table 0x8005A2CC); loop 80018034 with lh table[2*signed byte a0+0x137] and 80010914 wait; $a2/$a3 pass on unchanged (nargs 4); returns the final byte 0x80079250 (0)"
+ },
+ "8001EE6C": {
+  "name": "man_8001EE6C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads no argument register; two loops write the sprite and OT-tile tables, two ClearOTagR calls, three zero stores; returns 0x80080000 (the $v0 of the last lui before jr ra)"
+ },
+ "8001F0A8": {
+  "name": "man_8001F0A8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "object-list update: 0x20 frame before the SetSp pair (0x80035A90), $sp switched to 0x1F800380 after the first SetSp (guest calls restore $sp, so the switch must be re-applied), return = second SetSp's old $sp (0x1F800380); walk over 0x80073BC0 via 0x8005A700; a1..a3 passed on to the calls as the original does"
+ },
+ "8001F2E4": {
+  "name": "man_8001F2E4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "parked",
+  "v0in": 0,
+  "why": "parked 2026-10-14 (cost refit test uses the generated version); atomicity test: callees through guest calls so interrupts can land mid-loop"
+ },
+ "8001F4C8": {
+  "name": "man_8001F4C8",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (output object) and $a1 (source record); frame holds only saved registers; calls ClearOTag 0x800364C0 with ($a1,$a2,$a3)=(3,idx,w) as the original sets them; command loop over halfwords at src+0x40 (0x3000, 0x3003, 0 and sprite cases); exits to the epilogue on a full primitive buffer (beq 8001F81C) without the tail; returns the write pointer obj+0x44 (also stored to obj+4)"
+ },
+ "8002074C": {
+  "name": "man_8002074C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (stream pointer) only; writes 128 bytes to scratchpad 0x1F800380; no calls. Reads $t0 at 80020764 before writing it, but that value is dead (t1=128 so 80020768 reloads $t0 first, and 80020770 overwrites $v0). Returns $t0 & 0xFF of the last pass. $t0 at exit is not returned (not carried to callers)."
+ },
+ "80020818": {
+  "name": "man_80020818",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (destination) only; copies 32 words from scratchpad 0x1F800380 (sw after lw per word); no calls; returns the last word read (0x1F8003FC)"
+ },
+ "800208D0": {
+  "name": "man_800208D0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (buffer base); no calls; 128 nibble-swapped scratchpad bytes from 0x1F800380 stored descending from a0+127; returns the last iteration's unmasked 32-bit value in $v0"
+ },
+ "8002090C": {
+  "name": "man_8002090C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (object pointer); no calls; returns the halfword at 0x80066DEA"
+ },
+ "80020C10": {
+  "name": "man_80020C10",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "countdown over 12-byte entries at *0x80089F48 (count u16 at 0x80081BC8): byte at +2 decremented when non-zero; returns 0 in $v0"
+ },
+ "80020C60": {
+  "name": "man_80020C60",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "restores the table scan the translation dropped (0x80020C6C..0x80020CE8): a match on the table returns the existing entry (v0 = entry, entry+2 = 0xFF) without allocating; sum loop 0x80020D18..0x80020D38 starts at list+10 (was list, which summed the wrong halfwords); $a1..$a3 of 0x80020E7C and 0x8002059C passed as 0 (checked: 0x80020E7C reads none of them; 0x8002059C never reads $a2/$a3 in its own code, checked over the whole function; its jalr handlers at 800206E4 are not disassembled); NOT MODELLED: $t0 entering 0x8002059C, which 0x80020E7C leaves at the minimum byte+2 of the table (255 if none) and 8002074C reads as carry-in"
+ },
+ "80020E7C": {
+  "name": "man_80020E7C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "scans 12-byte entries at *0x80089F48 (count 0x80081BC8); clears and returns the first occupied entry with byte+2 == 0, else clears and returns the occupied entry with the lowest nonzero byte+2; matches MIPS 0x80020E7C..0x80020F1C"
+ },
+ "80020F20": {
+  "name": "man_80020F20",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0..$a3 all reach the table jalr unchanged (none written before it), so all four are forwarded via calli (the translation passed an uninitialized $a0 and 0 for $a3); 0x80023540 gets $a3 = 0 (it never reads $a3); returns the table result, or the 0x80023540 result when nonzero, else 0"
+ },
+ "800216DC": {
+  "name": "man_800216DC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0 object, $a1 output cursor, $a2 record read before written; $a2 and $a3 pass through unchanged to 800209AC (nargs 4). Calls: 80020C60 and 800227A8 direct, 800209AC/80022674/8002344C via call4 (a2/a3 zero for the last two: not read). Frame 0x58 in guest memory (byte buffer sp+0x10..0x1B, spills sp+0x20/0x24/0x28). Returns out or 0"
+ },
+ "800227A8": {
+  "name": "man_800227A8",
+  "nargs": 3,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0, $a1, $a2 read before written ($a2 is the signed count). Returns the lhu at B+2*byte(S+0x13)+0x54 when the count is <= 0, otherwise 0 (the final slt). No calls. Divide overflow trap (INT_MIN/-1, break 6) not modelled: see the comment in the file."
+ },
+ "80023778": {
+  "name": "man_80023778",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 = dest, a1 = source record, a2 = owner (s0), $a3 unused (overwritten at entry). Table null path returns 4*byte(a1+0xBB). The jal 80020F20 passes a0=owner, a1=word at owner+0x5C, a2=a3=dest (MIPS sets $a3 = dest at entry). Returns 4*byte(a1+0xBB) when null entry, 42 when owner+0x5C is 0, else the 80020F20 result"
+ },
+ "80023AF4": {
+  "name": "man_80023AF4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "frame 0x38 via sp_get/sp_set; 5th argument read from the caller's stack (sp+0x48 in this frame); outgoing sp+0x10 (signed a3) and sp+0x14 (5th arg) for man_80023C48; $v0 at jr ra is 0x80089FFF for $a0==128, else 0"
+ },
+ "80023C48": {
+  "name": "man_80023C48",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "voice command dispatcher: 0x50-byte frame, 5th and 6th args on the stack (sp+0x60, sp+0x64), 4 outgoing stack words for 8003FA90, recursive call to itself via man_80023C48; $v0 at jr ra per case (0 on 12..15, 0x8002409C via the jump table for 1..7 and 10)"
+ },
+ "8002468C": {
+  "name": "man_8002468C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "80024780 forms 80054918 as an immediate table base rather than loading a pointer; follows signed byte and halfword tests, passes opponent in a2 and incoming a3 to the first callee, and preserves the 32-byte guest frame"
+ },
+ "80024EC8": {
+  "name": "man_80024EC8",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "zeroes 0x50 bytes at 0x80066C48 (byte stores); no inputs; returns 0 (final sltiu result)"
+ },
+ "80024F20": {
+  "name": "man_80024F20",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "zeroes 0xF3C bytes at 0x800782B8; calls man_80024FD0(0), (1), (2), man_800250F8(0), then returns man_80025194(0). a1..a3 are passed on unchanged to the first jal (80024FD0 ignores them, nargs 1), so nargs is 4 by the rule; nothing reads them"
+ },
+ "80024FD0": {
+  "name": "man_80024FD0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "table fill selected by a0 (masked 8 bits): 3 selects 0x80066764 base, else 0x800782EC + 1300*a0; per i in 0..38 sets byte 11 to 5 and a switch on i writes 0xFF/1 at base+25..28; returns 3"
+ },
+ "800250F8": {
+  "name": "man_800250F8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "table clear; base is the address 0x8006CE30 (a0==3) or 0x80078244 (else), not the word at it (translator dereferenced it); returns 127 (last v0 written before jr ra)"
+ },
+ "80025194": {
+  "name": "man_80025194",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "5x12-byte record copy; generated C read RD8(0x8005A879) as the byte-source value instead of using the address 0x8005A879, and RD32(0x8007827C) for the else-branch dst instead of the address; returns 0 (slti result after the loop)"
+ },
+ "80025280": {
+  "name": "man_80025280",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "zeroes two adjacent 152-byte ranges at 0x80066CD8 and 0x80066D70, sets byte 0x80066D72 = 1; returns $v0 = 1 (the original also leaves $v1 = 0x80060000, not representable)"
+ },
+ "800252C0": {
+  "name": "man_800252C0",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "initialises 32 table entries at 0x80065EE8 and the 0x8010D800 buffers; returns v0 = 0x80070000 left by lui at 800252E4"
+ },
+ "80025B98": {
+  "name": "man_80025B98",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "calls 800116F8 with a0 = 0x8006D1F0 and returns its v0; a1..a3 pass through unchanged (still incoming at the jal), so nargs is 4"
+ },
+ "80025BBC": {
+  "name": "man_80025BBC",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "compares signed halves at 0x8006D48C and 0x8006D48A; equal returns 0; else increments the half at 0x8006D48C and returns 0x80073CC4 + 16 * index"
+ },
+ "80025E24": {
+  "name": "man_80025E24",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0 passes unchanged to 80026768, and $a2, $a3 pass on with it (unwritten); later calls get 0 for the unset registers; returns the $v0 of DrawSync (8003609C)"
+ },
+ "80026B30": {
+  "name": "man_80026B30",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "indexes three tables by byte at a0+0xB1; stores words to a0+0xA0/0xA4 and bytes to a0+0xB2/0xB3; returns the second table byte left in v0"
+ },
+ "800277F4": {
+  "name": "man_800277F4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "never-returning slot loop; $a0..$a3 pass on to the first call (8002788C, 80010948 or 80010914), zero after any call; same convention as 800100C8 for no-return loops"
+ },
+ "8002816C": {
+  "name": "man_8002816C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "jalr through table 0x8005A938[*(byte at *0x8005A930)]; $a0..$a3 passed on unchanged to the callee (nargs 4 because they are passed on); returns the callee's $v0"
+ },
+ "800281B0": {
+  "name": "man_800281B0",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "no argument registers read; returns the $v0 of 8002DC84 (when the mode byte at 0x8008EBC0 is 2) or 8002DBC4"
+ },
+ "80028374": {
+  "name": "man_80028374",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "copies 10 bytes from 0x8006CEB8 or 0x8006CEC8 (selected by bit 0 of 0x80066C67) and reads back the halfwords at base+2 and base+6 (no frame needed: no callee gets the frame); flag-driven record update at *0x8005A930; calls 0x800291F4 (man), 0x8002438C and 0x80028E08 (call4); $a1 and the copied $a2/$a3 are passed on; returns $v0 as left by the last call or store path"
+ },
+ "80028968": {
+  "name": "man_80028968",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a2/$a3 are reloaded from 0x8006CEB8 or 0x8006CEC8 (lwl/lwr) before use; $a1 is set to 0x80060000 after the 8002438C call on the 0x840 path; callee leftovers in $a1..$a3 after 8002438C/8002917C/800173E4 are modelled from their own code; deeper leftovers (80023AF4, 8004C248) not measured and unread by 80028E08"
+ },
+ "80028B44": {
+  "name": "man_80028B44",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "frame 0x28 via sp_get/sp_set; 10-byte record copied to sp+0x10..0x18 (stack args 5..7 for 800A21BC on the 0x8008EBC0==2 path); $a0..$a3 pass on to 800A21BC, 8002438C, 80028E08; calls man_8002917C and man_80028E08 directly; $v0 at jr ra is the callee result of the path taken"
+ },
+ "80028D9C": {
+  "name": "man_80028D9C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "pause text box; local record at sp+0x10..0x17 passed to man_800121F0 (frame 0x20 via sp_get/sp_set); $a1 chosen by bit 0 of byte 0x80066C67; $a2/$a3 pass on unchanged to the jal; ret is the $v0 of man_800121F0"
+ },
+ "80028E08": {
+  "name": "man_80028E08",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "menu box builder; $a0 = option index (low byte); $a1..$a3 pass through unchanged to 80028D9C; local records at sp+0x10..0x17 passed to man_800121F0 (frame 0x30 via sp_get/sp_set); ret is the $v0 of man_800121F0 or the table count or 2"
+ },
+ "8002917C": {
+  "name": "man_8002917C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "clears byte 0x8008EBC1, edits the struct at the pointer stored in 0x8005AA48 (bytes +8, +0, +1, +2, +3), then returns v0 of 800173E4(byte 0x8006CE58)"
+ },
+ "800291F4": {
+  "name": "man_800291F4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "resets the 0x8005A930 record and flags, calls 0x8002D138, optional 0x8001729C pair, then 0x80027C28 with a fixed 0x8006D1E8 block; returns 0 when the 0x80073CD3 bit 0 is clear. Division by zero (break 7 in the original) is guarded, not reproduced"
+ },
+ "80029434": {
+  "name": "man_80029434",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "state reset at 0x80066C48 then 80025258, 80024E74 and a tail call to man_80011334(3,1,$a2,$a3) where $a2=3 and $a3=0x8006D308 are left by 80024E74 (it writes a0..a3 before reading them, so its entry args do not matter); a1..a3 pass unchanged to the first 80010998 call so nargs is 4; ret is the v0 of man_80011334. Doubt: the second 80010998 call gets entry $a1..$a3, not what the first call left (BIOS-side writes not measured)"
+ },
+ "800294C4": {
+  "name": "man_800294C4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0..$a3 are passed on unchanged to 8002816C (nargs 4); v0 is written before any read; returns the $v0 left at jr ra on each path"
+ },
+ "800297AC": {
+  "name": "man_800297AC",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "no register inputs; returns 128; the $a2 passed to both 8002B4E4 calls is the byte from the 0x8005AFB0 table (set by the original), $a0/$a1 set explicitly, $a3 passed as 0; jump table 0x80054DC0 read from ram_fight1.bin"
+ },
+ "800299FC": {
+  "name": "man_800299FC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "menu event handler; $a0 = record (byte +3 selects off_8005AFFC handler, called with a0..a3 unchanged); then 8002A9B8; switch on byte_8006D2D1-9 through table 0x80054E48 whose targets are 80029F44/80029E48/80029E84/80029AD0; $v0 at return is the table entry, the delay-slot lui 0x80050000/0x80060000, the byte read, the counter value << 24, or the 800276F4 result, exactly as the MIPS leaves it; frame 0x68 via sp_get/sp_set; a2/a3 passed to 8002A9B8 are the entry values (handler clobbers not modelled)"
+ },
+ "80029F70": {
+  "name": "man_80029F70",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "signed compares in the 8002A6F4/7B8/830 helpers (translator used unsigned); tail stores now write 0x80066DE4/DE8 (translator stored through RD8 of those addresses); returns 0x80066D70 or 8002A8A8's v0"
+ },
+ "8002A8A8": {
+  "name": "man_8002A8A8",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "$v0 at jr ra: 0x80060000 on reset path, old counter+1 in mode 2 (translator returned new+1), else 3 or byte55^1 in mode 3"
+ },
+ "8002CAB0": {
+  "name": "man_8002CAB0",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "no register inputs; two 2x4 loops of calls to 80039940/800398E0 (SetTile-like) and 80039890 (SetSemiTrans-like) on table 0x800660E8; callees do not read a1..a3 except 80039890's a1 (passed 0 as the original does); returns 0"
+ },
+ "8002CBE4": {
+  "name": "man_8002CBE4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "selector pointer is 0x80066384 (the address, was the word stored there); handler calls pass $a1..$a3 through from entry (was uninitialized $v4 and 0); post-loop record write at 0x80095998 + (0x80066E14 << 4) and the 0x80066E10+12 link reproduced; $a1..$a3 after a handler return are not modelled (calli returns only $v0); $a0 is written before any read"
+ },
+ "8002D728": {
+  "name": "man_8002D728",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "leaf; reads a0 only as a store base; returns 1 in $v0 on both paths (delay slot of bne sets it)"
+ },
+ "8002D74C": {
+  "name": "man_8002D74C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 is the actor; $a1 is overwritten (lbu) before use; $a2/$a3 are passed on unchanged to the jal 80025A50 so nargs is 4; returns the halfword - 8 or the $v0 of 80025A50"
+ },
+ "8002D830": {
+  "name": "man_8002D830",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 is the actor; $a1 is overwritten (lbu) before use; $a2/$a3 are passed on unchanged to the jal 80025A50 so nargs is 4; returns the halfword from table 0x8005B090 or the $v0 of 80025A50"
+ },
+ "8002DA98": {
+  "name": "man_8002DA98",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 is the actor; $a1 is overwritten (addiu) before use; $a2/$a3 are passed on unchanged to the jal 80025A50 so nargs is 4; returns the halfword - 9 or the $v0 of 80025A50"
+ },
+ "80031490": {
+  "name": "man_80031490",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "counter at $a1+5 incremented; returns 1 below 5, else otherwise runs the body (calls 80031658, 800317B4, 8002438C, 80031A78) and returns 2"
+ },
+ "80031C0C": {
+  "name": "man_80031C0C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "TEXT",
+  "status": "written",
+  "v0in": 0,
+  "why": "menu builder: 72-byte frame; 16-bit record at sp+0x10 and halfword at sp+0x18 passed by address to 80012538/800121F0/80012048 so kept in guest memory; $a2/$a3 passed on unchanged to the first 80012538 call; returns the $v0 of the last 80012048 call"
+ },
+ "800A1820": {
+  "name": "man_800A1820",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "never-returning loop; $a0..$a3 pass on to the first call (80024DC4), zero after; same convention as 800100C8; seg is the disasm header value GAMESS (not in the README list)"
+ },
+ "800A1CFC": {
+  "name": "man_800A1CFC",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "fragment of a 436-byte function: the fall-through into 800A1D68 and the branches to 800A1D88/800A1F00/800A1F0C all depend on s0 (entry a0) and the byte at 0x2E, so the 800A1D68 tail is inlined here. Each path returns v0 as the MIPS leaves it at jr ra. Callee a0 is passed as the live byte 0x2D only where no call has happened yet; other unset args are 0."
+ },
+ "800A1F1C": {
+  "name": "man_800A1F1C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "falls through into sub_800A1F34, which reads $v0 and $v1 at entry; its body (no calls) is inlined with $v1 = RD32(0x800A34E8) and $a1 = 0x80060000 set by the stub"
+ },
+ "800A2070": {
+  "name": "man_800A2070",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "copies table bytes at 0x800A355C/0x800A3584/0x800A35AC into the struct at *0x800A34E8 and 0x8006D2D0 table; returns byte at P[4]+0x800A35D4 in $v0 (last lbu), also stored to 0x8006D2D1"
+ },
+ "800A2148": {
+  "name": "man_800A2148",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "body is 800A2148..800A2274 (index size 76 stops at IDA split 800A2194); walks the list at 0x80073B40[a0&0xFF] via +0x5C; calls handlers via jalr with a0=node and a1..a3 passed as 0 (house convention, as 800FD244; original passes entry values, GUESS handlers ignore them); returns v0 of last path (0x800F0000 empty list, 7 when last node byte 0 is 0)"
+ },
+ "800A227C": {
+  "name": "man_800A227C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "dispatches on P[6] (P = *0x800A34E4); calls 800A23B4 (queue, direct) and 80025D40; the v1==2 path falls through into 800A2364, inlined here since it shares this frame"
+ },
+ "800A23B4": {
+  "name": "man_800A23B4",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "two paths on byte P[5] (P = *0x800A34E4): first fills a display struct and calls 800309D0; second stores a table entry and calls 80030784 with 5 args (fifth at sp+16)"
+ },
+ "800A24B0": {
+  "name": "man_800A24B0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "falls through into sub_800A24B8 which reads $v0 from lb 0x8006CE56 (set by the stub) at entry; inlined; a2 and a3 are passed on unchanged to 800E6E50 and the table target, and passed as 0 to 800A282C and 800A2874 (clobbered by the table call)"
+ },
+ "800A25C4": {
+  "name": "man_800A25C4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "8-byte stub (lui v0,0x8006; lbu v0,0x6c6b(v0)) falls through into 800A25CC, written as one unit; reads $a0 and $a1 (store at 800a26e0); $a2 and $a3 are passed unchanged to every jal 8002438C (nargs 4); returns $v0 at jr ra"
+ },
+ "800A282C": {
+  "name": "man_800A282C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "text box; local record at sp+0x10..0x17 passed to man_800121F0 with $a1 = 0x800A1800 (frame 0x20 via sp_get/sp_set); $a2/$a3 pass on unchanged to the jal; ret is the $v0 of man_800121F0"
+ },
+ "800A2874": {
+  "name": "man_800A2874",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "time text box: digits from halfwords +0x0C and +0x0E (multiply-high /10 and /3 sequences) stored at 0x800A3608..0x800A360D; record at sp+0x10..0x17 passed to man_800121F0 with $a1 = 0x800A3608 (frame 0x20 via sp_get/sp_set); $a1..$a3 are written before any read; ret is the $v0 of man_800121F0"
+ },
+ "800A2998": {
+  "name": "man_800A2998",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "falls through into sub_800A29A0 which reads $v0 from lb 0x8006CE56 (set by the stub) at entry; inlined; a2 and a3 passed on unchanged to 800E72B0 and the table target, 0 to 800A2B68 (clobbered by the table call)"
+ },
+ "800A2B68": {
+  "name": "man_800A2B68",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "GAME OVER text box; local record at sp+0x10..0x17 passed to man_800121F0 with $a1 = 0x800A180C (frame 0x20 via sp_get/sp_set); $a2/$a3 pass on unchanged to the jal; ret is the $v0 of man_800121F0"
+ },
+ "800A2D74": {
+  "name": "man_800A2D74",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "8-byte stub (lui v0,0x8006; lbu v1,0x6c6b(v0)) falls through into 800A2D7C, written as one unit; reads $a0; $a1, $a2, $a3 are passed on unchanged on some paths to 800A304C or 8002438C (nargs 4); uses a 0x28 frame with a local copy at sp+0x10..0x18 read back at sp+0x16; returns $v0 at jr ra"
+ },
+ "800A3004": {
+  "name": "man_800A3004",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "builds a 6-byte record in its own 0x20 frame (sp+0x10..0x17) and passes &record and 0x800A1818 to 800121F0 (man file, called directly with a0, a1); returns that call's $v0; the frame is reproduced with sp_get/sp_set"
+ },
+ "800A3268": {
+  "name": "man_800A3268",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "GAMESS",
+  "status": "written",
+  "v0in": 0,
+  "why": "state step on struct a0 keyed by byte p[6]; the signed byte 0x800A36E8 < 0 path tail-calls 800A3378 with a1..a3 passed on unchanged (nargs 4); returns 1/0/3 or the callee's $v0 as the original does"
+ },
+ "800A4BFC": {
+  "name": "man_800A4BFC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "SS_VS",
+  "status": "written",
+  "v0in": 0,
+  "why": "one function for the whole body 800A4BFC..800A57E8 (pieces 800A4DC0, 800A50A4, 800A517C, 800A53D8, 800A549C inline; shared epilogue 800A57C8). Reads $a1 (record at a1+0x10); $a2 and $a3 are never written and reach the jal 800BC20C unchanged, so nargs is 4. Calls man_800BC20C directly. Returns the $v0 that the exit path leaves: 0, RD8(0x80066CAF), RD32(s2)&0x400000, or the counter byte + 1. Other code jal's into 800A4DC0, 800A50A4, 800A517C, 800A53D8, 800A549C and 800A54F0 with its own register state, so those entries are NOT covered here."
+ },
+ "800A6064": {
+  "name": "man_800A6064",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "tail-wraps 80025280 (jal, then return); $v0 passed through; the 64-bit $v1 of the callee is not returned by this interface"
+ },
+ "800A7610": {
+  "name": "man_800A7610",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "tail-wraps 80025280 (jal, then return); $v0 passed through; the 64-bit $v1 of the callee is not returned by this interface"
+ },
+ "800A7630": {
+  "name": "man_800A7630",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "no register input; the $v0 return values are the disasm's (0x80070000 from the lui at 800A7650, 0x800D0000 from the lui in the delay slot at 800A7724); calls 800A77EC twice"
+ },
+ "800A789C": {
+  "name": "man_800A789C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads no argument register; returns 3 unless byte 0x80066C6C == 3, then the $v0 of 800A1F34"
+ },
+ "800A7DB8": {
+  "name": "man_800A7DB8",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads no argument register; counts down byte 0x80066CC1 and returns count<<24 while nonzero; else picks two records by +0x230 bytes and flag 0x80066C61 bit 0, calls 80024104(s0,142), resets both records and returns 8"
+ },
+ "800AAE9C": {
+  "name": "man_800AAE9C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 1,
+  "why": "no frame; reads a0..a3; fifth argument a5 is the caller's stack word at sp+0x10 (RD32(sp_get+0x10)); v0 = in_v0 on the a2==0 path, a3<<16 on the a3==0 path, 1 otherwise; no calls"
+ },
+ "800ACE90": {
+  "name": "man_800ACE90",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "per-frame update of the struct pair at $a1+0x174/0x178 from the table at 0x800CDD50 and 0x800CD268; calls 8003D650/D020/D720/D3C0, 800AD2A4, 800AD604 (manual), 800BC608, 800BC654, 800BC51C (manual); $a2/$a3 reach the first jal unchanged so nargs is 4; frame 0x40 with the local word at sp+0x10; returns the $v0 of the exit path (early byte 0x80066CAE, D3C0 result, or 800BC51C result)"
+ },
+ "800AD2A4": {
+  "name": "man_800AD2A4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (struct A), $a1 (struct B), $a2 (word pointer P, read and written); $a3 is never written and reaches every call; several calls pass the stale $a1 of the previous call (callees 8003D3C0 and 8003D650 take one argument); returns the $v0 of the final shift or 0x3F800000"
+ },
+ "800AD604": {
+  "name": "man_800AD604",
+  "nargs": 3,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0, $a1, $a2 read (pseudocode a1, a2, a3 shifted by one register); $a3 overwritten at entry; writes the word at $a2; returns the $v0 of its last path"
+ },
+ "800AD7D8": {
+  "name": "man_800AD7D8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "frame 0x38 reproduced (locals at sp+0x10/0x14 passed as P to man_800AD994/man_800ADA94, read back with RD32); reads $a0, $a1; $a2/$a3 pass unchanged to 8003D650/8003D020/8003D3C0 so nargs 4; early exits return the $v0 they hold; callee register clobbers not modelled (GUESS: none used)"
+ },
+ "800AD994": {
+  "name": "man_800AD994",
+  "nargs": 3,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0, $a1, $a2 (P, written); $a3 unused by the code and passed to callees as 0 (not modelled); returns the $v0 of its last path"
+ },
+ "800ADA94": {
+  "name": "man_800ADA94",
+  "nargs": 3,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0, $a1, $a2 (P, written); $a3 unused by the code and passed to callees as 0 (not modelled); returns the $v0 of its last path"
+ },
+ "800AE858": {
+  "name": "man_800AE858",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "hidden args: $a2 = incoming $a1 (copied at 800ae864, never rewritten); $a3 = 0x80066CA0 (800ae86c). jal 800A1B70 (800ae8b0): a0=$s1, a1=(int16)incoming $a1, a2, a3 as above. jal 800AE9CC (800ae960): a0=$s1, a1=(int16)masked value, a2, a3 as above. Returns $v0 as left (callee v0 / byte at +0x1FD / ~v3[237])"
+ },
+ "800AE9CC": {
+  "name": "man_800AE9CC",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "writes 8 mask bytes of a1 into slots at 0x800CD250+8*A[2], ORs 16-bit lookups from an 18-byte stack copy of 0x800A6400 into a3; stores (a1&0xF900)|a3 to A+0x1D8 and returns it in $v0"
+ },
+ "800AF048": {
+  "name": "man_800AF048",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 only; returns the $v0 of the last sub_800258F0 call; indirect calls via the 800CB554 table; a1..a3 passed as 0 (not set by the original)"
+ },
+ "800B0334": {
+  "name": "man_800B0334",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "returns the v0 of its last jal 800B4AD0 (or constant 2 on the 507/311/539 path); $v0 is written before any read"
+ },
+ "800B1E38": {
+  "name": "man_800B1E38",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "returns the v0 of the last call (800B4B58 or 800C4778) or the byte at [[a0+304]+52]; $v0 is written before any read"
+ },
+ "800B2554": {
+  "name": "man_800B2554",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "returns callee v0 from 800AF7EC/80026A04/800B4AD0, or the andi result (0 or 0x4000), or the byte at [[a0+304]+52]; $v0 is written before any read"
+ },
+ "800B28CC": {
+  "name": "man_800B28CC",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "switch on the byte at +7: returns constants 4 and 3, the case-3 byte+1, or the v0 of the last callee; $v0 is written before any read"
+ },
+ "800B4FCC": {
+  "name": "man_800B4FCC",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 1,
+  "why": "returns in_v0 when the pointer at 0x108(a0) is 0; otherwise returns 1 or the byte at 0x223(a0)"
+ },
+ "800B74B8": {
+  "name": "man_800B74B8",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "calls 800B7260(a0,a1) then maybe 800B89D8(a0,a1); a2/a3 passed as 0 because both callees write a2/a3 before reading them; returns 0"
+ },
+ "800BB30C": {
+  "name": "man_800BB30C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "800BB34C loads a signed byte at 80066CC4, not its address; sets a2 to actor and passes a3 unchanged to 800BB490; preserves the 24-byte guest call frame"
+ },
+ "800BBB50": {
+  "name": "man_800BBB50",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (P) and passes $a2, $a3 on unchanged; $a1 is written (lbu) before any read so it is a dummy parameter (nargs 4 keeps a2, a3 in place); returns $v0 of the exit path: 0x20, 0, 2, 8 or the 32-bit difference lhu(P+0x6A) - s1"
+ },
+ "800BC074": {
+  "name": "man_800BC074",
+  "nargs": 3,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "a1 and a2 are passed on to 80025354, 800C73F8 and 8002438C; returns the signed byte at 0x80066CC4 when nonzero, else the result of 80025548"
+ },
+ "800BC20C": {
+  "name": "man_800BC20C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "clamps a0 to 0x5F5E0FF, then a bit loop calls 800BC19C (not in queue, m->call4) four times per set bit, storing each result byte into dword_800DAE50; returns that dword"
+ },
+ "800BC384": {
+  "name": "man_800BC384",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "frame 0x30 reproduced (local at sp+0x10 stored from 8003D650 result in the delay slot of jal 800AD2A4, passed as P, read back with RD32); reads $a0, $a1; $a2/$a3 pass unchanged to 8003D650 so nargs 4; returns 0 or 1 (or the early-exit 1); callee register clobbers not modelled"
+ },
+ "800BC51C": {
+  "name": "man_800BC51C",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "calls 800BC608 with a1 = 0x10000000 (lui in the delay slot); clamps the halfwords at V+0x2C/0x2E/0x30 (V = word at a0+0x130); sets byte V+0x36 to 1; returns 1"
+ },
+ "800BC698": {
+  "name": "man_800BC698",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 (struct, slot index at +0x136) and $a1 (passed on to 800BC20C as $a0 and $a1); returns 1, 0, or the word at the slot OR 0x99999900 as the disassembly does"
+ },
+ "800BCF74": {
+  "name": "man_800BCF74",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "state byte at +8 selects the branch; returns 2, 128, 36, the table-advanced sum, or the result of 80026A04 or 800BF1E0 (v0 at 800bd0fc is 0 or 36 on entry, not passed)"
+ },
+ "800BE278": {
+  "name": "man_800BE278",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "state byte at +8 selects one of eight jump-table cases (table at 800A6740); states 0 and 1 share the 0x145 countdown path, states 6 and 7 pass $a1 on to the first callee; $a2/$a3 are passed on unchanged until a call is made on the path; a state of 8 or more returns 0x800A0000"
+ },
+ "800BEDC8": {
+  "name": "man_800BEDC8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "state byte at +8 selects one of six branches; returns -1 for states above 5; indirect call through the vtable at +0x12C (offset 0x58) in states 2 and 4"
+ },
+ "800BF858": {
+  "name": "man_800BF858",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "optional call sequence on byte 0x137, then sets halfword 0x6E to 35 and returns the result of 800BCC04"
+ },
+ "800C5004": {
+  "name": "man_800C5004",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "state byte at +7 selects the branch; state 0 calls man_800B4FCC with $v0 = 16; state 1 returns (halfword at +0xC minus 1) shifted left 16 or calls 800B4AD0"
+ },
+ "800C5808": {
+  "name": "man_800C5808",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "object link builder; reads no argument register or $v0 before writing; returns 0 or 1; no frame locals; no fall-through"
+ },
+ "800C5FF4": {
+  "name": "man_800C5FF4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "sets the record fields, then tail-calls man_800C6060 and returns its $v0"
+ },
+ "800C6060": {
+  "name": "man_800C6060",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "returns the halfword at 0x12 of the parent minus 8, or a 4-bit value plus 5 from the result of 800BC20C"
+ },
+ "800C6180": {
+  "name": "man_800C6180",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0..a3 pass on unchanged to the calli hook (the only callee that gets them); the 0x40 frame holds the 800121F0 record at sp+0x10 and is set with sp_get/sp_set; returns the $v0 the original leaves at jr ra (0, 25, or 5*((s2%10)/5), or 0)"
+ },
+ "800C6470": {
+  "name": "man_800C6470",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "object fields then table lookup by byte at +3; calls 800C6524 with a0=a1=object (a1 is the addu copy of incoming a0), a2/a3 pass on unchanged; returns callee $v0"
+ },
+ "800C70B0": {
+  "name": "man_800C70B0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "11 calls to 80025548(6,2,4); $v0 at jr ra is the loop's last sltiu = 0"
+ },
+ "800C7374": {
+  "name": "man_800C7374",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "8 calls to 80025548(6,2,0); halfword +0xB4 = a1 or -a1 by byte +0xB of a0; $v0 at jr ra = 0"
+ },
+ "800C73F8": {
+  "name": "man_800C73F8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "16 calls to 80025548(6,2,2); $v0 at jr ra = (i < 16) = 0"
+ },
+ "800C7594": {
+  "name": "man_800C7594",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "20 calls to 80025548(8,50,0); $v0 at jr ra = (i < 20) = 0"
+ },
+ "800C76B0": {
+  "name": "man_800C76B0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "calls 800C7C34 (incoming a0..a3 unchanged), then two passes of 80025548(6,2,7) with incoming a3; stores into the returned object; ends with 8002468C(record, last 80025548 $v0, 7, incoming a3), whose $v0 is returned"
+ },
+ "800C7CE8": {
+  "name": "man_800C7CE8",
+  "nargs": 3,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at 800C7D04 (andi 0x7f); returns in_v0&0x7f if nonzero, else allocates via 80025548(6,2,8) and tail-calls 800265B0(a1, a2&0xff)"
+ },
+ "800C80F8": {
+  "name": "man_800C80F8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "frame 0x40; fifth argument byte is the caller's sp+0x10 (RD8 at 0x50(sp)); stores the low byte of a1 at local sp+0x10 and reads it back; a3 is passed on unchanged to the first jal 80025548 (nargs 4); returns 0 or 407/392/393 from $v0"
+ },
+ "800C8AE4": {
+  "name": "man_800C8AE4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "beq at 800C8AFC; delay slot 800C8B00 is the prologue of 800C8B00, which reads only $a2 (record) and writes its other inputs first, so the not-taken path is call4(800C8B00, a0, 0, a0, 0) with a2 = record; taken path is 800C8BB4"
+ },
+ "800C8C6C": {
+  "name": "man_800C8C6C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "beq at 800C8C84; delay slot 800C8C88 is the prologue of 800C8C88, which writes $v0, $a0, $a1, $a3 before reading them and reads $a2 (record); not-taken path is call4(800C8C88, a0, 0, a0, 0); taken path is 800C8D6C"
+ },
+ "800C9FDC": {
+  "name": "man_800C9FDC",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CB0 and falls through into 800C9FE4 with $a0 passed on (800C9FE4 reads a0)"
+ },
+ "800C9FE4": {
+  "name": "man_800C9FE4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at 800C9FE8 (beq); v0==0 path returns byte+5 incremented; else updates position and may tail-call 800C94A0(a0)"
+ },
+ "800CA580": {
+  "name": "man_800CA580",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "decrements the halfword at +12; when it becomes -1 calls 80025724 and decrements the byte at 0x80066C74; returns the sign-extended halfword, or the decremented byte (as uint32) on the -1 path"
+ },
+ "800CAB90": {
+  "name": "man_800CAB90",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "decrements halfword +0xC; at -1 sets byte +1 = 1 and returns byte +6 + 1, else returns the sign-extended halfword"
+ },
+ "800CAD70": {
+  "name": "man_800CAD70",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "AC_MAIN",
+  "status": "written",
+  "v0in": 0,
+  "why": "state machine on byte +6; returns 1, RD32(+0x68) +/- 0x100000, 2, RD16(+0xC)-1, 0, or (rand&0xf)-8 (80025BF8 is the rand call)"
+ },
+ "800E2600": {
+  "name": "man_800E2600",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL00",
+  "status": "written",
+  "v0in": 0,
+  "why": "copies 28 words from 0x800E7BC8 to *(a0+0x12C); clears a0+0xB0, a0+0xBA, a0+0xB8; stores byte a0+0x136 at a0+0xB1 and returns it"
+ },
+ "800E3C50": {
+  "name": "man_800E3C50",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL00",
+  "status": "written",
+  "v0in": 0,
+  "why": "switch on the byte at S+7 through the jump table at 0x800DF0AC (cases 0-5, default returns 0x800E0000 from the delay-slot lui). $a1..$a3 are read only as pass-through arguments of callees (cases 0-5). Calls 800E5CD0, 80024104, 800BB2A4, 800268BC, 80025548, 80026A04, 80029714, 800B428C, 800E5D1C, 800E5D6C via call4."
+ },
+ "800E3E60": {
+  "name": "man_800E3E60",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL00",
+  "status": "written",
+  "v0in": 0,
+  "why": "state byte +7 dispatch through the jump table at 0x800DF0C4 (5 cases, 800E3EA8/800E3F68/800E3FD8/800E4100/800E4154; state >= 5 returns 0); calls 80024104, 800BB2A4, 800BB30C, 800268BC, 80025548 (twice), 80026A04, 800B428C, 800B2738, 800244D4, 800B4AD0, 800C1F38 (call4); $a1..$a3 are passed on where the original passes them on; returns $v0 as left by the last call on each path (35 on case 3 when 800B2738 returns 0)"
+ },
+ "800E4190": {
+  "name": "man_800E4190",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL00",
+  "status": "written",
+  "v0in": 0,
+  "why": "state byte +7 jump table at 0x800DF0DC (6 cases); reads a0 only; $v0 at jr ra is the last call result (80026A04 tail, or 800268BC in case 0, 800E5D1C/800E5D6C in cases 4/5, 0x800E0000 for state >= 6)"
+ },
+ "800E4758": {
+  "name": "man_800E4758",
+  "nargs": 1,
+  "ret": "void",
+  "seg": "PL00",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 only; switch via jump table 0x800DF124 (read from ram_fight1.bin); case 1 second 80025548 call passes $a1 = 0 though the callee may change $a1 (not modelled)"
+ },
+ "800E49A0": {
+  "name": "man_800E49A0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL00",
+  "status": "written",
+  "v0in": 0,
+  "why": "state machine on the byte at a0+7 (jump table at 800DF13C, cases 0..5, default returns 0x800E0000); a2 and a3 pass through to callees, a1 is loaded from a0+0x17C at entry"
+ },
+ "800E54B4": {
+  "name": "man_800E54B4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL00",
+  "status": "written",
+  "v0in": 0,
+  "why": "switch on the state byte at +7 (jump table 0x800DF1A4). Body runs past sub_800E56A8 (IDA split): labels 0x5788/0x5858/0x587C/0x58C4 and the tail 0x58AC..0x58F4 are part of this function. Returns the last call's $v0, or the sign-extended halfword at +0xE in the 0x58AC tail, or 0 when state >= 8, or 0xFFFFFFFF from case 7 when 800B46A4 returns nonzero. Entry a1 is overwritten by lw a1,0x17c(s0) and is not a parameter."
+ },
+ "800F4960": {
+  "name": "man_800F4960",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "$a0 = struct A; copies 29 words from 0x800FF364 to A+0x12C; fills the struct at A+0x130; returns 0x800FF33C (in $v0 at jr ra); $a1..$a3 are written before any read or not used"
+ },
+ "800F57F8": {
+  "name": "man_800F57F8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "8-byte stub: $v0 = lb 0x80066CC4, then falls into 800F5800 (which reads $v0 at entry); calls man_800F5800 with that value"
+ },
+ "800F5800": {
+  "name": "man_800F5800",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (flag: nonzero skips the 800F5AD0 test); chain of calls on a0, returns the $v0 of the call that stops it"
+ },
+ "800F7398": {
+  "name": "man_800F7398",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "branches on byte a0+8: calls 800F7428 (direct) or 800F73D8 (guest call), returns its $v0"
+ },
+ "800F7428": {
+  "name": "man_800F7428",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "pseudocode lost the 16-bit copy and the 0xFFFFFFFF/0x1FB branch: returns the halfword or -1; calls 800AF7EC when the compared value matches"
+ },
+ "800F749C": {
+  "name": "man_800F749C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "copies 28 words from 0x800FF544 to *(a0+0x12C); then sets bytes at +0xB0, +0xB8, +0xB1, +0xBA and halfword +0x84; returns the byte at +0x136"
+ },
+ "800F7538": {
+  "name": "man_800F7538",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "tests byte 0x207 (block0 to block3) and calls 800FB7E8/800BB2A4/800268BC per block with $a1..$a3 tracked as the MIPS holds them; final 800BB30C gets $a1 = 0 on the block0/block1 paths or the last 800268BC table word on block2/block3 (callee-left $a1 not measured); returns the $v0 of 800BB30C"
+ },
+ "800F8978": {
+  "name": "man_800F8978",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "state machine on byte 0x7; reads a0 only; returns the $v0 of the callee on the paths that tail-call, or the computed value on the others"
+ },
+ "800F8CF0": {
+  "name": "man_800F8CF0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "a0 is the actor pointer; first-entry path (byte +7 == 0) tail-calls 800268BC; otherwise state machine on byte +7 with calls 80026A04, 80025548 and 800C1F38; returns $v0 as the disasm leaves it"
+ },
+ "800F9514": {
+  "name": "man_800F9514",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "state machine on byte a0+7; returns the $v0 of the last call or the literal the MIPS leaves in $v0 (0x50000, 0x4000, -16384, 35, -1)"
+ },
+ "800FA738": {
+  "name": "man_800FA738",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "state machine on byte_7 that ends in a tail call 80026A04 with $a0 = object; $a1 is set to 279 on every path; $a2 and $a3 pass on unchanged to 80024104 (state 0) and to the later calls; a1..a3 are zeroed after each guest call (clobber convention, see 80010354); returns the $v0 of 80026A04"
+ },
+ "800FAAD8": {
+  "name": "man_800FAAD8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "state machine on byte a0+7 with init block; case 1 returns a countdown or RD8(a0+7)+1; case 2 and 3 return callee $v0 or literals"
+ },
+ "800FAD18": {
+  "name": "man_800FAD18",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "one function with the frame-less continuation 800FAEA8 inlined (fall-through, jumps to 800FAF5C and 800FAF94 inside it); $a1..$a3 pass on to the first call of each path only; returns the $v0 at the epilogue"
+ },
+ "800FAFA8": {
+  "name": "man_800FAFA8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "state machine: jump tables at 0x800F48D8 (byte +0x206 == 10) and 0x800F48F0; every exit at 0x800FB528 calls 0x80026A04 and returns its $v0"
+ },
+ "800FB54C": {
+  "name": "man_800FB54C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "countdown at a0+0x0C; returns the countdown value, or the $v0 of 800C1F38 when it reaches -1"
+ },
+ "800FB83C": {
+  "name": "man_800FB83C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "13-iteration loop calling 80025548(lb(a0+0x136)+4, 0, 14); stores a0 at +0x80 and i at +4 of the result; $v0 is 0 at jr ra"
+ },
+ "800FB8A0": {
+  "name": "man_800FB8A0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "4-iteration loop calling 80025548(lb(a0+0x136)+4, 0, 18); stores a0 at +0x80 and i at +4 of the result; $v0 is 0 at jr ra"
+ },
+ "800FB904": {
+  "name": "man_800FB904",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "4-iteration loop calling 80025548(lb(a0+0x136)+4, 0, 19); stores a0 at +0x80 and i at +4 of the result; $v0 is 0 at jr ra"
+ },
+ "800FC8A0": {
+  "name": "man_800FC8A0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "actor init; reads a0 only; returns the $v0 of the tail jal 800268BC with a1 from 0x801022F4/0x801022F8 and a2 = sign-extended table byte"
+ },
+ "800FCB1C": {
+  "name": "man_800FCB1C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "fills a motion record from tables at 0x800FFA14/0x800FFA1C, then tail-calls 800268BC with off_8010239C; returns its $v0"
+ },
+ "800FCF38": {
+  "name": "man_800FCF38",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "fills the actor from its state block and table 0x800FFADC, then tail-calls 800268BC with $a1 from table 0x801022CC and returns that $v0"
+ },
+ "800FD23C": {
+  "name": "man_800FD23C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FD244 with $a0 passed on (800FD244 reads a0)"
+ },
+ "800FD244": {
+  "name": "man_800FD244",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (beq v0,zero at 800FD25C) set by the stub 800FD23C; a0 is the actor pointer"
+ },
+ "800FD350": {
+  "name": "man_800FD350",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FD358 with $a0 passed on (800FD358 reads a0)"
+ },
+ "800FD358": {
+  "name": "man_800FD358",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FD370) set by the stub 800FD350; a0 is passed unchanged to 80026A04"
+ },
+ "800FD3F4": {
+  "name": "man_800FD3F4",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FD3FC with $a0 passed on (800FD3FC reads a0)"
+ },
+ "800FD3FC": {
+  "name": "man_800FD3FC",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FD408) set by the stub 800FD3F4; a0 is passed to 800B428C and 80026A04"
+ },
+ "800FD5F0": {
+  "name": "man_800FD5F0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FD5F8 with $a0 passed on (800FD5F8 reads a0)"
+ },
+ "800FD5F8": {
+  "name": "man_800FD5F8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FD604) set by the stub 800FD5F0; a0 is passed to 800B428C and 80026A04"
+ },
+ "800FD64C": {
+  "name": "man_800FD64C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FD654 with $a0 passed on (800FD654 reads a0)"
+ },
+ "800FD654": {
+  "name": "man_800FD654",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FD66C) set by the stub 800FD64C; returns the byte at +0x205 of the result when nonzero, else increments a0+5"
+ },
+ "800FD7D8": {
+  "name": "man_800FD7D8",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "8-byte stub: $v0 = byte at 0x80066CA2, falls through into 800FD7E0"
+ },
+ "800FD7E0": {
+  "name": "man_800FD7E0",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FD7EC) and returns it unchanged when nonzero; otherwise counts down the halfword at +0xC or runs the zero-count path; probably the target of the stub 800FD7D8"
+ },
+ "800FD888": {
+  "name": "man_800FD888",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FD890 with $a0 passed on (800FD890 reads a0)"
+ },
+ "800FD890": {
+  "name": "man_800FD890",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FD89C) and returns it unchanged when nonzero; reached through the stub 800FD888"
+ },
+ "800FDB94": {
+  "name": "man_800FDB94",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FDB9C with $a0 passed on (800FDB9C reads a0)"
+ },
+ "800FDB9C": {
+  "name": "man_800FDB9C",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FDBA8) and returns it unchanged when nonzero; reached through the stub 800FDB94"
+ },
+ "800FDC28": {
+  "name": "man_800FDC28",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FDC30 with $a0 passed on (800FDC30 reads a0)"
+ },
+ "800FDC30": {
+  "name": "man_800FDC30",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 1,
+  "why": "reads $v0 at entry (bne v0,zero at 800FDC48) and returns it unchanged when nonzero; reached through the stub 800FDC28; reads the table at 0x800F4904"
+ },
+ "800FDD58": {
+  "name": "man_800FDD58",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "no $v0 read before a write; calls 80026A04 first; returns the sign-extended decremented halfword at +0xC of a0 unless it is -1"
+ },
+ "800FEA50": {
+  "name": "man_800FEA50",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "reads $a0 and $a1; $a3 is unwritten before the first 80025548 call so it passes on in the first pass only (then 0); $a2 is not read; returns 0"
+ },
+ "800FED04": {
+  "name": "man_800FED04",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "PL02X",
+  "status": "written",
+  "v0in": 0,
+  "why": "v0 is written (lui at 800FED10) before any read; reads only a0; the function calls 800FF2AC, which is not in the manual queue, through call4"
+ }
+}

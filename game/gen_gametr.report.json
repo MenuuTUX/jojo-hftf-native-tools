@@ -1,0 +1,29 @@
+{
+ "ok": [
+  "800A1978",
+  "800A19B4",
+  "800A1B70",
+  "800A2194",
+  "800A21BC",
+  "800A2224",
+  "800A2380",
+  "800A24B0",
+  "800A2584",
+  "800A26FC",
+  "800A272C",
+  "800A2774",
+  "800A2860",
+  "800A2BF4",
+  "800A2CF4"
+ ],
+ "failed": {
+  "800A18C8": "JUMPOUT (unresolved jump table)",
+  "800A18E0": "parser: :42:17: before: sub_800A18E0",
+  "800A1D68": "global byte_8006D2EB loaded both signed and unsigned",
+  "800A1EFC": "JUMPOUT (unresolved jump table)",
+  "800A1F34": "JUMPOUT (unresolved jump table)",
+  "800A2138": "identifier a91",
+  "800A225C": "JUMPOUT (unresolved jump table)",
+  "800A28A4": "identifier aTrainingConfig_0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "800E2AB8": {
+  "name": "man_PL01_800E2AB8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL01",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C passed 0 as the object pointer on the first call (800E2F44 gets $a0 = the object in the MIPS: addu s0,a0,zero then jal) and 0 for $a1..$a3 on every call. The MIPS passes $a0 = the object and $a1..$a3 through (nargs 4). GUESS: the 1-byte mismatch at 0x800CD58A comes from that, not checked by a replay."
+ },
+ "800E69D0": {
+  "name": "man_PL01_800E69D0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL01",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C read 0x800EFEB8 for the call argument; the lui v0,0x800f / lw a1,-0x236c(v0) pair reads 0x800EDC94 (RD32 of that address is 0x800EFEB8: dereferenced again). $a2 and $a3 reach the jal unchanged (nargs 4). The table byte index and the sign-extended add/subtract follow the MIPS delay slots."
+ },
+ "800E7078": {
+  "name": "man_PL01_800E7078",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL01",
+  "status": "written",
+  "v0in": 0,
+  "why": "Written from the MIPS only (1432 bytes; 15-way jump table at 0x800DF0F4 indexed by P+6, targets read from extracted/M/PL01.BIN). Returns the $v0 at each exit as the MIPS leaves it, including the callees' return values. $a1 is the last value this function set across callees (GUESS). The generated body was not compared line by line, so its mismatch cause is not stated here."
+ }
+}

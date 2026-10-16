@@ -1,0 +1,1 @@
+{"800F8978": {"seg": "PL02X", "name": "man_800F8978", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state machine on byte 0x7; reads a0 only; returns the $v0 of the callee on the paths that tail-call, or the computed value on the others"}}

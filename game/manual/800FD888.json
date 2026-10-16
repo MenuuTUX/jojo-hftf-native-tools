@@ -1,0 +1,1 @@
+{"800FD888": {"seg": "PL02X", "name": "man_800FD888", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "stub: loads $v0 from 0x80066CA2 and falls through into 800FD890 with $a0 passed on (800FD890 reads a0)"}}

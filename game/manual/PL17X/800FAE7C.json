@@ -1,0 +1,11 @@
+{
+ "800FAE7C": {
+  "seg": "PL17X",
+  "name": "man_PL17X_800FAE7C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Covers the whole routine 800FAE7C..800FAF44: the 44-byte part falls through into 800FAEA8 (160 bytes, split by IDA), whose code is included inline with $v0 and $v1 as the first part leaves them. The generated C called 800FAEA8 through call4, dropping $v0 (lbu of 0xb) and $v1 (the struct pointer). Replay mismatch was 10 bytes of RAM (first at 0x800D490F, ref 0x00, native 0x7C). $a1 is set before the jal 800268bc (a1 = word at 0x800FD12C); $a2, $a3 pass through; $v0 at jr ra is the callee's."
+ }
+}

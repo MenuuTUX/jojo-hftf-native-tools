@@ -1,0 +1,1 @@
+{"800103D0": {"seg": "TEXT", "name": "man_800103D0", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0..$a3 (saved at entry); returns 0x80060000; 8003A3E0 gets $a1 = ($a3/2)<<16 from leaf 8003A3C0; $a2/$a3 after 800362B0 and after 80010628 are not modelled (passed as 0 / tracked)"}}

@@ -1,0 +1,1 @@
+{"800FAD18": {"seg": "PL02X", "name": "man_800FAD18", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "one function with the frame-less continuation 800FAEA8 inlined (fall-through, jumps to 800FAF5C and 800FAF94 inside it); $a1..$a3 pass on to the first call of each path only; returns the $v0 at the epilogue"}}

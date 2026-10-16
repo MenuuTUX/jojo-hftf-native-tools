@@ -1,0 +1,46 @@
+--- a/runtime/src/debug_server.c	2026-10-12 11:06:19
++++ b/runtime/src/debug_server.c	2026-10-12 17:03:40
+@@ -2865,6 +2865,7 @@
+ static void handle_dirty_ram_unsupported(int id, const char *json);
+ static void send_err(int id, const char *msg);
+ static void send_ok(int id);
++static void handle_jojo(int id, const char *json);   /* JoJo Phase 1 hook, defined next to debug_server_record_frame */
+ void debug_server_send_fmt(const char *fmt, ...);
+ #define send_fmt debug_server_send_fmt
+ 
+@@ -16080,6 +16081,7 @@
+     { "fmv_state",         handle_fmv_state },
+     { "mdec_trace_clear",  handle_mdec_trace_clear },
+     { "set_input",         handle_set_input },
++    { "jojo",              handle_jojo },
+     { "press",             handle_press },
+     { "pad_status",        handle_pad_status },
+     { "rewind_status",     handle_rewind_status },
+@@ -16924,8 +16926,27 @@
+     SDL_UnlockMutex(s_io_mutex);
+ }
+ 
++/* JoJo Phase 1 hooks (ps1-port/hybrid/psxrecomp_patches/debug_frame_hook.patch). Weak, so a runtime without the hybrid glue links unchanged.
++ *   jojo_frame_hook(frame): called once per vblank at the start of the frame record (state recorder).
++ *   jojo_debug_command(json, out, n): command "jojo" of the debug server; writes a JSON value into out and returns 1, or an error text and 0. */
++__attribute__((weak)) void jojo_frame_hook(uint64_t frame) { (void)frame; }
++__attribute__((weak)) int jojo_debug_command(const char *json, char *out, size_t out_size)
++{
++    (void)json; snprintf(out, out_size, "hybrid glue not linked"); return 0;
++}
++
++static void handle_jojo(int id, const char *json)
++{
++    static char out[8192];
++    if (jojo_debug_command(json, out, sizeof out))
++        send_fmt("{\"id\":%d,\"ok\":true,\"result\":%s}", id, out);
++    else
++        send_err(id, out);
++}
++
+ void debug_server_record_frame(void)
+ {
++    jojo_frame_hook(s_frame_count);
+     if (s_fmv_quiet) {
+         s_history_count = s_frame_count + 1;
+         s_frame_count++;

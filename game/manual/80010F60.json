@@ -1,0 +1,1 @@
+{"80010F60": {"seg": "TEXT", "name": "man_80010F60", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "clears 0x80055E84, bzeros 0x80073CD8 (32) and two 34-byte pads at 0x8006CE68/0x8006CE90, then PadInitDirect and PadStartCom; returns PadStartCom's v0 (tail value, callers unknown)"}}

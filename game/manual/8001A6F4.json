@@ -1,0 +1,1 @@
+{"8001A6F4": {"seg": "TEXT", "name": "man_8001A6F4", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads a0 only (halfword table index at 0x80059EFC), 0x20-byte frame with RECT {0,480,384,8} at sp+0x10 passed to LoadImage (80036348) and 80027414; returns the $v0 of 80027414"}}

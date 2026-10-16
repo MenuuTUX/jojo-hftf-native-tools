@@ -1,0 +1,1 @@
+{"800FCF38": {"seg": "PL02X", "name": "man_800FCF38", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "fills the actor from its state block and table 0x800FFADC, then tail-calls 800268BC with $a1 from table 0x801022CC and returns that $v0"}}

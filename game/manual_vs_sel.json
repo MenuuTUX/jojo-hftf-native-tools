@@ -1,0 +1,101 @@
+{
+ "800DF778": {
+  "name": "man_VS_SEL_800DF778",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Decrements halfword 0x80066C54; when non-zero, calls 80025d40 and on a zero result takes the 800df7d8 path. Other path: halfword 0x80066C4A += 1 and call 80023a60 (returns its $v0). The 800df7d8 path calls 800e0194, 800e0474 twice, 80029300 and returns 8001f0a8's $v0. Later calls take $a0..$a3 from gpr_get after the previous call (the regs the callee left), per the MIPS. Guest $s0 is not modelled."
+ },
+ "800DFB38": {
+  "name": "man_VS_SEL_800DFB38",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Byte P+8 steps by flag bits of halfword P+0x10, optional 80024408 call (a0 = 320), jal 800e0138, then either returns 0 or stores P+2, P+4 and the byte at 0x800E2F94 and returns the 80024408 (a0 = 321) result. Replay: mismatch at RAM 0x80097D01 (ref 0x00, nat 0x10) in phase2-1472. Open: 80024408 overwrites $a2/$a3, and the file passes the entry values to its calls."
+ },
+ "800DFC48": {
+  "name": "man_VS_SEL_800DFC48",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Byte P+2 += 1 in the delay slot of jal 80025548 (a0=8, a1=12, a2=1). The returned pointer gets byte +4 = 2 and word +0x80 = P before jal 800dfdf0, which takes $a0..$a3 as 80025548 left them (gpr_get). If that returns non-zero, 80025548 is called again (a0=8, a1=12, a2=0) and byte +4 of its result = 2. Returns the last $v0. Guest $s0 is not modelled."
+ },
+ "800DFE50": {
+  "name": "man_VS_SEL_800DFE50",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Self-contained branch chain with no calls: reads byte P+5, byte P+0xC and the word at 0x80066730, stores P+5 and P+0x12, returns v0. Labels follow the MIPS addresses. Replay: 2 mismatch lines for this function in phase2-1472..1479 (run.log only; RAM images not read, so the translation is unverified)."
+ },
+ "800E0138": {
+  "name": "man_VS_SEL_800E0138",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Leaf with no arguments: result 1 from halfword 0x8006CEBE (flag bit 0 of byte 0x80066C6B), then bit 1 adds 2 only when halfword 0x8006CECE & 0xF0 is non-zero. The generated C dropped the 0x8006CECE test and returned 2 where the original returns 0."
+ },
+ "800E047C": {
+  "name": "man_VS_SEL_800E047C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Indirect dispatcher: jalr through the table at 0x800E23BC indexed by byte (a0+5) with a0..a3 unchanged; returns the callee's $v0. The generated C returned the table entry itself, because Hex-Rays dropped the jalr."
+ },
+ "800E0670": {
+  "name": "man_VS_SEL_800E0670",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Sets P fields and two halfword timers chosen by byte P+4 (50/320 or 30/64), stores P+5 plus 1, then jal 800258f0 with a0 = P, a1 = 1 and a2, a3 as received; returns the callee's $v0. Replay: one mismatch line for this function across phase2-1472..1479 (run.log only; RAM images not read)."
+ },
+ "800E06F8": {
+  "name": "man_VS_SEL_800E06F8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Stores the 0x800E24F4 pointer at P+0xAC, sets P+0x10 from the signed byte at (word P+0x80)+8, timers by byte P+4, then jal 800258f0 with a0 = P, a1 = 1 and a2, a3 as received; returns the callee's $v0. Replay phase2-1472 mismatch at 0x800651ED (ref 0x01, nat 0x0E)."
+ },
+ "800E0798": {
+  "name": "man_VS_SEL_800E0798",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Sets P fields and halfwords to constants, P+0x6A from byte P+4 (280 or 16), P+0x6E = 87, then jal 800258f0 with a0 = P, a1 = 1 and a2, a3 as received; returns the callee's $v0. Replay phase2-1472 mismatch at 0x8006501A (ref 0x0D, nat 0x00)."
+ },
+ "800E0850": {
+  "name": "man_VS_SEL_800E0850",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Sets P fields, P+0x6A from halfword table 0x800E23EC[byte P+4] + 192, P+0x6E = 102, then jal 800258f0 with a0 = P, a1 = 1 and a2, a3 as received; returns the callee's $v0. Replay phase2-1472 mismatch at 0x800658ED (ref 0x01, nat 0x00)."
+ },
+ "800E0BDC": {
+  "name": "man_VS_SEL_800E0BDC",
+  "nargs": 1,
+  "ret": "uint32_t",
+  "seg": "VS_SEL",
+  "status": "written",
+  "v0in": 0,
+  "why": "Leaf on a0 (object P), no calls. The generated C treats a0 as a pointer to an unrelated struct and returns a1[6]+1 with 1 stored at P+1 and P+0xE8 on its one path. The MIPS returns 1 on the early exit, stores the byte Q+2 to P+1, and computes P+0xE8 and P+6 from their own values (returns a1-1 or a1+1)."
+ }
+}

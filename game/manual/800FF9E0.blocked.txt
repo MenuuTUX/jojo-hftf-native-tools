@@ -1,0 +1,1 @@
+800FF9E0: tge v1,s0,0x3FE then jr a0 with all of $a1..$a3 passed on; it reads live-in $v1 and $s0, which the interface cannot pass.

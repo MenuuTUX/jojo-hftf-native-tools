@@ -1,0 +1,1 @@
+{"800B2554": {"seg": "AC_MAIN", "name": "man_800B2554", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "returns callee v0 from 800AF7EC/80026A04/800B4AD0, or the andi result (0 or 0x4000), or the byte at [[a0+304]+52]; $v0 is written before any read"}}

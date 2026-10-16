@@ -1,0 +1,1 @@
+{"800A25C4": {"seg": "GAMESS", "name": "man_800A25C4", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "8-byte stub (lui v0,0x8006; lbu v0,0x6c6b(v0)) falls through into 800A25CC, written as one unit; reads $a0 and $a1 (store at 800a26e0); $a2 and $a3 are passed unchanged to every jal 8002438C (nargs 4); returns $v0 at jr ra"}}

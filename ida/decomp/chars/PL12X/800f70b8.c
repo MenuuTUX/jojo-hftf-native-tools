@@ -1,0 +1,38 @@
+// sub_800F70B8
+int __fastcall sub_800F70B8(int a1)
+{
+  char v2; // $a0
+  int v3; // $v1
+  __int16 v4; // $a1
+  int *v5; // $a1
+
+  v2 = *(_BYTE *)(a1 + 8);
+  if ( v2 != 0 )
+  {
+    if ( v2 == 1 )
+    {
+      *(_BYTE *)(a1 + 8) = v2 + 1;
+      sub_800B28AC(a1);
+    }
+  }
+  else
+  {
+    v3 = *(unsigned __int8 *)(a1 + 529);
+    *(_BYTE *)(a1 + 8) = v2 + 1;
+    if ( v3 != 0 )
+    {
+      v4 = 269;
+      if ( byte_80066CAD[1] != 0 )
+        v4 = 278;
+      sub_80024104(a1, v4);
+      v5 = (int *)off_801008A4[0];
+    }
+    else
+    {
+      v5 = (int *)off_801005E0;
+    }
+    sub_800268BC(a1, (int)v5);
+  }
+  return sub_80026A04(a1);
+}
+

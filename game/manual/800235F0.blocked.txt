@@ -1,0 +1,1 @@
+Switch default path (a2[60] not 132, 133 or 134) reads $t0 and $t1, which the function never sets; the manual interface carries only $a0..$a3 and $v0, so that path cannot be reproduced.

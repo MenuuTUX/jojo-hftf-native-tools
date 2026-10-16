@@ -1,0 +1,26 @@
+--- a/runtime/src/cdrom.c	2026-10-12 16:20:44
++++ b/runtime/src/cdrom.c	2026-10-12 16:20:44
+@@ -1434,6 +1434,13 @@
+                 ((uint32_t)coding << 8) | ((uint32_t)(out_frames / 32) & 0xFFu),
+                 0);
+     return 1;
++}
++
++/* JoJo Phase 1 hook (see ps1-port/hybrid/psxrecomp_patches/cdrom_sector_override.patch): a project may provide a strong
++ * definition that fills raw[2352] for sectors it serves itself (file layer). Return 1 if filled, 0 to use the disc image. */
++__attribute__((weak)) int psx_cd_sector_override(void* iso_handle, uint32_t lba, uint8_t* raw) {
++    (void)iso_handle; (void)lba; (void)raw;
++    return 0;
+ }
+ 
+ static int read_sector_at(int min, int sec, int sect) {
+@@ -1446,7 +1453,8 @@
+     int history_size = SECTOR_SIZE;
+ 
+     if (iso_handle) {
+-        have_raw = iso_read_raw_sector(iso_handle, lba, raw_data, RAW_SECTOR_SIZE);
++        have_raw = psx_cd_sector_override(iso_handle, (uint32_t)lba, raw_data);
++        if (!have_raw) have_raw = iso_read_raw_sector(iso_handle, lba, raw_data, RAW_SECTOR_SIZE);
+         if (have_raw) {
+             memcpy(user_data, raw_data + RAW_USER_DATA_OFFSET, SECTOR_SIZE);
+         } else if (!iso_read_sector(iso_handle, lba, user_data, SECTOR_SIZE)) {

@@ -1,0 +1,1 @@
+{"800A2998": {"seg": "GAMESS", "name": "man_800A2998", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "falls through into sub_800A29A0 which reads $v0 from lb 0x8006CE56 (set by the stub) at entry; inlined; a2 and a3 passed on unchanged to 800E72B0 and the table target, 0 to 800A2B68 (clobbered by the table call)"}}

@@ -1,0 +1,1 @@
+Blocked: mid-function fragment; reads $s0, $s1, $s2, $s5 and $v0 at entry (saved registers the interface cannot pass) and jumps to 800A57C8, outside its range.

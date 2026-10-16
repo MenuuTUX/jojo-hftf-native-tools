@@ -1,0 +1,1 @@
+{"800CA580": {"seg": "AC_MAIN", "name": "man_800CA580", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "decrements the halfword at +12; when it becomes -1 calls 80025724 and decrements the byte at 0x80066C74; returns the sign-extended halfword, or the decremented byte (as uint32) on the -1 path"}}

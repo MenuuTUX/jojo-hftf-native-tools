@@ -1,0 +1,1 @@
+{"800A7630": {"seg": "AC_MAIN", "name": "man_800A7630", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "no register input; the $v0 return values are the disasm's (0x80070000 from the lui at 800A7650, 0x800D0000 from the lui in the delay slot at 800A7724); calls 800A77EC twice"}}

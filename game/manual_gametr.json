@@ -1,0 +1,10 @@
+{
+ "800A2F6C": {
+  "name": "man_GAMETR_800A2F6C",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "GAMETR",
+  "status": "written",
+  "why": "Original MIPS has mutable queue-count indexing and capacity40 branch; Hex-Rays constant-folded both away."
+ }
+}

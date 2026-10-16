@@ -1,0 +1,1 @@
+{"8001E6DC": {"seg": "TEXT", "name": "man_8001E6DC", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "first call 8001D984(0x800F4800 = lui 0x800F + ori 0x4800, 755); loop 80018034(0x800FA800 = lui 0x800F + ori 0xA800, lh table 0x8005A1C8[2*(a0&0xFF)]) with 80010914 wait; $a2/$a3 pass on unchanged (nargs 4); returns the final byte 0x80079250 (0)"}}

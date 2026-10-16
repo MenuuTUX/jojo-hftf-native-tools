@@ -1,0 +1,1 @@
+{"800107A0": {"seg": "TEXT", "name": "man_800107A0", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "thread dispatcher; Hex-Rays types it __int64"}}

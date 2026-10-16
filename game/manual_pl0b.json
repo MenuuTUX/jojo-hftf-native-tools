@@ -1,0 +1,20 @@
+{
+ "800E0FA4": {
+  "name": "man_PL0B_800E0FA4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL0B",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C passed literal 0 for $a2 and $a3 to the call; the MIPS passes the entry $a2/$a3 through. The return is $v0 of 800268bc."
+ },
+ "800E1748": {
+  "name": "man_PL0B_800E1748",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "PL0B",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C switches on its $a2 parameter (case labels 3, 9, 13, ...) and has no jump table; the MIPS jumps through the table at 0x800DF000 on (B-3) and returns $v0 as the path leaves it (0x800E0000 out of range from the delay slot, 0x800E1878 from the table exit, else byte P+0x0B); the unaligned lwl/lwr pairs copy P+0x68..0x6F to Q."
+ }
+}

@@ -1,0 +1,6 @@
+// sub_800E2170
+int __fastcall sub_800E2170(int a1)
+{
+  return off_800E87AC[*(unsigned __int8 *)(a1 + 8)]();
+}
+

@@ -1,0 +1,1 @@
+{"800FD7D8": {"seg": "PL02X", "name": "man_800FD7D8", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "8-byte stub: $v0 = byte at 0x80066CA2, falls through into 800FD7E0"}}

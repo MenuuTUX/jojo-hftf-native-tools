@@ -1,0 +1,1 @@
+{"800A1820": {"seg": "GAMESS", "name": "man_800A1820", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "never-returning loop; $a0..$a3 pass on to the first call (80024DC4), zero after; same convention as 800100C8; seg is the disasm header value GAMESS (not in the README list)"}}

@@ -1,0 +1,1 @@
+{"80028314": {"seg": "TEXT", "name": "man_80028314", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "$a1 is overwritten at entry (lui 0x8006) and not read; if byte p+0xC == 2 calls 80028E08 with $a0 = 0, $a1 = 0x80060000, $a2 and $a3 pass on unchanged (no callee before the jal); else returns 2"}}

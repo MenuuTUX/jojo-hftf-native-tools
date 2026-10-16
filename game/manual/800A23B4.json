@@ -1,0 +1,1 @@
+{"800A23B4": {"seg": "GAMESS", "name": "man_800A23B4", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "two paths on byte P[5] (P = *0x800A34E4): first fills a display struct and calls 800309D0; second stores a table entry and calls 80030784 with 5 args (fifth at sp+16)"}}

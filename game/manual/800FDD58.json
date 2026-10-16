@@ -1,0 +1,1 @@
+{"800FDD58": {"seg": "PL02X", "name": "man_800FDD58", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "no $v0 read before a write; calls 80026A04 first; returns the sign-extended decremented halfword at +0xC of a0 unless it is -1"}}

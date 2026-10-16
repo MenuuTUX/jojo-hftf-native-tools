@@ -1,0 +1,11 @@
+{
+ "800E14D4": {
+  "name": "man_PL04_800E14D4",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL04",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C read 0x800ECE40 for the second call argument; the lui v0,0x800f / lw a1,-0x53f0(v0) pair reads 0x800EAC10 (RD32 of that address is 0x800ECE40: the loaded word was dereferenced again). It also passed 0 for $a2 and $a3, which reach the jal unchanged (nargs 4)."
+ }
+}

@@ -1,0 +1,1 @@
+{"800FD244": {"seg": "PL02X", "name": "man_800FD244", "nargs": 1, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "reads $v0 at entry (beq v0,zero at 800FD25C) set by the stub 800FD23C; a0 is the actor pointer"}}

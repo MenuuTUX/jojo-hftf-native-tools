@@ -1,0 +1,16 @@
+// sub_800DFCD4
+int __fastcall sub_800DFCD4(int a1)
+{
+  int result; // $v0
+
+  sub_80026A04(a1);
+  sub_800B428C((_DWORD *)a1);
+  result = 35;
+  if ( *(__int16 *)(a1 + 110) < 35 )
+  {
+    *(_WORD *)(a1 + 110) = 35;
+    return sub_800AF7EC(a1);
+  }
+  return result;
+}
+

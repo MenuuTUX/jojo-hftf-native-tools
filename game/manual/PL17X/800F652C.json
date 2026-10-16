@@ -1,0 +1,11 @@
+{
+ "800F652C": {
+  "seg": "PL17X",
+  "name": "man_PL17X_800F652C",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Hand-written from the MIPS with the same branch and delay-slot order. The replay mismatch was 1 byte of RAM at 0x800D4908 (ref 0x68, native 0x00); the generated-C fault was not isolated. $a1 and $a3 are passed on unchanged to 800af7ec/80026a04 on some paths, $a2 is set to 1 at entry (nargs 4). $s1 is the caller's value on the path to 65cc. $v0 at jr ra is the callee's $v0 from the final jal 80026a04, or 0 through 66fc."
+ }
+}

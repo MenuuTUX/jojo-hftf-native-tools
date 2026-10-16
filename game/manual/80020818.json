@@ -1,0 +1,1 @@
+{"80020818": {"seg": "TEXT", "name": "man_80020818", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 (destination) only; copies 32 words from scratchpad 0x1F800380 (sw after lw per word); no calls; returns the last word read (0x1F8003FC)"}}

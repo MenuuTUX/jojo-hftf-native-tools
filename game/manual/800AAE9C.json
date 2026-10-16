@@ -1,0 +1,1 @@
+{"800AAE9C": {"seg": "AC_MAIN", "name": "man_800AAE9C", "nargs": 4, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "no frame; reads a0..a3; fifth argument a5 is the caller's stack word at sp+0x10 (RD32(sp_get+0x10)); v0 = in_v0 on the a2==0 path, a3<<16 on the a3==0 path, 1 otherwise; no calls"}}

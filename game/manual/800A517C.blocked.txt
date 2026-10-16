@@ -1,0 +1,1 @@
+Mid-function entry with no prologue: reads $s0, $s1, $s2, $s5, $v1 (and $a0, $v0) before writing them, and exits by jumps to 800A57C8 and 800A53E0 (outside the function) and by an indirect call through a stack slot (sp-4); the interface cannot pass saved registers in.

@@ -1,0 +1,1 @@
+Blocked: reads $s0, $s1, $s2, $s3, $s4 as inputs it never sets (no prologue; $s0 is read in the delay slot at 800A4DCC), and falls through into 800A50A4 (blocked) with a branch into its middle at 800A50D4 and a branch out to 800A57C8.

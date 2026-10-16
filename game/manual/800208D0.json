@@ -1,0 +1,1 @@
+{"800208D0": {"seg": "TEXT", "name": "man_800208D0", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 (buffer base); no calls; 128 nibble-swapped scratchpad bytes from 0x1F800380 stored descending from a0+127; returns the last iteration's unmasked 32-bit value in $v0"}}

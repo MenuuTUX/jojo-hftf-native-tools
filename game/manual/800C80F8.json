@@ -1,0 +1,1 @@
+{"800C80F8": {"seg": "AC_MAIN", "name": "man_800C80F8", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "frame 0x40; fifth argument byte is the caller's sp+0x10 (RD8 at 0x50(sp)); stores the low byte of a1 at local sp+0x10 and reads it back; a3 is passed on unchanged to the first jal 80025548 (nargs 4); returns 0 or 407/392/393 from $v0"}}

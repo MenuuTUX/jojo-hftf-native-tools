@@ -1,0 +1,1 @@
+{"800F7428": {"seg": "PL02X", "name": "man_800F7428", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "pseudocode lost the 16-bit copy and the 0xFFFFFFFF/0x1FB branch: returns the halfword or -1; calls 800AF7EC when the compared value matches"}}

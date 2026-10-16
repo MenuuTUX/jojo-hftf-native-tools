@@ -1,0 +1,20 @@
+{
+ "800FAED0": {
+  "name": "man_PL14X_800FAED0",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL14X",
+  "status": "written",
+  "v0in": 0,
+  "why": "generated C passed literal 0 for the callee $a2/$a3 and mis-sequenced the P[0x6] and P[0x7] branches; the MIPS passes the $a1..$a3 each callee left (read with m->exit_reg after every call) on to the next call, reads the 0x800F482C table as halfwords on the P[0x7a] paths, and returns one of 1, -1, a sign-extended P[0xc], 12, the P[0xf0] or P[0x7] value, the 800268BC/80026AFC/80025548 $v0, or the P[0x68] sum"
+ },
+ "800FB9A8": {
+  "name": "man_PL14X_800FB9A8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL14X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS with the branch and delay-slot order kept. $v0 at jr ra is a callee's $v0 on the jal exits (800268bc, 800b428c, 80025a50) and a computed value otherwise. Replay mismatch was ref v0 0x10 vs native 0x800DAB84; the cause in the generated C was not isolated. $a0..$a3 are reloaded with gpr_get after each callee."
+ }
+}

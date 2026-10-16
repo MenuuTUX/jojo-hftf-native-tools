@@ -1,0 +1,11 @@
+{
+ "800FB9A8": {
+  "seg": "PL14X",
+  "name": "man_PL14X_800FB9A8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Hand-written from the MIPS with the branch and delay-slot order kept. $v0 at jr ra is a callee's $v0 on the jal exits (800268bc, 800b428c, 80025a50) and a computed value otherwise. Replay mismatch was ref v0 0x10 vs native 0x800DAB84; the cause in the generated C was not isolated. $a0..$a3 are reloaded with gpr_get after each callee."
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "800A19F8": {
+  "group": "gamevs",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 372,
+  "replay_runs": [
+   "phase2-1509",
+   "phase2-1579",
+   "phase2-1510",
+   "phase2-1567",
+   "phase2-1513",
+   "phase2-1578",
+   "phase2-1514",
+   "phase2-1530",
+   "phase2-1568",
+   "phase2-1531",
+   "phase2-1533",
+   "phase2-1566",
+   "phase2-1529",
+   "phase2-1534",
+   "phase2-1532",
+   "phase2-1569",
+   "phase2-1542",
+   "phase2-1543",
+   "phase2-1570",
+   "phase2-1544",
+   "phase2-1545",
+   "phase2-1546",
+   "phase2-1547",
+   "phase2-1571",
+   "phase2-1555",
+   "phase2-1554",
+   "phase2-1556",
+   "phase2-1576",
+   "phase2-1557",
+   "phase2-1558",
+   "phase2-1559"
+  ]
+ },
+ "800A1A18": {
+  "group": "gamevs",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 4,
+  "replay_runs": [
+   "phase2-1509",
+   "phase2-1533",
+   "phase2-1544",
+   "phase2-1576"
+  ]
+ }
+}

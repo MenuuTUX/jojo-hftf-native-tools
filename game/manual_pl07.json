@@ -1,0 +1,20 @@
+{
+ "800DF290": {
+  "name": "man_PL07_800DF290",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL07",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C passed literal 0 for $a2 and $a3 to both calls; the MIPS passes the entry $a2/$a3 to the first jal and the first callee's $a2/$a3 to the second. The return is $v0 of 800268bc."
+ },
+ "800DF598": {
+  "name": "man_PL07_800DF598",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL07",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C passed literal 0 for $a2 and $a3 to all three calls; the MIPS passes the entry $a2/$a3 to the first jal and the previous callee's $a2/$a3 to the next two. The return is $v0 of 800268bc."
+ }
+}

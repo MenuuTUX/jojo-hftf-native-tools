@@ -1,0 +1,1 @@
+{"800FB54C": {"seg": "PL02X", "name": "man_800FB54C", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "countdown at a0+0x0C; returns the countdown value, or the $v0 of 800C1F38 when it reaches -1"}}

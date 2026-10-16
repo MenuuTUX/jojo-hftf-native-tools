@@ -1,0 +1,1 @@
+{"800FAFA8": {"seg": "PL02X", "name": "man_800FAFA8", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state machine: jump tables at 0x800F48D8 (byte +0x206 == 10) and 0x800F48F0; every exit at 0x800FB528 calls 0x80026A04 and returns its $v0"}}

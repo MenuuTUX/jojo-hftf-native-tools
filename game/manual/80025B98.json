@@ -1,0 +1,1 @@
+{"80025B98": {"seg": "TEXT", "name": "man_80025B98", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "calls 800116F8 with a0 = 0x8006D1F0 and returns its v0; a1..a3 pass through unchanged (still incoming at the jal), so nargs is 4"}}

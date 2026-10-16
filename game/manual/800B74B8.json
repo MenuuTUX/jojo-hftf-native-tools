@@ -1,0 +1,1 @@
+{"800B74B8": {"seg": "AC_MAIN", "name": "man_800B74B8", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "calls 800B7260(a0,a1) then maybe 800B89D8(a0,a1); a2/a3 passed as 0 because both callees write a2/a3 before reading them; returns 0"}}

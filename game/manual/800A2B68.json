@@ -1,0 +1,1 @@
+{"800A2B68": {"seg": "GAMESS", "name": "man_800A2B68", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "GAME OVER text box; local record at sp+0x10..0x17 passed to man_800121F0 with $a1 = 0x800A180C (frame 0x20 via sp_get/sp_set); $a2/$a3 pass on unchanged to the jal; ret is the $v0 of man_800121F0"}}

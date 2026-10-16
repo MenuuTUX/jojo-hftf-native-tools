@@ -1,0 +1,1 @@
+Not code: the bytes at 800F4904 (92 bytes, PL02X) are a data table of shorts; the disassembly shows sd (opcode 0x3F, MIPS III, absent on R3000) and .word entries, not a function.

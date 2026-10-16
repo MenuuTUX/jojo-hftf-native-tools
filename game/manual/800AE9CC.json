@@ -1,0 +1,1 @@
+{"800AE9CC": {"seg": "AC_MAIN", "name": "man_800AE9CC", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "writes 8 mask bytes of a1 into slots at 0x800CD250+8*A[2], ORs 16-bit lookups from an 18-byte stack copy of 0x800A6400 into a3; stores (a1&0xF900)|a3 to A+0x1D8 and returns it in $v0"}}

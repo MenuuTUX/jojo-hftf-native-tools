@@ -1,0 +1,1 @@
+{"800281B0": {"seg": "TEXT", "name": "man_800281B0", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "no argument registers read; returns the $v0 of 8002DC84 (when the mode byte at 0x8008EBC0 is 2) or 8002DBC4"}}

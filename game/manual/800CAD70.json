@@ -1,0 +1,1 @@
+{"800CAD70": {"seg": "AC_MAIN", "name": "man_800CAD70", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state machine on byte +6; returns 1, RD32(+0x68) +/- 0x100000, 2, RD16(+0xC)-1, 0, or (rand&0xf)-8 (80025BF8 is the rand call)"}}

@@ -1,0 +1,1 @@
+{"800A4674": {"seg": "AC_TWOP", "name": "man_AC_TWOP_800A4674", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "800A4674 is two instructions (lbu v0 from 0x80066CB2) that fall through into 800A467C with no jump; Hex-Rays wrote it as return sub_800A467C(), dropping the byte load. $a2 and $a3 reach the jal 800A4BB0 unchanged, so nargs is 4."}}

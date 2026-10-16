@@ -1,0 +1,1 @@
+{"800277F4": {"seg": "TEXT", "name": "man_800277F4", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "never-returning slot loop; $a0..$a3 pass on to the first call (8002788C, 80010948 or 80010914), zero after any call; same convention as 800100C8 for no-return loops"}}

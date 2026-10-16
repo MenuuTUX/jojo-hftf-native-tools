@@ -1,0 +1,1 @@
+{"80024EC8": {"seg": "TEXT", "name": "man_80024EC8", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "zeroes 0x50 bytes at 0x80066C48 (byte stores); no inputs; returns 0 (final sltiu result)"}}

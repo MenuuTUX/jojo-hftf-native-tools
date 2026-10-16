@@ -1,0 +1,1 @@
+{"800C76B0": {"seg": "AC_MAIN", "name": "man_800C76B0", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "calls 800C7C34 (incoming a0..a3 unchanged), then two passes of 80025548(6,2,7) with incoming a3; stores into the returned object; ends with 8002468C(record, last 80025548 $v0, 7, incoming a3), whose $v0 is returned"}}

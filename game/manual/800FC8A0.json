@@ -1,0 +1,1 @@
+{"800FC8A0": {"seg": "PL02X", "name": "man_800FC8A0", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "actor init; reads a0 only; returns the $v0 of the tail jal 800268BC with a1 from 0x801022F4/0x801022F8 and a2 = sign-extended table byte"}}

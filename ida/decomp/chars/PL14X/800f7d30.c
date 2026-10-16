@@ -1,0 +1,6 @@
+// sub_800F7D30
+int __fastcall sub_800F7D30(int a1)
+{
+  return sub_80026A04(a1);
+}
+

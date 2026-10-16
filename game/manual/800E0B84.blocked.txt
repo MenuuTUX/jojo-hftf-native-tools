@@ -1,0 +1,1 @@
+800E0B84: thunk j 800E0BE8 enters the epilogue of a 32-byte frame (restores ra, s0, s1 from the stack, then jr ra with the stack-loaded ra); the interface has no return address.

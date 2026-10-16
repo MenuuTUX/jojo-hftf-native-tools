@@ -1,0 +1,1 @@
+{"80017C74": {"seg": "TEXT", "name": "man_80017C74", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "table entry at 0x8005631C + 12*(int16)a1 stores its word+4 at a0+0x18 and word+0 at a0+0x0C; tail-calls 8004CB80 with a2 = a0 (original) and returns its $v0"}}

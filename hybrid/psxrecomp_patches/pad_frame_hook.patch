@@ -1,0 +1,28 @@
+--- a/runtime/src/main.cpp	2026-10-12 11:06:19
++++ b/runtime/src/main.cpp	2026-10-12 17:12:46
+@@ -8309,6 +8309,9 @@
+     return pad_ext_live(&g) != 0;
+ }
+ 
++/* JoJo Phase 1 hook: called after the host pad state of this vblank has been written to the SIO model. Weak: a no-op without the hybrid glue. */
++extern "C" __attribute__((weak)) void jojo_pad_frame(void) {}
++
+ static NetplayVblankEpilogue sdl_vblank_present_body(void) {
+     NetplayVblankEpilogue ep{};
+     /* Guest quantum for this vblank is complete. Drop top-level-resume armed
+@@ -8540,6 +8543,7 @@
+                 sample_pad_into_sio(override);
+             apply_input_override_port2(override_p2);
+             env_pad_hold_apply();
++            jojo_pad_frame();   /* JoJo Phase 1 hook (hybrid/psxrecomp_patches/pad_frame_hook.patch) */
+         }
+         /* Offline vblank boundary: record/replay/compare (PSX_RB_SELFCHECK).
+          * Defer opening a window while multitap arming is still pending —
+@@ -8875,6 +8879,7 @@
+             sample_pad_into_sio(override);
+             apply_input_override_port2(override_p2);
+             env_pad_hold_apply();
++            jojo_pad_frame();   /* JoJo Phase 1 hook (hybrid/psxrecomp_patches/pad_frame_hook.patch) */
+             latency_ring_restamp_input();
+         }
+     }

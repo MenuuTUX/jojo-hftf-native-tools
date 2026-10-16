@@ -1,0 +1,1 @@
+{"800BC20C": {"seg": "AC_MAIN", "name": "man_800BC20C", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "clamps a0 to 0x5F5E0FF, then a bit loop calls 800BC19C (not in queue, m->call4) four times per set bit, storing each result byte into dword_800DAE50; returns that dword"}}

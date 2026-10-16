@@ -1,0 +1,74 @@
+--- a/runtime/src/memory.c	2026-10-12 11:06:19
++++ b/runtime/src/memory.c	2026-10-12 17:27:25
+@@ -1171,6 +1171,21 @@
+  * each key to the one store its ROM-address key named before the re-key, now
+  * whichever backend runs it. */
+ #include "psx_bios_known_images.h"
++
++/* JoJo Phase 1 hook (hybrid/psxrecomp_patches/device_counters.patch): count guest accesses to the emulated devices. The macros expand to the same call
++ * plus one weak counter call; with no hybrid glue linked the counter is a no-op. Device numbers: 0 GPU, 1 SPU, 2 CD, 3 SIO (pad and memory card), 4 memory card sector access (memcard.c). DMA starts are counted in dma.c. */
++extern void jojo_dev_hit(int dev);
++__attribute__((weak)) void jojo_dev_hit(int dev) { (void)dev; }
++#define sio_read(a_)   (jojo_dev_hit(3), sio_read(a_))
++#define sio_write(a_, v_)  do { jojo_dev_hit(3); sio_write((a_), (v_)); } while (0)
++#define cdrom_read(a_) (jojo_dev_hit(2), cdrom_read(a_))
++#define cdrom_write(a_, v_) do { jojo_dev_hit(2); cdrom_write((a_), (v_)); } while (0)
++#define spu_read(a_)   (jojo_dev_hit(1), spu_read(a_))
++#define spu_write(a_, v_)  do { jojo_dev_hit(1); spu_write((a_), (v_)); } while (0)
++#define gpu_read_gpuread()  (jojo_dev_hit(0), gpu_read_gpuread())
++#define gpu_read_gpustat()  (jojo_dev_hit(0), gpu_read_gpustat())
++#define gpu_write_gp0(v_)   do { jojo_dev_hit(0); gpu_write_gp0(v_); } while (0)
++#define gpu_write_gp1(v_)   do { jojo_dev_hit(0); gpu_write_gp1(v_); } while (0)
+ static inline int scph1001_relocated_store(uint32_t pc, uint32_t rom) {
+     if (g_debug_last_store_pc != pc) return 0;
+     static uint32_t s_scph1001_crc = 0;
+--- a/runtime/src/dma.c	2026-10-12 11:06:19
++++ b/runtime/src/dma.c	2026-10-12 17:27:25
+@@ -17,6 +17,7 @@
+ #include "crash_trace.h"
+ #include "dirty_ram_interp.h"
+ #include "dma_gpu_ll.h"
++extern void jojo_dev_hit(int dev);   /* JoJo Phase 1 device counter (device_counters.patch); weak default in memory.c */
+ #include "gpu.h"
+ #include "mdec.h"
+ #include "mod_memory.h"
+@@ -1096,6 +1097,7 @@
+             start_async_mdec_transfer(1);
+             break;
+         case 2:
++            jojo_dev_hit(0);   /* JoJo Phase 1 device counter */
+             if ((channels[2].chcr & 1u) != 0u &&
+                 ((channels[2].chcr >> 9) & 3u) == 2u) {
+                 start_async_gpu_linked_list();
+@@ -1113,9 +1115,11 @@
+             }
+             break;
+         case 3:
++            jojo_dev_hit(2);
+             execute_ch3_cdrom();
+             break;
+         case 4:
++            jojo_dev_hit(1);
+             schedule_delayed_complete(4, execute_ch4_spu(),
+                                       DMA_SPU_CYCLES_PER_WORD);
+             break;
+--- a/runtime/src/memcard.c	2026-10-12 11:06:19
++++ b/runtime/src/memcard.c	2026-10-12 17:27:25
+@@ -221,7 +221,9 @@
+     return 0;
+ }
+ 
++extern void jojo_dev_hit(int dev);   /* JoJo Phase 1 device counter (device_counters.patch) */
+ int memcard_read_sector(int card, int sector, uint8_t* buf) {
++    jojo_dev_hit(4);
+     if (card < 0 || card >= MAX_CARDS) return -1;
+     if (!cards[card].present) return -1;
+     if (sector < 0 || sector >= MEMCARD_SECTORS) return -1;
+@@ -231,6 +233,7 @@
+ }
+ 
+ int memcard_write_sector(int card, int sector, const uint8_t* buf) {
++    jojo_dev_hit(4);
+     if (card < 0 || card >= MAX_CARDS) return -1;
+     if (!cards[card].present) return -1;
+     if (sector < 0 || sector >= MEMCARD_SECTORS) return -1;

@@ -1,0 +1,11 @@
+{
+ "800FB5E8": {
+  "seg": "PL17X",
+  "name": "man_PL17X_800FB5E8",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Hand-written from the MIPS. Same instructions as 800E6860 (PL10) with 0x1AA/0x1A9 as the stored $v0 values (checked by diffing the disassemblies). Replay mismatch was ref v0 0x1AA, native 0x1A9; the generated-C fault was not isolated. $a1, $a2 are set before the one jal 80025548 and $a3 is passed on unchanged (nargs 4)."
+ }
+}

@@ -1,0 +1,1 @@
+{"800227A8": {"seg": "TEXT", "name": "man_800227A8", "nargs": 3, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "$a0, $a1, $a2 read before written ($a2 is the signed count). Returns the lhu at B+2*byte(S+0x13)+0x54 when the count is <= 0, otherwise 0 (the final slt). No calls. Divide overflow trap (INT_MIN/-1, break 6) not modelled: see the comment in the file."}}

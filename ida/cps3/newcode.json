@@ -1,0 +1,169 @@
+{
+ "0x6002f30": {
+  "new": 446,
+  "entries": [
+   [
+    "0x6002f32",
+    "mov     #0, r11",
+    "0x6002f34"
+   ]
+  ],
+  "switch": [],
+  "rts_in_new": 0,
+  "first_new": [
+   "0x6002f34 mov.l   #unk_205BFDC, r8",
+   "0x6002f36 mov     #1, r13",
+   "0x6002f38 mov.l   #unk_20312C4, r3"
+  ]
+ },
+ "0x6003db4": {
+  "new": 13,
+  "entries": [
+   [
+    "0x6003fe2",
+    "mov.b   r11, @r3",
+    "0x6003fe4"
+   ],
+   [
+    "0x6003de6",
+    "bra     loc_6003FF2",
+    "0x6003ff2"
+   ],
+   [
+    "0x6003f30",
+    "bra     loc_6003FF2",
+    "0x6003ff2"
+   ],
+   [
+    "0x6003f3e",
+    "bra     loc_6003FF2",
+    "0x6003ff2"
+   ]
+  ],
+  "switch": [],
+  "rts_in_new": 1,
+  "first_new": [
+   "0x6003fe4 mov.b   r4, @(r0,r6)",
+   "0x6003fe6 add     r5, r6",
+   "0x6003fe8 mov.b   r4, @(r0,r6)"
+  ]
+ },
+ "0x60551ca": {
+  "new": 320,
+  "entries": [
+   [
+    "0x60551f2",
+    "mov.w   #h'1BC, r0",
+    "0x60551f4"
+   ]
+  ],
+  "switch": [
+   [
+    "0x60552ac",
+    10,
+    "0x60552b8"
+   ]
+  ],
+  "rts_in_new": 1,
+  "first_new": [
+   "0x60551f4 mov.b   r5, @(r0,r6)",
+   "0x60551f6 add     #-h'2D, r0",
+   "0x60551f8 mov.b   r13, @(r0,r6)"
+  ]
+ },
+ "0x6063700": {
+  "new": 36,
+  "entries": [
+   [
+    "0x60637b6",
+    "mov     #h'12, r2",
+    "0x60637b8"
+   ]
+  ],
+  "switch": [],
+  "rts_in_new": 0,
+  "first_new": [
+   "0x60637b8 mov.b   r2, @(r0,r6)",
+   "0x60637ba add     #-h'2D, r0",
+   "0x60637bc mov.b   r1, @(r0,r6)"
+  ]
+ },
+ "0x60894cc": {
+  "new": 145,
+  "entries": [
+   [
+    "0x608952e",
+    "mov.w   #h'18F, r0",
+    "0x6089530"
+   ],
+   [
+    "0x608951e",
+    "bra     loc_6089676",
+    "0x6089676"
+   ]
+  ],
+  "switch": [],
+  "rts_in_new": 1,
+  "first_new": [
+   "0x6089530 mov.b   r3, @(r0,r6)",
+   "0x6089532 mov.w   #h'E4, r0",
+   "0x6089534 mov.b   r14, @(r0,r6)"
+  ]
+ },
+ "0x60a7a5c": {
+  "new": 84,
+  "entries": [
+   [
+    "0x60a7a72",
+    "add     #-h'2D, r0",
+    "0x60a7a74"
+   ]
+  ],
+  "switch": [],
+  "rts_in_new": 1,
+  "first_new": [
+   "0x60a7a74 mov.b   r3, @(r0,r6)",
+   "0x60a7a76 mov.w   #h'E4, r0",
+   "0x60a7a78 mov.b   r7, @(r0,r6)"
+  ]
+ },
+ "0x60b0950": {
+  "new": 75,
+  "entries": [
+   [
+    "0x60b0982",
+    "mov     #0, r5",
+    "0x60b0984"
+   ],
+   [
+    "0x60b0974",
+    "bf      locret_60B0A16",
+    "0x60b0a16"
+   ]
+  ],
+  "switch": [],
+  "rts_in_new": 1,
+  "first_new": [
+   "0x60b0984 mov.b   r3, @(r0,r6)",
+   "0x60b0986 mov.w   #h'E4, r0",
+   "0x60b0988 mov.b   r7, @(r0,r6)"
+  ]
+ },
+ "0x60c39fc": {
+  "new": 113,
+  "entries": [
+   [
+    "0x60c3a2e",
+    "mov.w   #h'18F, r0",
+    "0x60c3a30"
+   ]
+  ],
+  "switch": [],
+  "rts_in_new": 1,
+  "first_new": [
+   "0x60c3a30 mov.b   r3, @(r0,r6)",
+   "0x60c3a32 mov.w   #h'E4, r0",
+   "0x60c3a34 mov.b   r14, @(r0,r6)"
+  ]
+ }
+}

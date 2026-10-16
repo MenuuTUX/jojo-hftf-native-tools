@@ -1,0 +1,6 @@
+// SsQuit
+void SsQuit()
+{
+  SpuQuit();
+}
+

@@ -1,0 +1,40 @@
+{
+ "ok": [
+  "800A3C40",
+  "800A3C7C",
+  "800A3CD8",
+  "800A3D14",
+  "800A3D28",
+  "800A3D94",
+  "800A3EC8",
+  "800A3FD4",
+  "800A40B0",
+  "800A413C",
+  "800A4178",
+  "800A430C",
+  "800A4400",
+  "800A467C",
+  "800A4918",
+  "800A49EC",
+  "800A4A80",
+  "800A4B20",
+  "800A4BB0",
+  "800A4C78",
+  "800A4CD4",
+  "800A4D78",
+  "800A4DC0",
+  "800A4DE4",
+  "800A4EF8",
+  "800A4FB4",
+  "800A5038",
+  "800A5060",
+  "800A52CC",
+  "800A533C"
+ ],
+ "failed": {
+  "800A46BC": "call to 800A5154: argument $a3 is set by the caller, not shown by the pseudocode",
+  "800A5094": "JUMPOUT (unresolved jump table)",
+  "800A5154": "parser: : At end of input",
+  "800A5370": "JUMPOUT (unresolved jump table)"
+ }
+}

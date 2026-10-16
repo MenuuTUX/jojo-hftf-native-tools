@@ -1,0 +1,1 @@
+{"8002090C": {"seg": "TEXT", "name": "man_8002090C", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 (object pointer); no calls; returns the halfword at 0x80066DEA"}}

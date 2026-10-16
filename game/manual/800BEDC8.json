@@ -1,0 +1,1 @@
+{"800BEDC8": {"seg": "AC_MAIN", "name": "man_800BEDC8", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state byte at +8 selects one of six branches; returns -1 for states above 5; indirect call through the vtable at +0x12C (offset 0x58) in states 2 and 4"}}

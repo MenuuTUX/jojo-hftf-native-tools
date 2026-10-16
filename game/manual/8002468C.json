@@ -1,0 +1,1 @@
+{"8002468C":{"seg":"TEXT","name":"man_8002468C","nargs":4,"ret":"uint32_t","v0in":0,"status":"written","why":"80024780 forms 80054918 as an immediate table base rather than loading a pointer; follows signed byte and halfword tests, passes opponent in a2 and incoming a3 to the first callee, and preserves the 32-byte guest frame"}}

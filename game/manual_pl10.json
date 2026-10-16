@@ -1,0 +1,11 @@
+{
+ "800E6860": {
+  "name": "man_PL10_800E6860",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL10",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS. $v0 at jr ra is 0x2004 when the byte at source+0xF8 equals $a0 & 0xff and 0x2003 otherwise (bne at 69b8 tests before its delay slot runs); the gen C returned 0x2003 where the reference returns 0x2004. $a1, $a2 are set before the one jal 80025548 and $a3 is passed on unchanged (nargs 4). The delay slots of the beq at 6910 (sb a0,0xf8) and the bne at 6890 (addiu v0,v1,1) run on both paths."
+ }
+}

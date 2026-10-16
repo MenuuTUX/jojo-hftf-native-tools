@@ -1,0 +1,1 @@
+{"80025E24": {"seg": "TEXT", "name": "man_80025E24", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "$a0 passes unchanged to 80026768, and $a2, $a3 pass on with it (unwritten); later calls get 0 for the unset registers; returns the $v0 of DrawSync (8003609C)"}}

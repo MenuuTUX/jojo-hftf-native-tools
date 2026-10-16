@@ -1,0 +1,43 @@
+// sub_800DF4D4
+int __fastcall sub_800DF4D4(int a1)
+{
+  int *v2; // $a1
+  int v3; // $v0
+  int v4; // $v1
+  int v5; // $a2
+
+  if ( *(_BYTE *)(a1 + 508) != 0 )
+  {
+    v3 = *(unsigned __int8 *)(a1 + 11);
+    v4 = 0x100000;
+    if ( *(_BYTE *)(a1 + 11) == 0 )
+    {
+      v4 = -1048576;
+      v3 = *(unsigned __int8 *)(a1 + 11);
+    }
+    v5 = -65536;
+    *(_DWORD *)(a1 + 112) = v4;
+    if ( v3 == 0 )
+      v5 = 0x10000;
+    *(_DWORD *)(a1 + 120) = v5;
+    sub_80024104(a1, 276);
+    sub_800BB2A4(a1, 6);
+    v2 = (int *)off_800E7960;
+  }
+  else if ( (*(_WORD *)(a1 + 460) & 0x2000) != 0 )
+  {
+    *(_BYTE *)(a1 + 397) = 2;
+    sub_800BB2A4(a1, 26);
+    sub_800BB30C(a1);
+    v2 = (int *)off_800E794C;
+  }
+  else
+  {
+    sub_80024104(a1, 273);
+    sub_800BB2A4(a1, 2);
+    sub_800BB30C(a1);
+    v2 = (int *)off_800E7948;
+  }
+  return sub_800268BC(a1, (int)v2);
+}
+

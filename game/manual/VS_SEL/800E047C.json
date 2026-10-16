@@ -1,0 +1,1 @@
+{"800E047C": {"seg": "VS_SEL", "name": "man_VS_SEL_800E047C", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "Indirect dispatcher: jalr through the table at 0x800E23BC indexed by byte (a0+5) with a0..a3 unchanged; returns the callee's $v0. The generated C returned the table entry itself, because Hex-Rays dropped the jalr."}}

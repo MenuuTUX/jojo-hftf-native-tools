@@ -1,0 +1,1 @@
+{"80010FD8": {"seg": "TEXT", "name": "man_80010FD8", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "two calls to 80011020 with (0, 0x8006CE68, 0x8006CEB8) and (16, 0x8006CE90, 0x8006CEC8); $a3 is passed on unchanged to both (nargs 4); returns the second call's $v0"}}

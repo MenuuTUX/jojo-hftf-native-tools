@@ -1,0 +1,1 @@
+{"800F69C4": {"seg": "PL0BX", "name": "man_PL0BX_800F69C4", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "Same lui/lw pair as 800F591C (0x800FE5C0; the generated C read 0x80100C94, the loaded word dereferenced again). The generated C passed 0 for $a1..$a3 on the 80026A04, 800B46A4 and 800AF7EC calls. Returns 8 or -1 on the early exits as the MIPS does."}}

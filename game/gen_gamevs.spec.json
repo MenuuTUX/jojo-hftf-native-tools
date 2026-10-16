@@ -1,0 +1,54 @@
+[
+ {
+  "addr": "800A1880",
+  "name": "fn_GAMEVS_800A1880",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A18BC",
+  "name": "fn_GAMEVS_800A18BC",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 168,
+  "calls": [
+   "800116F8",
+   "8001E60C",
+   "80024DC4",
+   "80024E14",
+   "800A6780"
+  ],
+  "indirect": false,
+  "ptrmask": 3,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A19F8",
+  "name": "fn_GAMEVS_800A19F8",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 32,
+  "calls": [
+   "800A3C40"
+  ],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A1A18",
+  "name": "fn_GAMEVS_800A1A18",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 124,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 3,
+  "ret": "int32_t"
+ }
+]

@@ -1,0 +1,1 @@
+{"8001DFDC": {"seg": "TEXT", "name": "man_8001DFDC", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "0x58-byte frame; SPRT p at sp+0x18 passed to GPU callees (sp_get/sp_set); reads a0 (table index, low byte) and a1 (second table index, low byte, pre-loop only); calls man_800103D0 and man_80025E24 directly; returns 0 in $v0 (sltiu s5,2 at 8001E264)"}}

@@ -1,0 +1,3 @@
+[submodule "JoJoPS1/psxrecomp"]
+	path = JoJoPS1/psxrecomp
+	url = https://github.com/RetroPortingToolKit/psxrecomp

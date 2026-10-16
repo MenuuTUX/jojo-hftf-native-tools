@@ -1,0 +1,1 @@
+{"800E0FA4": {"seg": "PL0B", "name": "man_PL0B_800E0FA4", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "Generated C passed literal 0 for $a2 and $a3 to the call; the MIPS passes the entry $a2/$a3 through. The return is $v0 of 800268bc."}}

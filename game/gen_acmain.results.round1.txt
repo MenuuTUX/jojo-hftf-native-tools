@@ -1,0 +1,64 @@
+== batch_00.txt boot (80 s)
+run phase2-097: armed 221, exercised 121, calls 132597, compared 19331, mismatches 8, reference_only 0, nested 10992, unsampled 102274, guard_reject 0
+  MISMATCH 800AD604 {'calls': 10, 'compared': 8, 'mismatches': 8, 'reference_only': 0, 'nested': 2, 'unsampled': 0}
+== batch_01.txt boot (55 s)
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+run phase2-098: armed 91, exercised 6, calls 9, compared 9, mismatches 1, reference_only 0, nested 0, unsampled 0, guard_reject 0
+  MISMATCH 800B52D8 {'calls': 1, 'compared': 1, 'mismatches': 1, 'reference_only': 0, 'nested': 0, 'unsampled': 0}
+== batch_02.txt boot (178 s)
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+HANG in 800AE678 (run phase2-099): excluded as blocking, rerun
+run phase2-100: armed 49, exercised 24, calls 14491, compared 3321, mismatches 0, reference_only 0, nested 1730, unsampled 9440, guard_reject 0
+== batch_03.txt boot (176 s)
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+HANG in 800AE58C (run phase2-101): excluded as blocking, rerun
+run phase2-102: armed 46, exercised 8, calls 2936, compared 1228, mismatches 280, reference_only 0, nested 32, unsampled 1676, guard_reject 0
+  MISMATCH 800B57C8 {'calls': 542, 'compared': 304, 'mismatches': 280, 'reference_only': 0, 'nested': 0, 'unsampled': 238}
+== batch_04.txt boot (167 s)
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+HANG in 800AE550 (run phase2-103): excluded as blocking, rerun
+run phase2-104: armed 10, exercised 2, calls 48, compared 48, mismatches 0, reference_only 0, nested 0, unsampled 0, guard_reject 0
+== batch_05.txt boot (125 s)
+run phase2-105: armed 21, exercised 2, calls 5, compared 5, mismatches 0, reference_only 0, nested 0, unsampled 0, guard_reject 0
+== batch_06.txt boot (111 s)
+run phase2-106: armed 4, exercised 3, calls 232, compared 232, mismatches 0, reference_only 0, nested 0, unsampled 0, guard_reject 0
+== batch_07.txt boot (89 s)
+run phase2-107: armed 4, exercised 3, calls 683, compared 613, mismatches 0, reference_only 0, nested 0, unsampled 70, guard_reject 0
+== batch_08.txt boot (78 s)
+run phase2-108: armed 15, exercised 6, calls 567, compared 495, mismatches 0, reference_only 0, nested 0, unsampled 72, guard_reject 0
+== batch_09.txt boot (77 s)
+run phase2-109: armed 14, exercised 8, calls 745, compared 745, mismatches 0, reference_only 0, nested 0, unsampled 0, guard_reject 0
+== batch_10.txt boot (64 s)
+run phase2-110: armed 1, exercised 0, calls 0, compared 0, mismatches 0, reference_only 0, nested 0, unsampled 0, guard_reject 0
+== batch_11.txt boot (87 s)
+run phase2-111: armed 59, exercised 4, calls 7, compared 3, mismatches 1, reference_only 0, nested 4, unsampled 0, guard_reject 0
+  MISMATCH 800AEF8C {'calls': 1, 'compared': 1, 'mismatches': 1, 'reference_only': 0, 'nested': 0, 'unsampled': 0}
+== batch_12.txt boot (341 s)
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+HANG in 800C1B3C (run phase2-112): excluded as blocking, rerun
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+HANG in 800C1D74 (run phase2-113): excluded as blocking, rerun
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+HANG in 800C428C (run phase2-114): excluded as blocking, rerun
+run phase2-115: armed 13, exercised 9, calls 6432, compared 1830, mismatches 306, reference_only 0, nested 2736, unsampled 1866, guard_reject 0
+  MISMATCH 800B5534 {'calls': 676, 'compared': 306, 'mismatches': 306, 'reference_only': 0, 'nested': 0, 'unsampled': 370}
+== batch_13.txt boot (58 s)
+run phase2-116: armed 10, exercised 4, calls 371, compared 327, mismatches 0, reference_only 0, nested 4, unsampled 40, guard_reject 0
+== batch_14.txt boot (61 s)
+run phase2-117: armed 1, exercised 0, calls 0, compared 0, mismatches 0, reference_only 0, nested 0, unsampled 0, guard_reject 0
+== batch_15.txt boot (51 s)
+run phase2-118: armed 4, exercised 3, calls 1397, compared 558, mismatches 0, reference_only 0, nested 334, unsampled 505, guard_reject 0
+== batch_16.txt boot (136 s)
+run error: RuntimeError("debug server gave no frame in 50 tries: ConnectionRefusedError(61, 'Connection refused')")
+HANG in 800A789C (run phase2-119): excluded as blocking, rerun
+run phase2-120: armed 6, exercised 2, calls 10, compared 10, mismatches 10, reference_only 0, nested 0, unsampled 0, guard_reject 0
+  MISMATCH 800A8364 {'calls': 3, 'compared': 3, 'mismatches': 3, 'reference_only': 0, 'nested': 0, 'unsampled': 0}
+  MISMATCH 800A8B5C {'calls': 7, 'compared': 7, 'mismatches': 7, 'reference_only': 0, 'nested': 0, 'unsampled': 0}
+== batch_17.txt boot (79 s)
+run phase2-121: armed 1, exercised 1, calls 382, compared 301, mismatches 0, reference_only 0, nested 0, unsampled 81, guard_reject 0
+== batch_18.txt boot (93 s)
+run phase2-122: armed 1, exercised 0, calls 0, compared 0, mismatches 0, reference_only 0, nested 0, unsampled 0, guard_reject 0
+== batch_00.txt save (94 s)
+{"end_frame": 18558, "stuck": false, "presses": 35, "polls": 173}
+run phase2-123: armed 221, exercised 137, calls 641762, compared 32518, mismatches 34, reference_only 0, nested 15706, unsampled 593538, guard_reject 0
+  MISMATCH 800AD604 {'calls': 38, 'compared': 34, 'mismatches': 34, 'reference_only': 0, 'nested': 4, 'unsampled': 0}

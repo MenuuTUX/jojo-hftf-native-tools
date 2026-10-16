@@ -1,0 +1,1 @@
+{"800C6470": {"seg": "AC_MAIN", "name": "man_800C6470", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "object fields then table lookup by byte at +3; calls 800C6524 with a0=a1=object (a1 is the addu copy of incoming a0), a2/a3 pass on unchanged; returns callee $v0"}}

@@ -1,0 +1,11 @@
+{
+ "800E4BAC": {
+  "name": "man_PL16_800E4BAC",
+  "nargs": 2,
+  "ret": "uint32_t",
+  "seg": "PL16",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS: three bodies selected by the jump-table word at 0x800DF0F4 + 4*(n-1) for n = 1..7, each dividing the words at P+0x70 and P+0x74 by 5 with the signed magic multiply (mult 0x66666667, mfhi, sra, minus sign) and adding 1, 3 or 4 times the quotient. $v0 at jr ra is the quotient of P+0x74 times 1, 3 or 4 (0 when n is out of range). The replay mismatch was 4 bytes of RAM at 0x800D7A6C; the generated-C fault was not isolated."
+ }
+}

@@ -1,0 +1,1 @@
+Entry is three jal calls then j 800A1F00 into another frame's epilogue: it reloads ra and s0 from sp+0x14 and sp+0x10, pops sp by 24 and jr ra through a memory-loaded ra, and stores through an incoming s0; the interface has no sp, ra or s0 (also: disasm.py labels this address segment GAMESS, which is not one of the four README segs).

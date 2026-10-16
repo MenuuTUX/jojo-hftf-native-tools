@@ -1,0 +1,11 @@
+{
+ "800FE8FC": {
+  "seg": "PL05X",
+  "name": "man_PL05X_800FE8FC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Generated C returned 0x800F0000 for every jump-table entry that points at the epilogue; the MIPS jr returns the loaded table word 0x800FEFC4 in $v0 (byte dispatch 2,3,6,9-11,13,14) with no store to P+0x0C. Calls passed literal 0 for $a2/$a3: $a2 is 9 at every allocator call and $a3 is passed on unchanged, since the allocator overwrites $a3 before reading it."
+ }
+}

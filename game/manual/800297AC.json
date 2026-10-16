@@ -1,0 +1,1 @@
+{"800297AC": {"seg": "TEXT", "name": "man_800297AC", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "no register inputs; returns 128; the $a2 passed to both 8002B4E4 calls is the byte from the 0x8005AFB0 table (set by the original), $a0/$a1 set explicitly, $a3 passed as 0; jump table 0x80054DC0 read from ram_fight1.bin"}}

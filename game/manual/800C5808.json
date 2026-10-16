@@ -1,0 +1,1 @@
+{"800C5808": {"seg": "AC_MAIN", "name": "man_800C5808", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "object link builder; reads no argument register or $v0 before writing; returns 0 or 1; no frame locals; no fall-through"}}

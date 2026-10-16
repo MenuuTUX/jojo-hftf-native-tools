@@ -1,0 +1,1 @@
+{"80010354": {"seg": "TEXT", "name": "man_80010354", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reset sequence; $a0..$a3 are unwritten before the first call (8003C4A0) so they pass on; every later call passes 0; returns the $v0 of 8003C530"}}

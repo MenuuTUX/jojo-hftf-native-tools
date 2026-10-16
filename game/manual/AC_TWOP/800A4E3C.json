@@ -1,0 +1,1 @@
+{"800A4E3C": {"seg": "AC_TWOP", "name": "man_AC_TWOP_800A4E3C", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "leaf, no frame, no calls; reads only data words; returns table entry address (0x800D0880 + 68*SEL), 2 or 0 on the early exits. Identical in ram_training.bin and ram_vs.bin."}}

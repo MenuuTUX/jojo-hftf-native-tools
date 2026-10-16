@@ -1,0 +1,1 @@
+{"800100C8": {"seg": "TEXT", "name": "man_800100C8", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "main frame loop; no-return function the parser rejects"}}

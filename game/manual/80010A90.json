@@ -1,0 +1,1 @@
+{"80010A90": {"seg": "TEXT", "name": "man_80010A90", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "boot thread; no-return loop the parser rejects"}}

@@ -1,0 +1,1 @@
+{"800E4190": {"seg": "PL00", "name": "man_800E4190", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "state byte +7 jump table at 0x800DF0DC (6 cases); reads a0 only; $v0 at jr ra is the last call result (80026A04 tail, or 800268BC in case 0, 800E5D1C/800E5D6C in cases 4/5, 0x800E0000 for state >= 6)"}}

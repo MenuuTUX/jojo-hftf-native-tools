@@ -1,0 +1,20 @@
+{
+ "800F4A90": {
+  "name": "man_PL07X_800F4A90",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL07X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C read 0x800FBA2C for the second call argument; the lui v0,0x8010 / lw a1,-0x4e40(v0) pair reads 0x800FB1C0 (RD32 of that address is 0x800FBA2C: dereferenced again). The first call (800BB2A4, $a1 = 0) and the second pass $a2 and $a3 unchanged; the generated C passed 0."
+ },
+ "800FA410": {
+  "name": "man_PL07X_800FA410",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL07X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Generated C read 0x800FDE1C for the call argument; the lui v0,0x8010 / lw a1,-0x4ba4(v0) pair reads 0x800FB45C (RD32 of that address is 0x800FDE1C: dereferenced again). The MIPS sets $a2 = $a0 at entry (addu a2,a0,zero), so the callee gets $a2 = the object pointer; $a3 passes through (nargs 4)."
+ }
+}

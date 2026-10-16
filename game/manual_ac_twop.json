@@ -1,0 +1,20 @@
+{
+ "800A4674": {
+  "name": "man_AC_TWOP_800A4674",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "AC_TWOP",
+  "status": "written",
+  "v0in": 0,
+  "why": "800A4674 is two instructions (lbu v0 from 0x80066CB2) that fall through into 800A467C with no jump; Hex-Rays wrote it as return sub_800A467C(), dropping the byte load. $a2 and $a3 reach the jal 800A4BB0 unchanged, so nargs is 4."
+ },
+ "800A4E3C": {
+  "name": "man_AC_TWOP_800A4E3C",
+  "nargs": 0,
+  "ret": "uint32_t",
+  "seg": "AC_TWOP",
+  "status": "written",
+  "v0in": 0,
+  "why": "leaf, no frame, no calls; reads only data words; returns table entry address (0x800D0880 + 68*SEL), 2 or 0 on the early exits. Identical in ram_training.bin and ram_vs.bin."
+ }
+}

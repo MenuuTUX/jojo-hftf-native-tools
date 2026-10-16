@@ -1,0 +1,15 @@
+// sub_8002917C
+int sub_8002917C()
+{
+  char *v0; // $v0
+
+  byte_8008EBC1 = 0;
+  byte_80073CD0[(_DWORD)off_8005AA48 + 2147009336] = byte_80073CD2[(_DWORD)off_8005AA48 + 2147009336];
+  --*off_8005AA48;
+  byte_80073CC9[(_DWORD)off_8005AA48 + 2147009336] = 1;
+  v0 = off_8005AA48;
+  byte_80073CCB[(_DWORD)off_8005AA48 + 2147009336] = 0;
+  byte_80073CCA[(_DWORD)v0 + 2147009336] = 0;
+  return sub_800173E4(byte_8006CE58);
+}
+

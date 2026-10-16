@@ -1,0 +1,1 @@
+{"800113F0": {"seg": "TEXT", "name": "man_800113F0", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "clears the object at a0 and the global tables, then calls 800399F0 on a0 and a0+12; a1..a3 pass through unchanged to the first call (800116F8)"}}

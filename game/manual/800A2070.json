@@ -1,0 +1,1 @@
+{"800A2070": {"seg": "GAMESS", "name": "man_800A2070", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "copies table bytes at 0x800A355C/0x800A3584/0x800A35AC into the struct at *0x800A34E8 and 0x8006D2D0 table; returns byte at P[4]+0x800A35D4 in $v0 (last lbu), also stored to 0x8006D2D1"}}

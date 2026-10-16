@@ -1,0 +1,10 @@
+# IDA function starts that are not functions. slice.py leaves them out of the slice; the evidence is a reading of the disassembly
+# (tools-phase2/disasm.py) by the manual-queue workers, 2026-10-14, not a measurement. The parent unit is converted and verified as a whole.
+# GAMESS/SS_VS fragments of the first IDA pass are gone from the decomp itself (ida/add_mode_modules.py takes real starts only).
+# address  kind      parent / reason
+800E56A8   fragment  part of 800E54B4 (no prologue, reads s0/s1/s3/v0 set by 800E54B4, pops 800E54B4's frame); game/manual/800E54B4.c covers it
+800FAEA8   fragment  continuation of 800FAD18 (reads v1/s0/s1, shares its frame); game/manual/800FAD18.c covers it
+800E0B84   fragment  "j 800E0BE8" into another function's epilogue (restores ra/s0/s1 it never saved)
+800FF9E0   fragment  "tge v1,s0" then "jr a0" with live-in v1/s0: not an entry point
+800A6400   data      zero padding then a table of code pointers (0x800B94C8 ...)
+800F4904   data      table of shorts; decodes to "sd" (MIPS III, absent on the R3000)

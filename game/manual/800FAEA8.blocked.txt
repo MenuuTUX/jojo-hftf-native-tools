@@ -1,0 +1,1 @@
+800FAEA8: entry reads $v1 (bne v1,zero at 800FAEA8), $s0 (object pointer, sh at 800FAEAC) and $s1 (sb at 800FAF14), none set by the function; the interface passes only $a0..$a3 and $v0.

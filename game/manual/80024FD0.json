@@ -1,0 +1,1 @@
+{"80024FD0": {"seg": "TEXT", "name": "man_80024FD0", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "table fill selected by a0 (masked 8 bits): 3 selects 0x80066764 base, else 0x800782EC + 1300*a0; per i in 0..38 sets byte 11 to 5 and a switch on i writes 0xFF/1 at base+25..28; returns 3"}}

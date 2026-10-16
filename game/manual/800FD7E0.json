@@ -1,0 +1,1 @@
+{"800FD7E0": {"seg": "PL02X", "name": "man_800FD7E0", "nargs": 1, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "reads $v0 at entry (bne v0,zero at 800FD7EC) and returns it unchanged when nonzero; otherwise counts down the halfword at +0xC or runs the zero-count path; probably the target of the stub 800FD7D8"}}

@@ -1,0 +1,20 @@
+{
+ "800F88CC": {
+  "name": "man_PL19X_800F88CC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL19X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS with the delay slots run on both paths. Replay mismatch (first call): ref v0 0x1 vs native 0x3, and 2 bytes of RAM at 0x800D4909 (ref 0x01, native 0x03). The translation returns 1 on the path with P+6 == 0 and source byte 0x4E == 128, and 3 on the P+5 store path; which path the replay took was not checked. $a1..$a3 pass through to 800f93cc (nargs 4)."
+ },
+ "800F9290": {
+  "name": "man_PL19X_800F9290",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "seg": "PL19X",
+  "status": "written",
+  "v0in": 0,
+  "why": "Hand-written from the MIPS; a different routine from 800F88CC (no call to 800bb784; the v1 != 1 branch goes straight to jal 80026a04). Replay mismatch (first call): ref v0 0x1 vs native 0x3, 1 byte of RAM at 0x800D4909 (ref 0x01, native 0x03). The translation returns 1 after the sb of P+1 on the path P+6 == 0 and source byte 0x4E == 128; the replayed path was not checked. $a1..$a3 pass through to 800f93cc (nargs 4)."
+ }
+}

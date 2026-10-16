@@ -1,0 +1,1 @@
+{"800C7CE8": {"seg": "AC_MAIN", "name": "man_800C7CE8", "nargs": 3, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "reads $v0 at 800C7D04 (andi 0x7f); returns in_v0&0x7f if nonzero, else allocates via 80025548(6,2,8) and tail-calls 800265B0(a1, a2&0xff)"}}

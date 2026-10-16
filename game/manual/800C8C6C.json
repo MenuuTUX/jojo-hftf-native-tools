@@ -1,0 +1,1 @@
+{"800C8C6C": {"seg": "AC_MAIN", "name": "man_800C8C6C", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "beq at 800C8C84; delay slot 800C8C88 is the prologue of 800C8C88, which writes $v0, $a0, $a1, $a3 before reading them and reads $a2 (record); not-taken path is call4(800C8C88, a0, 0, a0, 0); taken path is 800C8D6C"}}

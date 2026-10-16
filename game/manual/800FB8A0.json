@@ -1,0 +1,1 @@
+{"800FB8A0": {"seg": "PL02X", "name": "man_800FB8A0", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "4-iteration loop calling 80025548(lb(a0+0x136)+4, 0, 18); stores a0 at +0x80 and i at +4 of the result; $v0 is 0 at jr ra"}}

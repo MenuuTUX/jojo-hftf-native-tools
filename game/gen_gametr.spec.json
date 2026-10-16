@@ -1,0 +1,205 @@
+[
+ {
+  "addr": "800A1978",
+  "name": "fn_GAMETR_800A1978",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 60,
+  "calls": [],
+  "indirect": true,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A19B4",
+  "name": "fn_GAMETR_800A19B4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 52,
+  "calls": [
+   "8001E60C",
+   "80024DC4"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A1B70",
+  "name": "fn_GAMETR_800A1B70",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 504,
+  "calls": [
+   "800AE9CC"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A2194",
+  "name": "fn_GAMETR_800A2194",
+  "nargs": 0,
+  "outs": "JD_OUT_V0",
+  "size": 40,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "uint32_t"
+ },
+ {
+  "addr": "800A21BC",
+  "name": "fn_GAMETR_800A21BC",
+  "nargs": 0,
+  "outs": "JD_OUT_V0",
+  "size": 104,
+  "calls": [
+   "800A28A4"
+  ],
+  "indirect": true,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A2224",
+  "name": "fn_GAMETR_800A2224",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 56,
+  "calls": [
+   "8002DCA8",
+   "800A272C"
+  ],
+  "indirect": false,
+  "ptrmask": 2,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A2380",
+  "name": "fn_GAMETR_800A2380",
+  "nargs": 3,
+  "outs": "JD_OUT_V0",
+  "size": 304,
+  "calls": [
+   "8002438C"
+  ],
+  "indirect": false,
+  "ptrmask": 2,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A24B0",
+  "name": "fn_GAMETR_800A24B0",
+  "nargs": 3,
+  "outs": "JD_OUT_V0",
+  "size": 212,
+  "calls": [
+   "800A2584"
+  ],
+  "indirect": false,
+  "ptrmask": 3,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A2584",
+  "name": "fn_GAMETR_800A2584",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 376,
+  "calls": [
+   "8002438C"
+  ],
+  "indirect": false,
+  "ptrmask": 5,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A26FC",
+  "name": "fn_GAMETR_800A26FC",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 48,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A272C",
+  "name": "fn_GAMETR_800A272C",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 72,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "uint32_t"
+ },
+ {
+  "addr": "800A2774",
+  "name": "fn_GAMETR_800A2774",
+  "nargs": 0,
+  "outs": "JD_OUT_V0",
+  "size": 236,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A2860",
+  "name": "fn_GAMETR_800A2860",
+  "nargs": 4,
+  "outs": "JD_OUT_V0",
+  "size": 68,
+  "calls": [
+   "80025B98",
+   "8002917C",
+   "800A2774"
+  ],
+  "indirect": false,
+  "ptrmask": 2,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A2BF4",
+  "name": "fn_GAMETR_800A2BF4",
+  "nargs": 1,
+  "outs": "JD_OUT_V0",
+  "size": 256,
+  "calls": [
+   "800364C0",
+   "800399F0"
+  ],
+  "indirect": false,
+  "ptrmask": 1,
+  "ret": "int32_t"
+ },
+ {
+  "addr": "800A2CF4",
+  "name": "fn_GAMETR_800A2CF4",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 632,
+  "calls": [
+   "800364C0"
+  ],
+  "indirect": false,
+  "ptrmask": 3,
+  "ret": "uint32_t"
+ },
+ {
+  "addr": "800A2F6C",
+  "name": "man_GAMETR_800A2F6C",
+  "nargs": 2,
+  "outs": "JD_OUT_V0",
+  "size": 204,
+  "calls": [],
+  "indirect": false,
+  "ptrmask": 0,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "manual": 1
+ }
+]

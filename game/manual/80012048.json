@@ -1,0 +1,1 @@
+{"80012048": {"seg": "TEXT", "name": "man_80012048", "nargs": 2, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "text-box helper: a0 = record pointer, a1 = text pointer; returns byte_8006D22C+1 (or 50 if already 50); calls 8001277C (no manual file) with a2=0, a3=0x8006D1F0 on the rec[6] != 0 path"}}

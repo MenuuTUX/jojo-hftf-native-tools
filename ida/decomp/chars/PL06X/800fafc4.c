@@ -1,0 +1,6 @@
+// sub_800FAFC4
+int __fastcall sub_800FAFC4(int a1)
+{
+  return off_800FF35C[*(unsigned __int8 *)(a1 + 5)]();
+}
+

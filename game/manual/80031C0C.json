@@ -1,0 +1,1 @@
+{"80031C0C": {"seg": "TEXT", "name": "man_80031C0C", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "menu builder: 72-byte frame; 16-bit record at sp+0x10 and halfword at sp+0x18 passed by address to 80012538/800121F0/80012048 so kept in guest memory; $a2/$a3 passed on unchanged to the first 80012538 call; returns the $v0 of the last 80012048 call"}}

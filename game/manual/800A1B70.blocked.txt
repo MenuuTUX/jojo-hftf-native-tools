@@ -1,0 +1,1 @@
+Reads $v1 at entry (800A1B70: addiu v1,v1,13620 with v1 left by the code before it); the interface only carries $v0 in, so no parameter can supply it.

@@ -1,0 +1,1 @@
+{"80010998": {"seg": "TEXT", "name": "man_80010998", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "slot = 0x801FC400 + (a0<<7); if halfword at slot is 0 return 0; else set it to 0, EnterCriticalSection(a0<<7), CloseTh(RD32(slot+4)), ExitCriticalSection(same); returns CloseTh's $v0 because syscall 2 leaves it unchanged. No ChangeTh"}}

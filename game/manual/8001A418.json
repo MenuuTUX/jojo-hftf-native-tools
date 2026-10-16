@@ -1,0 +1,1 @@
+{"8001A418": {"seg": "TEXT", "name": "man_8001A418", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "selects a palette half-word from byte_8006D2D1 / byte_80066C6C, calls 8001ED60, LoadImage (80036348) and 80027414, sets three globals, returns 0x80090000"}}

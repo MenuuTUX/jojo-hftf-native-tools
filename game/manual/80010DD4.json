@@ -1,0 +1,1 @@
+{"80010DD4": {"seg": "TEXT", "name": "man_80010DD4", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "scales colour bytes into the struct at 0x80066E10, LoadImage loop over 0x80073CC4 list, then calls 0x8002738C and returns 0x8001121C's value; a1..a3 of the two last calls not modelled"}}

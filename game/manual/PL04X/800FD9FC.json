@@ -1,0 +1,11 @@
+{
+ "800FD9FC": {
+  "seg": "PL04X",
+  "name": "man_PL04X_800FD9FC",
+  "nargs": 4,
+  "ret": "uint32_t",
+  "v0in": 0,
+  "status": "written",
+  "why": "Generated C dereferenced the table bases 0x80100004/0x80100010 with RD32 although the MIPS builds them with lui+addiu (they are addresses, read with lbu/lb at base+2*idx); also passed 0,0 for $a2/$a3 to jal 800268bc, which pass on the entry values. Return is $v0 = byte at 0x80100010+2*idx+1."
+ }
+}

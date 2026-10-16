@@ -1,0 +1,1 @@
+{"800108B8": {"seg": "TEXT", "name": "man_800108B8", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "thread slot setup: EnterCriticalSection, B0 0x0E (OpenTh) with a1 and the slot words, store result at slot+4, ExitCriticalSection; returns the OpenTh result because syscall 2 keeps $v0 (the old C returned Exit's v0, which the adapter sets to IEc)"}}

@@ -1,0 +1,46 @@
+{
+ "800A1B70": {
+  "group": "gametr",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 23,
+  "replay_runs": [
+   "phase2-1577",
+   "phase2-1581"
+  ]
+ },
+ "800A2BF4": {
+  "group": "gametr",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 2,
+  "replay_runs": [
+   "phase2-1577",
+   "phase2-1581"
+  ]
+ },
+ "800A2CF4": {
+  "group": "gametr",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 24,
+  "replay_runs": [
+   "phase2-1577",
+   "phase2-1581"
+  ]
+ },
+ "800A2F6C": {
+  "group": "gametr",
+  "evidence": [
+   "REPLAY"
+  ],
+  "replay_compared": 23,
+  "replay_runs": [
+   "phase2-1645",
+   "phase2-1581"
+  ]
+ }
+}

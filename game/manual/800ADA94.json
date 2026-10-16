@@ -1,0 +1,1 @@
+{"800ADA94": {"seg": "AC_MAIN", "name": "man_800ADA94", "nargs": 3, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0, $a1, $a2 (P, written); $a3 unused by the code and passed to callees as 0 (not modelled); returns the $v0 of its last path"}}

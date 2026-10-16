@@ -1,0 +1,1 @@
+{"800C9FE4": {"seg": "AC_MAIN", "name": "man_800C9FE4", "nargs": 1, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "reads $v0 at 800C9FE8 (beq); v0==0 path returns byte+5 incremented; else updates position and may tail-call 800C94A0(a0)"}}

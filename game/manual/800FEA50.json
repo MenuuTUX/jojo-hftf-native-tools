@@ -1,0 +1,1 @@
+{"800FEA50": {"seg": "PL02X", "name": "man_800FEA50", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 and $a1; $a3 is unwritten before the first 80025548 call so it passes on in the first pass only (then 0); $a2 is not read; returns 0"}}

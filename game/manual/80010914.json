@@ -1,0 +1,1 @@
+{"80010914": {"seg": "TEXT", "name": "man_80010914", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "stores a0 at record+2 and state 1 at record+0 (current record from 0x80066294), then ChangeTh(0xFF000000); returns ChangeTh v0"}}

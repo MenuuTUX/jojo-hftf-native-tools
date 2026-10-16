@@ -1,0 +1,1 @@
+{"8001277C": {"seg": "TEXT", "name": "man_8001277C", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "hex-digit formatter into byte_80073D00 plus table copy for modes 0, 1, 3; reads a0..a3 before writing them; no calls; v0 at jr ra is 0, 2*counter (396 or 222) on the counter stop, or 3 for other modes"}}

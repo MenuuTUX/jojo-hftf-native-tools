@@ -1,0 +1,1 @@
+{"800B4FCC": {"seg": "AC_MAIN", "name": "man_800B4FCC", "nargs": 1, "ret": "uint32_t", "v0in": 1, "status": "written", "why": "returns in_v0 when the pointer at 0x108(a0) is 0; otherwise returns 1 or the byte at 0x223(a0)"}}

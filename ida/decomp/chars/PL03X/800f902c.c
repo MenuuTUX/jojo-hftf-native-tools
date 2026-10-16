@@ -1,0 +1,25 @@
+// sub_800F902C
+int __fastcall sub_800F902C(int a1)
+{
+  _BYTE *v1; // $a1
+  int result; // $v0
+
+  *(_BYTE *)(a1 + 11) = *(_BYTE *)(a1 + 502);
+  v1 = *(_BYTE **)(a1 + 368);
+  result = 6;
+  if ( *(_BYTE *)(a1 + 507) == 1 )
+  {
+    *(_BYTE *)(a1 + 518) = 5;
+    v1[518] = 5;
+    v1[11] = *(_BYTE *)(a1 + 502);
+    result = *(unsigned __int8 *)(a1 + 502);
+    v1[502] = result;
+  }
+  else
+  {
+    *(_BYTE *)(a1 + 518) = 6;
+    v1[518] = 6;
+  }
+  return result;
+}
+

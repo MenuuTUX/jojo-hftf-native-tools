@@ -1,0 +1,1 @@
+{"8002816C": {"seg": "TEXT", "name": "man_8002816C", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "jalr through table 0x8005A938[*(byte at *0x8005A930)]; $a0..$a3 passed on unchanged to the callee (nargs 4 because they are passed on); returns the callee's $v0"}}

@@ -1,0 +1,1 @@
+{"800AF048": {"seg": "AC_MAIN", "name": "man_800AF048", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads $a0 only; returns the $v0 of the last sub_800258F0 call; indirect calls via the 800CB554 table; a1..a3 passed as 0 (not set by the original)"}}

@@ -1,0 +1,1 @@
+{"80025194": {"seg": "TEXT", "name": "man_80025194", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "5x12-byte record copy; generated C read RD8(0x8005A879) as the byte-source value instead of using the address 0x8005A879, and RD32(0x8007827C) for the else-branch dst instead of the address; returns 0 (slti result after the loop)"}}

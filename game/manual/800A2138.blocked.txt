@@ -1,0 +1,1 @@
+800A2138: loop tail. Entry with $v0 != 0 jumps to 800A212C and the loop counts up from the live-in $v1 (no $v1 input in the interface).

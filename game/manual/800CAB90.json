@@ -1,0 +1,1 @@
+{"800CAB90": {"seg": "AC_MAIN", "name": "man_800CAB90", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "decrements halfword +0xC; at -1 sets byte +1 = 1 and returns byte +6 + 1, else returns the sign-extended halfword"}}

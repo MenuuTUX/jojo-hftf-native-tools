@@ -1,0 +1,1 @@
+{"800DF290": {"seg": "PL07", "name": "man_PL07_800DF290", "nargs": 4, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "Generated C passed literal 0 for $a2 and $a3 to both calls; the MIPS passes the entry $a2/$a3 to the first jal and the first callee's $a2/$a3 to the second. The return is $v0 of 800268bc."}}

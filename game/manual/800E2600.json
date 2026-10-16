@@ -1,0 +1,1 @@
+{"800E2600": {"seg": "PL00", "name": "man_800E2600", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "copies 28 words from 0x800E7BC8 to *(a0+0x12C); clears a0+0xB0, a0+0xBA, a0+0xB8; stores byte a0+0x136 at a0+0xB1 and returns it"}}

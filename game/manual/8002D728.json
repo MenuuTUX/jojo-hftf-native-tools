@@ -1,0 +1,1 @@
+{"8002D728": {"seg": "TEXT", "name": "man_8002D728", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "leaf; reads a0 only as a store base; returns 1 in $v0 on both paths (delay slot of bne sets it)"}}

@@ -1,0 +1,1 @@
+{"8002CAB0": {"seg": "TEXT", "name": "man_8002CAB0", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "no register inputs; two 2x4 loops of calls to 80039940/800398E0 (SetTile-like) and 80039890 (SetSemiTrans-like) on table 0x800660E8; callees do not read a1..a3 except 80039890's a1 (passed 0 as the original does); returns 0"}}

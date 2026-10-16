@@ -1,0 +1,1 @@
+{"800BF858": {"seg": "AC_MAIN", "name": "man_800BF858", "nargs": 1, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "optional call sequence on byte 0x137, then sets halfword 0x6E to 35 and returns the result of 800BCC04"}}

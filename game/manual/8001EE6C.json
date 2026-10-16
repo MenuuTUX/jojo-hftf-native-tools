@@ -1,0 +1,1 @@
+{"8001EE6C": {"seg": "TEXT", "name": "man_8001EE6C", "nargs": 0, "ret": "uint32_t", "v0in": 0, "status": "written", "why": "reads no argument register; two loops write the sprite and OT-tile tables, two ClearOTagR calls, three zero stores; returns 0x80080000 (the $v0 of the last lui before jr ra)"}}
